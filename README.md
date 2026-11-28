@@ -9,7 +9,7 @@ This folder is the whole business front end:
 - **`public/`**: the generated website. Don't edit `index.html`, `gg20/index.html`, `guides/`, `assets/site.css` or `assets/chat.js` by hand; edit the source under `build/` and run `python3 build/build.py`. Images, fonts, `docs/` PDFs, `_headers` and `assets/theme.js` are plain files.
 - **`functions/`**: the server side. `/api/lead` (quote form), `/api/chat` (product Q&A) and `/api/call-webhook` (phone agent). All three save to Firestore. Lead and chat requests must come from the site itself (same-origin check), and the form drops submissions sent within 3 seconds of page load.
 - **`receptionist/`**: setup steps and the prompt for the Retell AI phone agent.
-- **`scripts/`**: `configure.py` updates `site.json` and rebuilds; `export-leads.mjs` dumps leads to CSV; `test-retrieval.mjs` checks the chat finds the right section for 58 common questions.
+- **`scripts/`**: `configure.py` updates `site.json` and rebuilds; `export-leads.mjs` dumps leads to CSV; `bot-report.mjs` summarises bot visits (section 9); `test-retrieval.mjs` checks the chat finds the right section for 58 common questions.
 
 ## 1. Fill in your details
 
@@ -145,6 +145,32 @@ To track a new button, call `window.pnTrack('event_name', {...})` or give the li
 ### Privacy
 
 `/privacy.html` is generated from `site.json`. Google's Analytics terms require a privacy notice that discloses Analytics. The page covers what is collected, Groq handling chat questions, Firestore storage and the opt-out. It is a plain description of what the code does, not legal advice. If you turn on `ga4_ad_features` or add Google Ads remarketing, revisit it, and check state laws such as California's on opting out of "sharing" before you do.
+
+## 9. Bot logging
+
+`functions/_middleware.js` runs in front of every page and API request. When the user-agent names a bot or a scripted tool, it saves one record to the Firestore collection `bot_visits`: bot name, category, operator, page, status, referrer, IP, network (ASN and owner), country, and an expiry date 90 days out. Ordinary browsers are not logged, and a logging failure never affects the page. `functions/_lib/bots.js` holds the list of bots; add a line there when a new one appears under `unknown_bot`.
+
+Categories: `ai_user` (an assistant such as ChatGPT, Claude or Perplexity fetched the page because someone asked it a question), `ai_search`, `ai_training`, `search`, `seo`, `preview` (link previews in chat apps), `monitor`, `tool` (curl, Python, headless Chrome and the like), `unknown_bot`, `no_user_agent`.
+
+What it can't see: the question a person asked the assistant (it isn't sent), and scrapers that send a normal browser user-agent. Anyone can claim to be Googlebot; for Google and Bing the record's `network_check` says `mismatch` when the request didn't come from their network.
+
+**Reading it:**
+
+```
+node scripts/bot-report.mjs 7                         # summary of the last 7 days
+node scripts/export-leads.mjs bot_visits > bots.csv   # every row
+node scripts/test-bots.mjs                            # checks the classifier, no Firestore needed
+```
+
+Both need the same three `FIREBASE_*` variables as the lead export.
+
+**One-time setup:**
+
+1. **Delete old rows automatically:** in the Firebase console, Firestore → TTL policies → create a policy on collection group `bot_visits`, field `expire_at`. Without it, records stay until you delete them.
+2. **Keep pages up if the free allowance runs out:** the middleware makes every page load count against the free Functions allowance (100,000 requests a day). Images, fonts and CSS are excluded in `public/_routes.json`. In the Pages project settings, set Functions to fail open, so pages are still served without the middleware if the limit is ever reached.
+3. **Turn it off without a deploy:** set the environment variable `BOT_LOG=off`.
+
+Writes are capped at 40 a minute per running copy of the function, so one aggressive crawler can't use up Firestore's free 20,000 writes a day. The report shows roughly how many visits the cap skipped.
 
 ## Monthly cost, cheapest setup
 

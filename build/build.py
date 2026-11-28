@@ -202,7 +202,9 @@ def privacy():
 <p>When you send the quote form we store what you typed (name, company, email, phone, product choices and notes) together with how you found the site: the first page you landed on, the referring site, any campaign tags in the link you followed, a Google Ads click id if there was one, the Google Analytics client id, and the number of pages you viewed. We use it to answer your request and to learn which pages and campaigns bring enquiries. It is stored in Google Cloud Firestore and is not sold or shared for marketing.</p>
 <h2>Chat</h2>
 <p>Questions typed into the chat are sent to Groq, Inc., which runs the language model that answers them, along with the relevant excerpts from our guides. If you type an email address into the chat, we store that message as an enquiry so we can reply. Don't type anything into the chat you wouldn't put in an email.</p>
-{ga}<h2>This browser</h2>
+{ga}<h2>Automated visitors</h2>
+<p>When a request identifies itself as a bot, crawler or scripted tool (search engines, AI assistants and similar), the server records the page requested, the time, the user-agent it sent, its IP address, network and country, and keeps the record for 90 days. We use it to see which automated services read the site. Requests from ordinary web browsers are not recorded this way.</p>
+<h2>This browser</h2>
 <p>The site keeps two small items in your browser's local storage: your light or dark theme choice, and the first page and campaign tags of your first visit (used only to attribute a quote request). Clear site data in your browser to remove them.</p>
 <h2>Contact</h2>
 <p>To ask what we hold about you or to have it deleted, email <a href="mailto:{EM}">{EM}</a>.</p></main>"""
