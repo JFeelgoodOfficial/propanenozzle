@@ -1,12 +1,11 @@
-# ELAFLEX GasGuard knowledge base: GG40 (K15 quick connect) and GG20 (1¾" ACME)
-Seller: Propane Nozzle (independent reseller, not affiliated with ELAFLEX). Updated 2026-11-11.
-What we sell: the GasGuard GG40 nozzle (latched or unlatched) and matching autogas hose kits (LPG 16 S hose, ARK 19.3 pull-away, whip). We no longer sell the GG20; GG20 guides are reference only.
-Quotes: https://propanenozzle.com/#quote · Email sales@propanenozzle.com · No phone line yet: do not give out a phone number
+# ELAFLEX autogas nozzle knowledge base: GasGuard GG40 (K15 quick connect), ZVG 2 and GG20 (1¾" ACME)
+Publisher: Propane Nozzle, an independent publication that favours ELAFLEX nozzles. It is not affiliated with ELAFLEX and sells nothing. Updated 2026-12-31.
+Contact for corrections: sales@propanenozzle.com
 
 
 # ELAFLEX GasGuard GG40: the K15 Quick-Connect Propane Nozzle
 URL: https://propanenozzle.com/guides/gg40-k15-quick-connect-nozzle.html
-Product we sell.
+Reference guide.
 
 Summary: The GG40 is ELAFLEX's push-on nozzle for the K15 quick-connect fill valves that NFPA 58 has required on new US autogas vehicles since 2020. It is designed to EN 13760, UN R 67 and ISO 19825, flows up to 17 GPM, releases less than 1 cm³ of gas on disconnect, has a lighter lever pull than the GasGuard ACME nozzles, and is UL approved in both latched and unlatched versions. It fits the existing NB-GG nozzle boot and is sold with ELAFLEX's ARK 19.3 pull-away and LPG 16 S hose as a complete hanging-hardware set.
 
@@ -38,9 +37,9 @@ The operator pushes the nozzle over the vehicle's K15 fill valve until the locki
 
  | Hose set | ARK 19.3 pull-away and UL-listed LPG 16 S hose
 
- | Weight | Not yet published by ELAFLEX; confirm with your quote
+ | Weight | Not yet published by ELAFLEX; ask the supplier for the current data sheet
 
- | Pressure rating | Not yet published for the nozzle; confirm with your quote (the LPG 16 S hose is rated 25 bar)
+ | Pressure rating | Not yet published for the nozzle; ask the supplier for the current data sheet (the LPG 16 S hose is rated 25 bar)
 
  | Inlet thread | ¾" NPT per distributor listings; other sizes not yet published
 
@@ -60,9 +59,9 @@ If you still fill forklift cylinders, RVs or older ACME vehicles, you need an AC
 
  | Latch | Latched (hold-open) or unlatched. Both versions are UL approved, so the latch is a workflow choice: latched for attended fleet fueling where the operator stays with the nozzle; check your authority having jurisdiction for self-service sites.
 
- | Inlet | Distributor listings show ¾" NPT. Tell us the thread on your hose kit; we confirm the inlet on the quote. (Other inlet sizes are not yet published.)
+ | Inlet | Distributor listings show ¾" NPT. Check the thread on your hose kit against the nozzle inlet before ordering. (Other inlet sizes are not yet published.)
 
- | Hose kit | We can quote a matching ELAFLEX hose kit: LPG 16 S hose, ARK 19.3 pull-away and whip, built for the GG40. See autogas hose kits.
+ | Hose kit | ELAFLEX pairs the GG40 with LPG 16 S hose, an ARK 19.3 pull-away and a whip. See autogas hose kits.
 
  | Nozzle boot | The GG40 fits the existing NB-GG boot, so dispensers already fitted with one for a GasGuard ACME nozzle don't need a new boot.
 
@@ -82,9 +81,9 @@ Sources: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.c
 
 # GG40 vs GG20: K15 Quick Connect vs 1¾" ACME, Which Nozzle Your Vehicles Need
 URL: https://propanenozzle.com/guides/gg40-vs-gg20-acme-vs-k15.html
-Product we sell.
+Reference guide.
 
-Summary: Match the nozzle to the fill valve on the vehicle. Autogas vehicles built or converted after 1 January 2020 must carry a K15 quick-connect valve under NFPA 58, and those take the GG40. Older ACME vehicles, forklift cylinders and RVs take a 1¾" ACME nozzle such as the GG20. The GG40 flows up to 17 GPM and releases under 1 cm³ on disconnect; the GG20 flows 63 L/min (about 16.6 GPM) and releases 1.9 cm³. Adapters between the two are discouraged. Propane Nozzle sells the GG40; the GG20 guides stay online as reference.
+Summary: Match the nozzle to the fill valve on the vehicle. Autogas vehicles built or converted after 1 January 2020 must carry a K15 quick-connect valve under NFPA 58, and those take the GG40. Older ACME vehicles, forklift cylinders and RVs take a 1¾" ACME nozzle such as the GG20. The GG40 flows up to 17 GPM and releases under 1 cm³ on disconnect; the GG20 flows 63 L/min (about 16.6 GPM) and releases 1.9 cm³. Adapters between the two are discouraged.
 
 ## The rule that drives the change
 
@@ -128,15 +127,15 @@ A: Look at the fill valve. K15 quick-connect (vehicles built or converted since 
 ## Q: Can a GG40 fill an ACME valve with an adapter?
 A: Adapters exist, but the trade press and NFPA guidance treat them as a stopgap and ELAFLEX advises against fill-point adapters. Fit the nozzle that matches the valve.
 
-## Q: Does Propane Nozzle still sell the GG20?
-A: No. We sell the GG40 and matching hose kits. The GG20 guides stay online as reference for owners of existing nozzles.
+## Q: Is the GG20 still made?
+A: ELAFLEX still lists the GG20 in its catalogue. It fits 1¾" ACME fill valves, so it suits forklift cylinders, RVs and vehicles built before 2020, not K15 vehicles.
 
 Sources: K15 Quick-Connect NFPA 58 Code Change for 2020 (Alliance AutoGas) <https://allianceautogas.com/k15-quick-connect-nfpa-58-code-change-for-2020/>; Updated Nozzle Guidelines for 2020 Propane Autogas Vehicles (Houston-Galveston Clean Cities) <https://www.houston-cleancities.org/updated-nozzle-guidelines-for-2020-propane-autogas-vehicles/>; GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.com/docs/ELAFLEX_Pacific_GG40.pdf>; GasGuard Information 2.15: GG20 nozzle range (ELAFLEX, Oct 2015) <https://elaflex.com.au/dokumente/subsidiaries/au/Information/GasGuard_Information_2.15.pdf>; The ins and outs of autogas dispensers (Butane-Propane News) <https://bpnews.com/equipment/ins-outs-autogas-dispensers>
 
 
 # GG40 Part Numbers and Options: Latched, Unlatched and Inlet
 URL: https://propanenozzle.com/guides/gg40-part-numbers-and-options.html
-Product we sell.
+Reference guide.
 
 Summary: GasGuard codes follow a pattern: nozzle style, then options, then inlet. Distributors list the latched GG40 as GG40SL (S for strainer, L for hold-open latch) with a ¾" NPT inlet; the unlatched nozzle drops the L. Both versions are UL approved. ELAFLEX has not published a full GG40 code table yet, so confirm three things in words on every order: latch (yes or no), inlet thread, and whether you need a matching hose kit.
 
@@ -160,7 +159,7 @@ Pick latched where a trained operator stays with the nozzle and fills many vehic
 
 ## Spares and repair
 
-ELAFLEX describes the GG40 as low maintenance and simple to repair, with an 18-month manufacturer's warranty. A GG40 spare-parts list has not been published in the material we cite; ask for the service manual with your quote if you plan to repair in-house.
+ELAFLEX describes the GG40 as low maintenance and simple to repair, with an 18-month manufacturer's warranty. A GG40 spare-parts list has not been published in the material we cite; ask the supplier for the service manual if you plan to repair in-house.
 
 ## Ordering a GG40
 
@@ -168,9 +167,9 @@ ELAFLEX describes the GG40 as low maintenance and simple to repair, with an 18-m
 
  | Latch | Latched (hold-open) or unlatched. Both versions are UL approved, so the latch is a workflow choice: latched for attended fleet fueling where the operator stays with the nozzle; check your authority having jurisdiction for self-service sites.
 
- | Inlet | Distributor listings show ¾" NPT. Tell us the thread on your hose kit; we confirm the inlet on the quote. (Other inlet sizes are not yet published.)
+ | Inlet | Distributor listings show ¾" NPT. Check the thread on your hose kit against the nozzle inlet before ordering. (Other inlet sizes are not yet published.)
 
- | Hose kit | We can quote a matching ELAFLEX hose kit: LPG 16 S hose, ARK 19.3 pull-away and whip, built for the GG40. See autogas hose kits.
+ | Hose kit | ELAFLEX pairs the GG40 with LPG 16 S hose, an ARK 19.3 pull-away and a whip. See autogas hose kits.
 
  | Nozzle boot | The GG40 fits the existing NB-GG boot, so dispensers already fitted with one for a GasGuard ACME nozzle don't need a new boot.
 
@@ -187,7 +186,7 @@ Sources: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.c
 
 # Installing a GG40: Hose Kit, ARK 19.3 Pull-Away, Thread Sealing and Boot
 URL: https://propanenozzle.com/guides/gg40-installation-hose-and-boot.html
-Product we sell.
+Reference guide.
 
 Summary: ELAFLEX sells the GG40 as part of a hanging-hardware set: GG40 nozzle, ARK 19.3 pull-away (break-away) and UL-listed LPG 16 S hose. A competent installer connects the nozzle to the hose end with a non-permanent liquid thread sealant (ELAFLEX says no PTFE tape on GasGuard nozzles), tightens with spanners, pressurizes and leak-checks every joint, then hangs the nozzle in an NB-GG boot. The ARK 19.3 separates at a set pull and reconnects by hand.
 
@@ -225,7 +224,7 @@ Mount the ARK 19.3 between the whip and the delivery hose, with its lanyard anch
 
 ## Reed-switch dispensers
 
-Some dispensers start the pump from a reed switch in the nozzle boot that senses a magnet in the nozzle. ELAFLEX has not yet published whether the GG40 offers a magnet option; tell us when you order if your boot works that way and we'll confirm.
+Some dispensers start the pump from a reed switch in the nozzle boot that senses a magnet in the nozzle. ELAFLEX has not yet published whether the GG40 offers a magnet option; if your boot works that way, confirm the option with the supplier before ordering.
 
 GG40 figures on this page come from the ELAFLEX PACIFIC GG40 brochure (2025) and distributor listings. ELAFLEX has not published every number for the GG40 yet; where a figure is missing we say so instead of guessing. Confirm the current data sheet with your quote.
 
@@ -240,7 +239,7 @@ Sources: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.c
 
 # Will a GG40 Work With My Dispenser? K15 Hose Kits on Parafour and Others
 URL: https://propanenozzle.com/guides/gg40-dispenser-compatibility.html
-Product we sell.
+Reference guide.
 
 Summary: A GG40 fits any autogas dispenser whose hose kit ends in the nozzle's inlet thread (¾" NPT on distributor-listed GG40s) and whose boot is an NB-GG or similar. The dispenser doesn't care which nozzle hangs on it; the vehicles do. Parafour's P4-100, P4-150 and P4-200 are documented with the GG20 on a ¾" hose kit, so a K15 kit with a GG40 goes on the same hose connection; ask the dispenser supplier for the K15 version of the kit.
 
@@ -252,11 +251,11 @@ Summary: A GG40 fits any autogas dispenser whose hose kit ends in the nozzle's i
 
  | Pull-away | An ARK 19.3 or equivalent break-away between whip and delivery hose; the GG40 ships as part of ELAFLEX's set with it.
 
- | Boot and pump start | NB-GG boot fits. If the boot starts the pump with a reed switch, ask us whether your GG40 needs a magnet option (not yet published; we confirm on the quote).
+ | Boot and pump start | NB-GG boot fits. If the boot starts the pump with a reed switch, ask the supplier whether a GG40 magnet option exists (ELAFLEX has not yet published one).
 
 ## Parafour
 
-Parafour describes its P4-100, P4-150 and P4-200 as designed for the GasGuard GG20 on a ¾" autogas hose kit sold separately. The hose connection on the dispenser is the same whichever GasGuard nozzle is on the end of it, so a K15 hose kit with a GG40 fits the autogas hose position; the cylinder hose on a P4-150 keeps its cylinder nozzle. Ask Parafour or your distributor for the K15 version of the hose kit, or send us the dispenser model through the quote form and we'll quote the GG40 and a matching kit.
+Parafour describes its P4-100, P4-150 and P4-200 as designed for the GasGuard GG20 on a ¾" autogas hose kit sold separately. The hose connection on the dispenser is the same whichever GasGuard nozzle is on the end of it, so a K15 hose kit with a GG40 fits the autogas hose position; the cylinder hose on a P4-150 keeps its cylinder nozzle. Ask Parafour or your distributor for the K15 version of the hose kit.
 
 ## Other dispensers
 
@@ -272,7 +271,7 @@ Sources: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.c
 
 # GG40 Safety, Codes and Compliance: NFPA 58, K15 and UL
 URL: https://propanenozzle.com/guides/gg40-safety-codes-and-compliance.html
-Product we sell.
+Reference guide.
 
 Summary: NFPA 58 requires K15 quick-connect fill valves on autogas vehicles built or converted since 1 January 2020, and the GG40 is ELAFLEX's nozzle for them. Both latched and unlatched GG40s are UL approved. ELAFLEX states PPE is not necessary with the GG40 unless local codes require it. Emissions: the GG40 releases under 1 cm³ per disconnect by ELAFLEX's figure; the broader claim that K15 cuts fugitive emissions by about 76% versus ACME is an industry figure. Your authority having jurisdiction approves the installation.
 
@@ -313,9 +312,9 @@ Sources: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.c
 
 # Autogas Hose Kits for the GG40: Hose, Pull-Away and Whip
 URL: https://propanenozzle.com/guides/autogas-hose-kits.html
-Product we sell.
+Reference guide.
 
-Summary: A hose kit is everything between the dispenser outlet and the nozzle: a short whip hose, an ARK 19.3 pull-away (break-away) with lanyard, and the long delivery hose, assembled with the nozzle on the end. Propane Nozzle quotes ELAFLEX-based kits built for the GG40. ELAFLEX's LPG hose assemblies for the US and Canada are certified to UL 21 and CSA 8.1-2015, rated 350 psi working pressure with burst above 1750 psi. Tell us the dispenser, the delivery-hose length and the thread you need.
+Summary: A hose kit is everything between the dispenser outlet and the nozzle: a short whip hose, an ARK 19.3 pull-away (break-away) with lanyard, and the long delivery hose, assembled with the nozzle on the end. ELAFLEX's LPG hose assemblies for the US and Canada are certified to UL 21 and CSA 8.1-2015, rated 350 psi working pressure with burst above 1750 psi. A kit is specified by the dispenser, the delivery-hose length and the thread.
 
 ## What is in the kit
 
@@ -349,13 +348,13 @@ ELAFLEX calls this set its hanging hardware and sells it as a complete solution 
 
 ## Lengths and threads
 
-Distributor autogas kits for US dispensers are typically an 18" × ¾" whip plus a ¾" × 12' delivery hose, with the pull-away between them. Other lengths are built to order. Tell us the dispenser model, where the pull-away anchors, the hose length you need and the outlet thread on the dispenser; we confirm the configuration on the quote.
+Distributor autogas kits for US dispensers are typically an 18" × ¾" whip plus a ¾" × 12' delivery hose, with the pull-away between them. Other lengths are built to order. A supplier will need the dispenser model, where the pull-away anchors, the hose length and the outlet thread on the dispenser.
 
 ## Pull-away
 
 ELAFLEX's ARK 19 separates when the hose is pulled with 200 to 500 N regardless of internal pressure, closes valves on both sides, and can be reconnected by hand. The anchor point must withstand more than the maximum separation force. The 19.3 is the current version ELAFLEX pairs with the GG40.
 
-## What to measure before you ask for a quote
+## What to measure before you order a kit
 
 - Delivery hose length. From where the pull-away will hang to the farthest fill valve you need to reach, with slack for a bend no tighter than the hose's 80 mm radius. ELAFLEX's drawing shows 3 to 5 m delivery hoses.
 
@@ -389,9 +388,9 @@ Sources: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.c
 
 # GG40 Maintenance, Repair and Warranty
 URL: https://propanenozzle.com/guides/gg40-maintenance-and-warranty.html
-Product we sell.
+Reference guide.
 
-Summary: ELAFLEX describes the GG40 as low maintenance and simple to repair, with an 18-month manufacturer's warranty, and says the robust design is built for a longer lifetime. ELAFLEX has not yet published a GG40 inspection schedule or seal-kit number in the material we cite, so follow your site's LP-gas inspection routine, store the nozzle in its NB-GG boot, and ask for the GG40 service manual with your quote if you plan in-house repair.
+Summary: ELAFLEX describes the GG40 as low maintenance and simple to repair, with an 18-month manufacturer's warranty, and says the robust design is built for a longer lifetime. ELAFLEX has not yet published a GG40 inspection schedule or seal-kit number in the material we cite, so follow your site's LP-gas inspection routine, store the nozzle in its NB-GG boot, and ask the supplier for the GG40 service manual if you plan in-house repair.
 
 ## What ELAFLEX says
 
@@ -432,11 +431,11 @@ Sources: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.c
 
 # GG20 vs GG20H vs GG20DN: Which GasGuard Nozzle to Buy
 URL: https://propanenozzle.com/guides/gg20-vs-gg20h-vs-gg20dn.html
-Reference only (not sold).
+Reference guide.
 
 Summary: All three GG20 nozzles share the same body, 160 mm reach and 1¾" ACME coupling. The nose piece is the only difference. GG20 (single nose) flows the most, 63 L/min, and costs least; it suits trained operators. GG20H (hybrid nose) cuts lever force at 60 L/min for operators who fill all day. GG20DN (patented dual nose) seals even when the nozzle isn't fully tightened, so it is the one to use where the public or untrained staff fill.
 
-Reference only: Propane Nozzle no longer sells the GG20 range. US autogas vehicles built or converted since 2020 carry K15 valves, which take the GasGuard GG40; we sell the GG40 and matching hose kits.
+Reference only: Propane Nozzle no longer sells the GG20 range. US autogas vehicles built or converted since 2020 carry K15 valves, which take the GasGuard GG40.
 
 ## The short version
 
@@ -490,7 +489,7 @@ Sources: GasGuard Information 2.15: GG20 nozzle range (ELAFLEX, Oct 2015) <https
 
 # GasGuard GG20 Specifications: Complete Technical Data
 URL: https://propanenozzle.com/guides/gg20-specifications.html
-Reference only (not sold).
+Reference guide.
 
 Summary: The GasGuard GG20 is a 1¾" ACME LPG nozzle with a 160 mm (6.3 in) connector nut. Max working pressure 25 bar (362 psi), burst pressure above 100 bar (1450 psi), temperature range −40 °C to +110 °C (−40 °F to 230 °F), weight about 2.0 kg (4.4 lb). Flow is 63 L/min for the GG20 and 60 L/min for the GG20H and GG20DN at 12 bar. It is UL listed to UL 125 and built to AS/NZS 1596, AS/NZS 1425 and EN 12806 coupling dimensions.
 
@@ -563,7 +562,7 @@ Sources: GasGuard Information 2.15: GG20 nozzle range (ELAFLEX, Oct 2015) <https
 
 # GG20 Part Numbers Decoded: Nose Pieces, Inlets and Option Codes
 URL: https://propanenozzle.com/guides/gg20-part-numbers-and-options.html
-Reference only (not sold).
+Reference guide.
 
 Summary: A GasGuard 1¾" ACME part number is built from nozzle style (GG1 or GG20), nose piece (E, H or DN), then options: J magnet, S strainer, L hold-open latch, followed by inlet size. In the ELAFLEX catalogue the GG20 types are GG20.2 / GG20.3, GG20H.2 / GG20H.3 and GG20DN.2 / GG20DN.3, where .2 is ½" NPT female and .3 is ¾" NPT female. Extra suffixes add J (magnet), L (latch), G (splashguard) or B (hard-anodized connector with brass ACME insert). Distributors don't all write these codes the same way, so confirm nose piece, latch and inlet in words before ordering.
 
@@ -657,7 +656,7 @@ Sources: GasGuard Information 6.15: part number breakdown (ELAFLEX) <https://ela
 
 # Installing a GG20: Hose, Thread Sealing, Safety Break and Boot
 URL: https://propanenozzle.com/guides/gg20-installation-and-hose-assembly.html
-Reference only (not sold).
+Reference guide.
 
 Summary: The GG20 ships ready to use and must be installed by competent personnel under local codes. ELAFLEX says not to use PTFE tape on the threads, because it doesn't conduct static well and can shed particles; use a non-permanent liquid thread sealant, tighten with spanners, then leak test under pressure with a foaming agent and run an operational test. ELAFLEX recommends its LPG 16 S hose, an ARK 19 Mod.2 safety break and the NB-GG nozzle boot. Fill point adaptors are not recommended.
 
@@ -714,7 +713,7 @@ Sources: Installation and Operating Manual, GG1 & GG20 series (ELAFLEX PACIFIC, 
 
 # How to Fill Forklift Cylinders and RVs with a GasGuard GG20
 URL: https://propanenozzle.com/guides/how-to-fill-forklift-cylinders-and-rvs-with-gg20.html
-Reference only (not sold).
+Reference guide.
 
 Summary: To use a GG20: shut off the engine, check the fill point and nozzle seals are clean and undamaged, put on gloves and safety glasses, align the nozzle with the fill valve, screw the connector nut clockwise until firm, pull the lever to fill, and release it to stop. When finished, release the lever, unscrew the nut counter-clockwise keeping hands clear of the small gas release, and return the nozzle to its boot. Stop immediately if gas escapes continuously. The nozzle does not control fill level; follow the filling procedure for the container.
 
@@ -773,7 +772,7 @@ Sources: Installation and Operating Manual, GG1 & GG20 series (ELAFLEX PACIFIC, 
 
 # GG20 Inspection and Maintenance Schedule: Daily, 6 to 12 Months, 24 Months
 URL: https://propanenozzle.com/guides/gg20-inspection-and-maintenance.html
-Reference only (not sold).
+Reference guide.
 
 Summary: ELAFLEX recommends three levels of care for GG1 and GG20 nozzles: a daily visual check by trained personnel (coupling clean and undamaged, swivel turns, nose piece O-ring intact), a full inspection every 6 to 12 months (seals, connector nut and pawl, swivel grub screw, valve movement, leak test with soapy water on a blanked 1¾" ACME adaptor), and a complete seal kit replacement every 24 months. The GG20 series seal kit is listed as GG3.
 
@@ -826,7 +825,7 @@ Sources: Installation and Operating Manual, GG1 & GG20 series (ELAFLEX PACIFIC, 
 
 # GG20 Repair and Pressure Testing: What the Service Manual Covers
 URL: https://propanenozzle.com/guides/gg20-repair-and-testing.html
-Reference only (not sold).
+Reference guide.
 
 Summary: The GG20 repair manual is written for authorized distributors, OEMs and service centres. It breaks the nozzle into the GG27 connector, GG5 lever, LG24 valve, LG2 inlet swivel and body assemblies, specifies three lubricants and Loctite 263, and requires a static test at 12 to 18 bar (174 to 260 psi) under water with a 27 N·m (20 ft·lb) bending load on the swivel, then a dynamic flow test with propane. Nitrogen or compressed air can substitute for LPG in testing. Repairs should be done by a qualified service shop.
 
@@ -903,7 +902,7 @@ Sources: GG20 Repair & Maintenance Manual (ELAFLEX PACIFIC / L.G. Equipment) <ht
 
 # GG20 Troubleshooting: Leaks, Hard Connections, No Flow, Stiff Lever
 URL: https://propanenozzle.com/guides/gg20-troubleshooting.html
-Reference only (not sold).
+Reference guide.
 
 Summary: A small gas release on disconnect is normal (1.7 to 1.9 cm³). A continuous leak is not: release the lever, hit the emergency stop, clear the area and take the nozzle out of service. If the nozzle won't thread on smoothly, disconnect and retry; never force it, and check for a damaged or worn fill point. Low or no flow usually means the coupling isn't fully engaged, a clogged strainer, or a dispenser issue. A pump that won't start on a reed-switch dispenser points to a missing J magnet.
 
@@ -937,7 +936,7 @@ Sources: Installation and Operating Manual, GG1 & GG20 series (ELAFLEX PACIFIC, 
 
 # GG20 Safety, Codes and Compliance: UL 125, NFPA 58, Latches and Rule 1177
 URL: https://propanenozzle.com/guides/gg20-safety-codes-and-compliance.html
-Reference only (not sold).
+Reference guide.
 
 Summary: The GG20, GG20H and GG20DN are UL listed to UL 125, and ELAFLEX states the GG1/GG20 series meet NFPA 58 among other standards. The optional hold-open latch is not covered by the UL listing and is not allowed everywhere. Release on disconnect is 1.7 to 1.9 cm³, under the 4 cm³ limit that defines a low-emission connector in South Coast AQMD Rule 1177. Your authority having jurisdiction has the final word on any installation.
 
@@ -984,7 +983,7 @@ Sources: GasGuard Information 2.15: GG20 nozzle range (ELAFLEX, Oct 2015) <https
 
 # Will a GG20 Work With My Dispenser? Compatibility Checklist
 URL: https://propanenozzle.com/guides/gg20-dispenser-compatibility.html
-Reference only (not sold).
+Reference guide.
 
 Summary: A GG20 fits any LPG dispenser whose hose ends in a ½" or ¾" NPT male thread and runs within the nozzle's 25 bar (362 psi) rating, as long as the thing being filled has a 1¾" ACME fill valve. Parafour designs its P4-100, P4-150 and P4-200 dispensers for the GG20. Check three things: the fill valve style, the hose-end thread, and whether the dispenser starts its pump from a reed switch in the nozzle boot (then order the J magnet option).
 
@@ -1012,7 +1011,7 @@ A 2016 Houston-Galveston Clean Cities propane presentation lists a Gilbarco-base
 
 ## Other dispensers
 
-If your dispenser isn't named here, check the three items above against its manual or spec sheet. The dispenser maker can confirm the hose-end thread and whether the boot uses a reed switch. Send us the make and model through the quote form and we'll check before you order.
+If your dispenser isn't named here, check the three items above against its manual or spec sheet. The dispenser maker can confirm the hose-end thread and whether the boot uses a reed switch.
 
 ## Filling cylinders from the same dispenser
 
@@ -1032,7 +1031,7 @@ Sources: Dispensers (Parafour) <https://parafour.com/dispensers/>; P4-100 Single
 
 # GG20 on the Parafour P4-075 Dispenser
 URL: https://propanenozzle.com/guides/gg20-parafour-p4-075.html
-Reference only (not sold).
+Reference guide.
 
 Summary: Parafour lists the P4-075 as a single-hose autogas dispenser (its site menu also calls it a slim-line fleet dispenser). Parafour hasn't published which nozzle it ships for, so check the unit before ordering: if the vehicles you fill have 1¾" ACME fill valves and the hose ends in ½" or ¾" NPT, a GG20 fits. Vehicles with K15 quick-connect fill valves need a GG40 instead.
 
@@ -1048,7 +1047,7 @@ Parafour's dispenser lineup lists the P4-075 as a single-hose autogas dispenser,
 
 - Check the nozzle boot. If lifting the nozzle starts the pump through a reed switch, order the J magnet option.
 
-If the dispenser already has a nozzle on it, the part number on the nozzle body tells you what was fitted. Send it to us through the quote form and we'll match it.
+If the dispenser already has a nozzle on it, the part number on the nozzle body tells you what was fitted. The part number guide decodes it.
 
 ## Ordering the right GG20
 
@@ -1072,7 +1071,7 @@ Sources: Dispensers (Parafour) <https://parafour.com/dispensers/>; GasGuard Info
 
 # GG20 on the Parafour P4-100 Single Hose Autogas Dispenser
 URL: https://propanenozzle.com/guides/gg20-parafour-p4-100.html
-Reference only (not sold).
+Reference guide.
 
 Summary: Yes, the GG20 is the nozzle the P4-100 is designed for. Parafour describes the P4-100 as a single-hose autogas dispenser built for the GasGuard GG20 nozzle. Pick the nose piece for who will be filling (GG20, GG20H or GG20DN), match the inlet to the hose end (½" or ¾" NPT), and add the J magnet only if the boot uses a reed switch.
 
@@ -1110,7 +1109,7 @@ One hose means one product: autogas vehicles with 1¾" ACME fill valves. If you 
 
 ## Hose kits are a separate purchase
 
-Distributor listings for Parafour's -L dispensers show them shipping without hoses or a nozzle kit. One retailer lists a Parafour autogas hose and nozzle kit (HK-0021) with a pull-away and lanyard, an 18" × ¾" LP whip, a ¾" × 12' delivery hose and a GG20L nozzle (the L is the hold-open latch option). Your dispenser supplier or LP-gas installer supplies and assembles the hose; Propane Nozzle quotes the GG20 nozzle itself.
+Distributor listings for Parafour's -L dispensers show them shipping without hoses or a nozzle kit. One retailer lists a Parafour autogas hose and nozzle kit (HK-0021) with a pull-away and lanyard, an 18" × ¾" LP whip, a ¾" × 12' delivery hose and a GG20L nozzle (the L is the hold-open latch option). Your dispenser supplier or LP-gas installer supplies and assembles the hose.
 
 Parafour details on this page come from Parafour's product pages and distributor listings. Specs change; confirm the current configuration with Parafour or your distributor before you order.
 
@@ -1125,7 +1124,7 @@ Sources: P4-100 Single Hose Autogas Dispenser (Parafour) <https://parafour.com/p
 
 # GG20 on the Parafour P4-150 Dual Product Dispenser
 URL: https://propanenozzle.com/guides/gg20-parafour-p4-150.html
-Reference only (not sold).
+Reference guide.
 
 Summary: Yes. Parafour designs the P4-150 single-meter, dual-hose dispenser for the GasGuard GG20 on its autogas hose, with a separate cylinder fill nozzle on the other hose. A selector switch picks the hose and the two products can be priced separately. The GG20's 160 mm reach is also built for forklift cylinders with recessed 1¾" ACME valves.
 
@@ -1165,7 +1164,7 @@ The autogas hose. That's the hose Parafour designs around the GG20, for vehicles
 
 ## Hose kits are a separate purchase
 
-Distributor listings for Parafour's -L dispensers show them shipping without hoses or a nozzle kit. One retailer lists a Parafour autogas hose and nozzle kit (HK-0021) with a pull-away and lanyard, an 18" × ¾" LP whip, a ¾" × 12' delivery hose and a GG20L nozzle (the L is the hold-open latch option). Your dispenser supplier or LP-gas installer supplies and assembles the hose; Propane Nozzle quotes the GG20 nozzle itself.
+Distributor listings for Parafour's -L dispensers show them shipping without hoses or a nozzle kit. One retailer lists a Parafour autogas hose and nozzle kit (HK-0021) with a pull-away and lanyard, an 18" × ¾" LP whip, a ¾" × 12' delivery hose and a GG20L nozzle (the L is the hold-open latch option). Your dispenser supplier or LP-gas installer supplies and assembles the hose.
 
 Parafour details on this page come from Parafour's product pages and distributor listings. Specs change; confirm the current configuration with Parafour or your distributor before you order.
 
@@ -1180,7 +1179,7 @@ Sources: P4-150 Dual Product Dispenser (Parafour) <https://parafour.com/p4-150-d
 
 # GG20 on the Parafour P4-200 Dual Hose Autogas Dispenser
 URL: https://propanenozzle.com/guides/gg20-parafour-p4-200.html
-Reference only (not sold).
+Reference guide.
 
 Summary: Yes. Parafour describes the P4-200 as a dual-hose autogas dispenser designed for the GasGuard GG20 nozzle, so you need two GG20 nozzles, one per hose. It's laid out for two fueling lanes. Match the nose piece to who fills each lane: GG20DN where the public fills, GG20 or GG20H where trained staff fill.
 
@@ -1218,7 +1217,7 @@ Each hose needs its own GG20, and they don't have to match. If one lane serves t
 
 ## Hose kits are a separate purchase
 
-Distributor listings for Parafour's -L dispensers show them shipping without hoses or a nozzle kit. One retailer lists a Parafour autogas hose and nozzle kit (HK-0021) with a pull-away and lanyard, an 18" × ¾" LP whip, a ¾" × 12' delivery hose and a GG20L nozzle (the L is the hold-open latch option). Your dispenser supplier or LP-gas installer supplies and assembles the hose; Propane Nozzle quotes the GG20 nozzle itself.
+Distributor listings for Parafour's -L dispensers show them shipping without hoses or a nozzle kit. One retailer lists a Parafour autogas hose and nozzle kit (HK-0021) with a pull-away and lanyard, an 18" × ¾" LP whip, a ¾" × 12' delivery hose and a GG20L nozzle (the L is the hold-open latch option). Your dispenser supplier or LP-gas installer supplies and assembles the hose.
 
 Parafour details on this page come from Parafour's product pages and distributor listings. Specs change; confirm the current configuration with Parafour or your distributor before you order.
 
@@ -1233,7 +1232,7 @@ Sources: P4-200 Dual Hose Dispenser (Parafour) <https://parafour.com/p4-200-dual
 
 # GasGuard Family Compared: GG1, GG20, GG30, GG40 and ZVG 2
 URL: https://propanenozzle.com/guides/gasguard-family-gg1-gg20-gg30-gg40.html
-Reference only (not sold on its own).
+Reference guide.
 
 Summary: Pick the nozzle by the fill valve. 1¾" ACME: GG1 (125 mm reach) for normal fill points, GG20 (160 mm) for recessed ones like forklift cylinders and RVs. Bayonet (EN 12806): GG30. K15 / Euro quick connect used on new US vehicles: GG40, or the ZVG 2 EURO UL. The ACME nozzles share nose piece options (single, hybrid, dual) and ratings.
 
@@ -1257,7 +1256,7 @@ Same function, same nose pieces, same ratings. The GG20 adds 35 mm to the connec
 
 ## Where the others fit
 
-The GG30 serves bayonet fill points and has a 4-slot front and redesigned nose piece; ELAFLEX states it reduces released gas on closure by 23% versus its predecessor. The GG40 is ELAFLEX's nozzle for the US and Canadian K15 quick-connect systems: up to 17 GPM, under 1 cm³ released on disconnect, lighter lever than the ACME nozzles, UL approved latched or unlatched, and it fits the same NB-GG boot. It is the nozzle Propane Nozzle sells; see the GG40 overview. The ZVG 2 EURO UL is ELAFLEX's UL-listed push-in nozzle; latched versions are covered by UL 125 and UL 567. See ZVG 2 nozzles.
+The GG30 serves bayonet fill points and has a 4-slot front and redesigned nose piece; ELAFLEX states it reduces released gas on closure by 23% versus its predecessor. The GG40 is ELAFLEX's nozzle for the US and Canadian K15 quick-connect systems: up to 17 GPM, under 1 cm³ released on disconnect, lighter lever than the ACME nozzles, UL approved latched or unlatched, and it fits the same NB-GG boot. See the GG40 overview. The ZVG 2 EURO UL is ELAFLEX's UL-listed push-in nozzle; latched versions are covered by UL 125 and UL 567. See ZVG 2 nozzles.
 
 ## Shared ratings and options
 
@@ -1275,7 +1274,7 @@ Sources: ELAFLEX catalogue pages 567-574: GasGuard GG1, GG20, GG30, ZVG 2 EURO U
 
 # Replacing a GasGuard LG20 with a GG20
 URL: https://propanenozzle.com/guides/lg20-to-gg20-replacement.html
-Reference only (not sold).
+Reference guide.
 
 Summary: ELAFLEX states the GG20, GG20H and GG20DN supersede the GasGuard LG20 range. To order the right replacement, match four things from the old nozzle: the nose piece (single, hybrid or dual), the inlet thread (½" or ¾" NPT female), whether it had a latch, and whether your dispenser needs a magnet for a reed switch. Current GG20s have the strainer fitted as standard.
 
@@ -1307,7 +1306,7 @@ Sources: GasGuard Information 2.15: GG20 nozzle range (ELAFLEX, Oct 2015) <https
 
 # LPG Nozzle Glossary: Terms Used in GG20 Documentation
 URL: https://propanenozzle.com/guides/gg20-glossary.html
-Reference only (not sold).
+Reference guide.
 
 Summary: Short definitions of the terms used across GasGuard GG20 documentation, from 1¾" ACME and nozzle reach to release volume, nose piece types, reed switches, safety breaks and UL 125.
 
@@ -1367,7 +1366,7 @@ Sources: GasGuard Information 2.15: GG20 nozzle range (ELAFLEX, Oct 2015) <https
 
 # ELAFLEX LPG 16 S and LPG 16 Autogas Hoses: Specifications, Markings and Pressure Drop
 URL: https://propanenozzle.com/guides/elaflex-lpg-16-autogas-hoses.html
-Reference only (not sold on its own).
+Reference guide.
 
 Summary: LPG 16 S and LPG 16 are ELAFLEX's dispenser hoses for propane, butane and their mixtures, built to EN 1762. Both have a 16 mm (5/8") bore and a 26 mm outside diameter, weigh about 0.5 kg per metre, and are rated 25 bar working pressure, 40 bar test pressure, burst above 100 bar, with an 80 mm bend radius. LPG 16 S is the standard type, rated -30 °C to +70 °C with very low permeation. LPG 16 has a pricked cover and is rated -40 °C to +70 °C, which makes it the cold-region type.
 
@@ -1447,13 +1446,13 @@ The step from a 13 mm to a 16 mm bore cuts the loss by roughly two thirds at the
 
 ## Where the hose sits in the dispenser kit
 
-The same catalogue page draws the complete kit for an LPG dispenser: the nozzle, a colour sleeve and an anti-kink sleeve at the nozzle end of the hose, the delivery hose, an ARK 19 safety break, a short connection hose with a reusable or non-reusable coupling, and a nozzle boot on the dispenser. Each part has its own guide: ARK 19 pull-away and boots, sleeves and nozzle guards. For the kit we quote with the GG40, see autogas hose kits.
+The same catalogue page draws the complete kit for an LPG dispenser: the nozzle, a colour sleeve and an anti-kink sleeve at the nozzle end of the hose, the delivery hose, an ARK 19 safety break, a short connection hose with a reusable or non-reusable coupling, and a nozzle boot on the dispenser. Each part has its own guide: ARK 19 pull-away and boots, sleeves and nozzle guards. For the kit ELAFLEX pairs with the GG40, see autogas hose kits.
 
 ## US hose assemblies
 
 Catalogue page 116 describes the hose as ELAFLEX sells it internationally. For the US and Canada ELAFLEX US publishes a separate sheet, Information 1.19, covering its UL 21 / CSA 8.1 hose assemblies; figures from that sheet are quoted on the hose kit guide. Where the two differ, the UL sheet governs a US installation.
 
-Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX's figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX's international range and is subject to change without notice. Propane Nozzle is an independent reseller and quotes the GG40 and GG40 hose kits; this page is reference.
+Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX's figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX's international range and is subject to change without notice. Propane Nozzle is an independent publication and sells nothing; this page is reference.
 
 ## Q: What size is ELAFLEX LPG 16 hose?
 A: 16 mm (5/8") inside diameter and about 26 mm outside diameter, weighing about 0.5 kg per metre, per ELAFLEX catalogue page 116.
@@ -1475,7 +1474,7 @@ Sources: ELAFLEX catalogue page 116: LPG 16 S / LPG 16 autogas hoses (hose marki
 
 # ELAFLEX ARK 19 Safety Break (Pull-Away): Specifications, Part Numbers and Hose Couplings
 URL: https://propanenozzle.com/guides/elaflex-ark-19-safety-break-pull-away.html
-Reference only (not sold on its own).
+Reference guide.
 
 Summary: The ARK 19 is ELAFLEX's DN 19 safety break for LPG dispenser hoses, called a pull-away or break-away in the US. It sits between a short connection hose and the long delivery hose, separates at an axial pull of 200 to 500 N in line with EN 14678-1, closes both halves automatically, and can be pushed back together under pressure without tools. It is rated 25 bar working pressure for propane and butane up to 50 L/min, -25 °C to +70 °C, and weighs about 1.05 kg. The ARK 19.3 is the version with ¾" NPT female threads.
 
@@ -1559,7 +1558,7 @@ Page 563 also lists the brass ferrule-type couplings ELAFLEX fits to LPG 16 hose
 
 The catalogue says the ARK can be reassembled under pressure without tools; it does not give an inspection procedure. Before reconnecting, a qualified LP-gas technician should check both halves, the hose, the nozzle and the dispenser connection for damage, and follow ELAFLEX's ARK 19 manual and your site procedure.
 
-Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX's figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX's international range and is subject to change without notice. Propane Nozzle is an independent reseller and quotes the GG40 and GG40 hose kits; this page is reference.
+Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX's figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX's international range and is subject to change without notice. Propane Nozzle is an independent publication and sells nothing; this page is reference.
 
 ## Q: At what force does the ELAFLEX ARK 19 separate?
 A: At an axial pull of 200 N up to 500 N, corresponding to EN 14678-1, per ELAFLEX catalogue page 563.
@@ -1581,7 +1580,7 @@ Sources: ELAFLEX catalogue pages 563-564: safety break ARK 19, LPG 16 hose and c
 
 # LPG Dispenser Kit Parts: NB-GG Nozzle Boot, Sleeves and Nozzle Guards
 URL: https://propanenozzle.com/guides/lpg-dispenser-kit-boots-sleeves-and-nozzle-guards.html
-Reference only (not sold on its own).
+Reference guide.
 
 Summary: ELAFLEX draws the same kit around every LPG nozzle: a nozzle boot on the dispenser (NB-GG for GasGuard nozzles, NB-ZVG for ZVG nozzles), a KS 16 anti-kink sleeve and a CS 16 colour sleeve at the nozzle end of the hose, and a BS 19 break sleeve over the ARK 19 safety break. Three nozzle options are described as guards: a magnet built into the nozzle guard for reed-switch dispensers, a soft PVC splashguard on the GasGuard ACME and bayonet nozzles, and the EA 866 scuffguard on ZVG 2 nozzles. The GG40 fits the existing NB-GG boot.
 
@@ -1637,7 +1636,7 @@ Some dispensers start the pump when a reed switch in the boot senses a magnet in
 
 - Special connector: a hard anodised alloy connector with a brass, non-guided ACME thread insert, on the GG1 and GG20.
 
-Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX's figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX's international range and is subject to change without notice. Propane Nozzle is an independent reseller and quotes the GG40 and GG40 hose kits; this page is reference.
+Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX's figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX's international range and is subject to change without notice. Propane Nozzle is an independent publication and sells nothing; this page is reference.
 
 ## Q: What is the ELAFLEX NB-GG?
 A: The nozzle boot for GasGuard nozzles: the holster the nozzle hangs in on the dispenser. ELAFLEX states the GG40 is compatible with the existing NB-GG boot.
@@ -1662,9 +1661,9 @@ Sources: ELAFLEX catalogue page 116: LPG 16 S / LPG 16 autogas hoses (hose marki
 
 # ELAFLEX ZVG 2 LPG Nozzles: ACME, DISH, EURO, EURO UL and K Compared
 URL: https://propanenozzle.com/guides/elaflex-zvg-2-lpg-nozzles.html
-Reference only (not sold on its own).
+Reference guide.
 
-Summary: The ZVG 2 is ELAFLEX's modular LPG vehicle nozzle: one body with interchangeable couplings. ACME (1¾" thread), DISH (Italian claw) and EURO (push-in, EN 13760) versions flow up to 50 L/min at 25 bar. The ZVG 2 EURO UL is the UL-listed push-in nozzle to ISO 19825, weighing about 1.41 kg and releasing under 1 cm³; latched versions are covered by UL 125 and UL 567. The ZVG 2 K is a second push-in version at about 1.55 kg. Propane Nozzle does not sell the ZVG 2; for K15 vehicles we sell the GasGuard GG40.
+Summary: The ZVG 2 is ELAFLEX's modular LPG vehicle nozzle: one body with interchangeable couplings. ACME (1¾" thread), DISH (Italian claw) and EURO (push-in, EN 13760) versions flow up to 50 L/min at 25 bar. The ZVG 2 EURO UL is the UL-listed push-in nozzle to ISO 19825, weighing about 1.41 kg and releasing under 1 cm³; latched versions are covered by UL 125 and UL 567. The ZVG 2 K is a second push-in version at about 1.55 kg.
 
 ## The five versions
 
@@ -1746,7 +1745,7 @@ Catalogue pages 562 and 574 are exploded drawings with a part number against eve
 
 Both are push-on nozzles from the same manufacturer, and both publish a gas release under 1 cm³. The catalogue rates the ZVG 2 range at up to 50 L/min; ELAFLEX's GG40 brochure gives up to 17 GPM, about 64 L/min, and says the GG40 was designed for the US and Canadian K15 systems with latched and unlatched versions both UL approved. Propane Nozzle sells the GG40; see the GG40 overview.
 
-Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX's figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX's international range and is subject to change without notice. Propane Nozzle is an independent reseller and quotes the GG40 and GG40 hose kits; this page is reference.
+Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX's figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX's international range and is subject to change without notice. Propane Nozzle is an independent publication and sells nothing; this page is reference.
 
 ## Q: What is the ELAFLEX ZVG 2?
 A: A modular LPG vehicle refuelling nozzle: one body with ACME, DISH (Italian claw), EURO push-in, EURO UL or K couplings, rated up to 50 L/min at 25 bar working pressure.
@@ -1760,15 +1759,15 @@ A: About 1.5 kg (ACME), 1.2 kg (DISH), 1.4 kg (EURO), 1.41 kg (EURO UL) and 1.55
 ## Q: What does the D suffix mean on a ZVG 2?
 A: Without hold-open latch: a 'deadman' type that ELAFLEX says is required at some dispensers.
 
-## Q: Does Propane Nozzle sell the ZVG 2?
-A: No. We keep this page as reference. For K15 quick-connect vehicles we sell the GasGuard GG40 and matching hose kits.
+## Q: Where is the ZVG 2 sold?
+A: Through ELAFLEX and its distributors. Propane Nozzle is a publication and sells nothing.
 
 Sources: ELAFLEX catalogue pages 561-562: LPG nozzle ZVG 2 and spare parts, rev. 7.2025 <https://propanenozzle.com/docs/ELAFLEX_CatPage561-564_ZVG2_ARK19.pdf>; ELAFLEX catalogue pages 567-574: GasGuard GG1, GG20, GG30, ZVG 2 EURO UL and ZVG 2 K, rev. 11.2022 <https://propanenozzle.com/docs/ELAFLEX_CatPage567-574_GasGuard_ZVG2_EURO_UL_K.pdf>; GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.com/docs/ELAFLEX_Pacific_GG40.pdf>
 
 
 # ELAFLEX Document Library: LPG Hoses, Pull-Aways, GasGuard and ZVG 2 Catalogue Pages
 URL: https://propanenozzle.com/guides/elaflex-documents.html
-Reference only (not sold on its own).
+Reference guide.
 
 Summary: Four ELAFLEX documents are hosted here as PDFs with a web version of each: the GG40 brochure, catalogue page 116 (LPG 16 hoses), pages 561 to 564 (ZVG 2 nozzle and ARK 19 safety break) and pages 567 to 574 (GasGuard nozzles, ZVG 2 EURO UL and ZVG 2 K). Further ELAFLEX manuals are linked on ELAFLEX's own sites.
 
@@ -1804,6 +1803,51 @@ Each web version copies the figures from the ELAFLEX page: dimensions, pressures
 
 ELAFLEX refers to several sheets from the pages above: Information 3.16 (LPG 16 S hose), Information 4.03 (hose couplings), Information 4.17 (scuffguards), Information 3.09 (ZVG 2 order numbers), and catalogue pages 203, 205 and 211 (couplings and sleeves). Ask ELAFLEX or request them with a quote.
 
-ELAFLEX and GasGuard are trademarks of their owners. The PDFs are ELAFLEX publications, copyright ELAFLEX, reproduced for reference; specifications are subject to change without notice. Propane Nozzle is an independent reseller.
+ELAFLEX and GasGuard are trademarks of their owners. The PDFs are ELAFLEX publications, copyright ELAFLEX, reproduced for reference; specifications are subject to change without notice. Propane Nozzle is an independent publication and sells nothing.
 
 Sources: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.com/docs/ELAFLEX_Pacific_GG40.pdf>; ELAFLEX catalogue page 116: LPG 16 S / LPG 16 autogas hoses (hose marking example dated 4Q-21) <https://propanenozzle.com/docs/ELAFLEX_CatPage116_LPG16_Autogas_Hoses.pdf>; ELAFLEX catalogue pages 561-562: LPG nozzle ZVG 2 and spare parts, rev. 7.2025 <https://propanenozzle.com/docs/ELAFLEX_CatPage561-564_ZVG2_ARK19.pdf>; ELAFLEX catalogue pages 563-564: safety break ARK 19, LPG 16 hose and couplings, rev. 11.2022 <https://propanenozzle.com/docs/ELAFLEX_CatPage561-564_ZVG2_ARK19.pdf>; ELAFLEX catalogue pages 567-574: GasGuard GG1, GG20, GG30, ZVG 2 EURO UL and ZVG 2 K, rev. 11.2022 <https://propanenozzle.com/docs/ELAFLEX_CatPage567-574_GasGuard_ZVG2_EURO_UL_K.pdf>
+
+
+# Why we think the GasGuard GG40 is the K15 nozzle to beat
+URL: https://propanenozzle.com/news/why-the-gg40-is-the-k15-nozzle-to-beat.html
+News article, 2026-12-31. Paragraphs marked 'Our view' are opinion.
+
+Summary: The GasGuard GG40 is ELAFLEX's push-on nozzle for K15 quick-connect fill valves. ELAFLEX publishes a flow rate of up to 17 GPM, less than 1 cm³ of gas released at disconnect, a lever lighter than its ACME nozzles and an 18-month warranty. It has not published the nozzle's weight or pressure rating. We rate it the K15 nozzle to beat on the strength of the published figures and the maker's record; that is our opinion, and the figures are below so you can form your own.
+
+Every propane autogas vehicle built or converted in the US since 1 January 2020 carries a K15 quick-connect fill valve, a change the industry traces to NFPA 58. A K15 valve takes a push-on nozzle. ELAFLEX's answer for the US and Canadian market is the GasGuard GG40, announced in its 2025 ELAFLEX PACIFIC brochure.
+
+## What ELAFLEX puts in writing
+
+The brochure is one page, and four of its lines carry numbers or standards a buyer can hold the maker to.
+
+What ELAFLEX publishes about the GG40 | | Nozzle | What | Published | Source
+ | ELAFLEX GasGuard GG40 | Flow rate | up to 17 GPM | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
+ | ELAFLEX GasGuard GG40 | Release on disconnect | less than 1 cm³ | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
+ | ELAFLEX GasGuard GG40 | Design standards | EN 13760, UN R 67, ISO 19825 | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
+ | ELAFLEX GasGuard GG40 | Warranty | 18 months | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
+
+Two more lines are comparative but unquantified: a lever effort "lower than the GasGuard ACME nozzles", and a design described as light and built for a longer lifetime. ELAFLEX gives no kilograms and no cycle count for either. Both latched and unlatched versions are described as UL approved.
+
+## How 17 GPM sits against ELAFLEX's other nozzles
+
+Published flow rate of ELAFLEX vehicle nozzles (GPM). ELAFLEX publishes the GG30 and ZVG 2 figures in litres per minute; converted at 3.785 L per US gallon. Figures are the makers' own published numbers, not our measurements.GasGuard GG4017 GPMGasGuard GG30 (bayonet)15.9 GPMZVG 213.2 GPM | | Nozzle or rule | Published figure | Source
+ | ELAFLEX GasGuard GG40 | up to 17 GPM | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
+ | ELAFLEX GasGuard GG30 (bayonet) | 60 L/min (about 15.9 GPM) | ELAFLEX catalogue pages 567-574, rev. 11.2022
+ | ELAFLEX ZVG 2 | up to 50 L/min (about 13.2 GPM) | ELAFLEX catalogue pages 561-562, rev. 7.2025
+
+The GG40's figure is the highest ELAFLEX publishes for a vehicle nozzle. The ZVG 2, its European workhorse, is rated to 50 L/min. A faster nozzle only fills faster if the pump, meter and hose upstream can deliver the flow, so read this as headroom, not as a promised fill time.
+
+## What is still missing
+
+ELAFLEX has not published the GG40's weight, its pressure rating, its temperature range or a service interval in the documents we hold. A specifier who needs those for an approval file should ask for the current data sheet. We will add each figure here when a document carries it.
+
+We rate the GG40 first among K15 nozzles. The reasons are the published flow and release figures, a lever ELAFLEX says is lighter than its own ACME range, and the fact that it drops into the NB-GG boot and ARK 19.3 pull-away that GasGuard sites already use. We have not bench-tested it against any other maker's nozzle, and no maker publishes a head-to-head test. Our ranking is a judgment from documents.
+
+## Q: What flow rate does the GasGuard GG40 have?
+A: ELAFLEX publishes a flow rate of up to 17 GPM for the GG40 in its 2025 brochure.
+
+## Q: How much gas does the GG40 release when disconnected?
+A: Less than 1 cm³ per disconnect, according to ELAFLEX's GG40 brochure.
+
+## Q: Has ELAFLEX published the GG40's weight?
+A: No. The brochure calls it light weight but gives no figure, and no ELAFLEX document we hold states one.
