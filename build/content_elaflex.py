@@ -31,7 +31,7 @@ LIBRARY = [
  ("ARK 19 / ARK 19 SS safety break manual", "ELAFLEX. Installation and operation of the pull-away.", "https://elaflex.de/dokumente/download/Manual/Manual_ARK19_ARK19SS.pdf", "elaflex-ark-19-safety-break-pull-away", False),
 ]
 
-NOTE = '<p class="note">Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX\'s figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX\'s international range and is subject to change without notice. Propane Nozzle is an independent reseller and quotes the GG40 and GG40 hose kits; this page is reference.</p>'
+NOTE = '<p class="note">Converted from the ELAFLEX catalogue page linked under Sources. Tables keep ELAFLEX\'s figures and units; where a number is read off a printed chart we say so. Catalogue data describes ELAFLEX\'s international range and is subject to change without notice. Propane Nozzle is an independent publication and sells nothing; this page is reference.</p>'
 
 ELAFLEX_ARTICLES = [
 
@@ -94,7 +94,7 @@ body="""
 <p>The step from a 13 mm to a 16 mm bore cuts the loss by roughly two thirds at the same flow, which is the argument for a 16 mm hose on a dispenser filling at autogas rates.</p>
 
 <h2>Where the hose sits in the dispenser kit</h2>
-<p>The same catalogue page draws the complete kit for an LPG dispenser: the nozzle, a colour sleeve and an anti-kink sleeve at the nozzle end of the hose, the delivery hose, an ARK 19 safety break, a short connection hose with a reusable or non-reusable coupling, and a nozzle boot on the dispenser. Each part has its own guide: <a href="/guides/elaflex-ark-19-safety-break-pull-away.html">ARK 19 pull-away</a> and <a href="/guides/lpg-dispenser-kit-boots-sleeves-and-nozzle-guards.html">boots, sleeves and nozzle guards</a>. For the kit we quote with the GG40, see <a href="/guides/autogas-hose-kits.html">autogas hose kits</a>.</p>
+<p>The same catalogue page draws the complete kit for an LPG dispenser: the nozzle, a colour sleeve and an anti-kink sleeve at the nozzle end of the hose, the delivery hose, an ARK 19 safety break, a short connection hose with a reusable or non-reusable coupling, and a nozzle boot on the dispenser. Each part has its own guide: <a href="/guides/elaflex-ark-19-safety-break-pull-away.html">ARK 19 pull-away</a> and <a href="/guides/lpg-dispenser-kit-boots-sleeves-and-nozzle-guards.html">boots, sleeves and nozzle guards</a>. For the kit ELAFLEX pairs with the GG40, see <a href="/guides/autogas-hose-kits.html">autogas hose kits</a>.</p>
 
 <h2>US hose assemblies</h2>
 <p>Catalogue page 116 describes the hose as ELAFLEX sells it internationally. For the US and Canada ELAFLEX US publishes a separate sheet, Information 1.19, covering its UL 21 / CSA 8.1 hose assemblies; figures from that sheet are quoted on the <a href="/guides/autogas-hose-kits.html">hose kit guide</a>. Where the two differ, the UL sheet governs a US installation.</p>
@@ -236,7 +236,7 @@ updated=ELAFLEX_UPDATED,
 title="ELAFLEX ZVG 2 LPG Nozzles: ACME, DISH, EURO, EURO UL and K Compared",
 nav="ZVG 2 nozzles",
 desc="ELAFLEX catalogue pages 561 and 573 as a web page: ZVG 2 ACME, DISH and EURO, the UL-listed ZVG 2 EURO UL and the ZVG 2 K. Ratings, weights, gas release, part numbers, options and pressure drop.",
-summary="The ZVG 2 is ELAFLEX's modular LPG vehicle nozzle: one body with interchangeable couplings. ACME (1¾\" thread), DISH (Italian claw) and EURO (push-in, EN 13760) versions flow up to 50 L/min at 25 bar. The ZVG 2 EURO UL is the UL-listed push-in nozzle to ISO 19825, weighing about 1.41 kg and releasing under 1 cm³; latched versions are covered by UL 125 and UL 567. The ZVG 2 K is a second push-in version at about 1.55 kg. Propane Nozzle does not sell the ZVG 2; for K15 vehicles we sell the GasGuard GG40.",
+summary="The ZVG 2 is ELAFLEX's modular LPG vehicle nozzle: one body with interchangeable couplings. ACME (1¾\" thread), DISH (Italian claw) and EURO (push-in, EN 13760) versions flow up to 50 L/min at 25 bar. The ZVG 2 EURO UL is the UL-listed push-in nozzle to ISO 19825, weighing about 1.41 kg and releasing under 1 cm³; latched versions are covered by UL 125 and UL 567. The ZVG 2 K is a second push-in version at about 1.55 kg.",
 body="""
 <h2>The five versions</h2>
 <table><thead><tr><th>Version</th><th>Coupling</th><th>Gas release</th><th>Weight</th><th>Temperature</th></tr></thead><tbody>
@@ -297,7 +297,7 @@ faqs=[("What is the ELAFLEX ZVG 2?", "A modular LPG vehicle refuelling nozzle: o
       ("Is the ZVG 2 EURO UL UL listed?", "Yes. ELAFLEX's catalogue shows it as Underwriters Laboratories listed, file reference MH17142, and states latched ZVG 2 EURO UL nozzles are covered by UL 125 and UL 567."),
       ("How much does a ZVG 2 weigh?", "About 1.5 kg (ACME), 1.2 kg (DISH), 1.4 kg (EURO), 1.41 kg (EURO UL) and 1.55 kg (K), per ELAFLEX's catalogue."),
       ("What does the D suffix mean on a ZVG 2?", "Without hold-open latch: a 'deadman' type that ELAFLEX says is required at some dispensers."),
-      ("Does Propane Nozzle sell the ZVG 2?", "No. We keep this page as reference. For K15 quick-connect vehicles we sell the GasGuard GG40 and matching hose kits.")],
+      ("Where is the ZVG 2 sold?", "Through ELAFLEX and its distributors. Propane Nozzle is a publication and sells nothing.")],
 sources=["cat561", "cat567", "gg40br"],
 ),
 
