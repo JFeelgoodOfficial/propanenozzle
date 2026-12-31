@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from content import ARTICLES, SRC, UPDATED
 from content_blog import POSTS, CHARTS, TABLES
-from competitors import FACTS, NOT_PUBLISHED
+from facts import FACTS, NOT_PUBLISHED
 
 ROOT = os.path.join(HERE, "..", "public")
 FN = os.path.join(HERE, "..", "functions")
@@ -121,7 +121,7 @@ HEAD = """<!doctype html>
 <body>
 """ + MAST.replace("{", "{{").replace("}", "}}")
 
-DISCLOSURE = f"{B} is an independent publication. It has no affiliation with ELAFLEX, Stäubli, RegO or any other company mentioned on it, is paid by none of them, and sells nothing. It reports on ELAFLEX nozzles from published documents, and every figure names its source. ELAFLEX, GasGuard, Stäubli and RegO are trademarks of their owners."
+DISCLOSURE = f"{B} is an independent publication. It has no affiliation with ELAFLEX or any other company mentioned on it, is paid by none of them, and sells nothing. It reports on ELAFLEX nozzles from published documents, and every figure names its source. ELAFLEX and GasGuard are trademarks of their owners."
 FOOT = f"""
 <footer class="foot"><div class="wrap">
   <p class="disclosure">{DISCLOSURE}</p>
@@ -203,8 +203,8 @@ def check_post(p):
         if not p.get(k): bad(f"missing {k}")
     for s_ in p["sources"]:
         if s_ not in SRC: bad(f"unknown source {s_!r}")
-    if not p.get("needs") and re.search(r"\b(Stäubli|Staubli|RegO|GPV ?14|FN135\d)\b", p["body"] + p["summary"] + p["desc"]) and not re.search(r"\[\[(chart|table):", p["body"]):
-        bad("names another maker's product without a sourced chart or table from competitors.py")
+    if re.search(r"St[äa]ubli|\bRegO\b|GPV ?14|FN135\d|competitor", p["title"] + p["body"] + p["summary"] + p["desc"] + " ".join(q + t for q, t in p["faqs"])):
+        bad("names another nozzle maker; this site covers ELAFLEX nozzles and related parts only")
     if re.search(r"\bbest\b|\bbetter than\b|\bsuperior\b|\boutperform|\bwe rate\b|\bwe recommend\b|class=\"view\"", p["title"] + p["summary"] + p["desc"] + p["body"], flags=re.I):
         bad('ranking or recommendation ("best", "better than", "superior", "outperform", "we rate", "we recommend"); this site reports published figures and does not rank nozzles')
     if len(p["desc"]) > 165: bad(f"description is {len(p['desc'])} characters; keep it under 165")
@@ -250,7 +250,7 @@ def newslist(posts, lead=None):
         for p in posts if p is not lead) + '</ol>'
 
 def next_line():
-    return f'<p class="nextup">Next article: {nice(QUEUED[0]["date"])}. A new one every three days.</p>' if QUEUED else '<p class="nextup">A new article every three days.</p>'
+    return f'<p class="nextup">Next article: {nice(QUEUED[0]["date"])}. A new one every week.</p>' if QUEUED else '<p class="nextup">A new article every week.</p>'
 
 def upnext():
     if not QUEUED: return ""
@@ -259,7 +259,7 @@ def upnext():
 def news_index():
     ld = json.dumps({"@context":"https://schema.org","@type":"Blog","name":f"{B} news","url":f"https://{D}/news/",
         "blogPost":[{"@type":"NewsArticle","headline":p["title"],"url":f"https://{D}{post_url(p)}","datePublished":p["date"]} for p in LIVE]}, ensure_ascii=False)
-    out = HEAD.format(title="ELAFLEX Autogas Nozzle News", desc="News and analysis on the ELAFLEX GasGuard GG40 and ZVG 2 propane autogas nozzles: published figures, comparisons and the K15 changeover. A new article every three days.", D=D, B=B, V=V, path="/news/", ld=ld, group="news_index")
+    out = HEAD.format(title="ELAFLEX Autogas Nozzle News", desc="News and analysis on the ELAFLEX GasGuard GG40 and ZVG 2 propane autogas nozzles: published figures, parts and the K15 changeover. A new article every week.", D=D, B=B, V=V, path="/news/", ld=ld, group="news_index")
     out += f'<main class="wrap article" id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">{B}</a> / News</nav><h1>News</h1><p class="lede">Articles on the ELAFLEX GasGuard GG40, the ZVG 2 and the hardware around them. Each one answers a single question from published documents.</p>{next_line()}{newslist(LIVE)}{upnext()}</main>' + FOOT
     return out
 
@@ -321,7 +321,7 @@ def front():
 </section>
 <section class="latest" aria-labelledby="latest-h">
   <h2 id="latest-h">{"Latest" if len(LIVE) > 1 else "Coming next"}</h2>
-  {next_line() if len(LIVE) > 1 or not QUEUED else '<p class="meta">A new article every three days. These are written and waiting for their date.</p>'}
+  {next_line() if len(LIVE) > 1 or not QUEUED else '<p class="meta">A new article every week. These are written and waiting for their date.</p>'}
   {newslist(LIVE[:7], lead=lead) if len(LIVE) > 1 else ''}
   {upnext()}
   <p><a class="more" href="/news/">All news</a> · <a class="more" href="/feed.xml">RSS feed</a></p>
@@ -337,7 +337,7 @@ def front():
 </section>
 <section class="method" aria-labelledby="method-h">
   <h2 id="method-h">How this site reports</h2>
-  <p>We read the maker's document before we print its number. Where a maker has not published a figure we say "not published" and draw no conclusion from the gap. Where another maker's published figure beats ELAFLEX's, we report it. We do not rank nozzles or recommend one over another. <a href="/about.html">More on how we work</a>.</p>
+  <p>We read the maker's document before we print its number. Where a maker has not published a figure we say "not published" and draw no conclusion from the gap. We do not rank nozzles or recommend one over another. <a href="/about.html">More on how we work</a>.</p>
 </section>
 </div></main>"""
     return out + FOOT
@@ -422,18 +422,15 @@ def about():
     held = "".join(f"<li>{html.escape(k)}: {html.escape(', '.join(v))}</li>" for k, v in NOT_PUBLISHED.items() if k.startswith("ELAFLEX"))
     out = HEAD.format(title="About and Sources", desc=f"Who runs {B}, what it covers, and how every figure is sourced.", D=D, B=B, V=V, path="/about.html", ld="{}", group="about")
     out += f"""<main class="wrap article" id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">{B}</a> / About</nav><h1>About this site</h1>
-<p class="lede">{B} is an independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard GG40 and the ZVG 2. It publishes a new article every three days and keeps a reference library of guides.</p>
+<p class="lede">{B} is an independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard GG40 and the ZVG 2. It publishes a new article every week and keeps a reference library of guides.</p>
 <h2>Where we stand</h2>
-<p>This site covers ELAFLEX nozzles because they are its subject, not because it has ranked them. We have no affiliation with ELAFLEX, Stäubli, RegO or any other company mentioned on this site, we are not paid by any of them or by any distributor, and this site sells nothing and carries no advertising or affiliate links. If any of that changes, this page and the footer of every page will say so first.</p>
+<p>This site covers ELAFLEX nozzles because they are its subject, not because it has ranked them. We have no affiliation with ELAFLEX or any other company mentioned on this site, we are not paid by any of them or by any distributor, and this site sells nothing and carries no advertising or affiliate links. If any of that changes, this page and the footer of every page will say so first.</p>
 <h2>How we source</h2>
 <p>Every figure on this site names the document it came from. A figure enters a chart or a comparison table only after someone has opened that document and read it there; a search result or a distributor's listing is not enough. Charts plot the makers' own published numbers. We run no test bench and say so under each chart.</p>
 <p>Where a maker has not published a figure we write "not published" and draw no conclusion from the gap. ELAFLEX figures we are still waiting for:</p>
 <ul>{held}</ul>
-<p>Where another maker's published figure is better than ELAFLEX's, we report it. An argument that hides the awkward number is not worth reading.</p>
-<h2>No rankings</h2>
-<p>We do not say which nozzle is best and we do not recommend one over another. We report what each maker has published and leave the choice to the reader and their installer.</p>
-<h2>Other makers</h2>
-<p>Stäubli, RegO and other companies make nozzles for the same fill valves. We name their products only alongside figures from their own documents. We do not test, disparage or speculate about them.</p>
+<h2>Scope</h2>
+<p>This site covers ELAFLEX nozzles and the parts used with them: hoses, pull-aways, boots and guards. It does not cover or compare other makers' products, and it does not recommend what to buy.</p>
 <h2>Corrections</h2>
 <p>When we find a figure here is wrong or out of date, we correct the page and note the change on it. This site does not publish a contact address. Makers and distributors are welcome to send current data sheets.</p>
 <h2>The chat</h2>
@@ -520,7 +517,7 @@ def main():
     outputs[os.path.join(FN, "_lib/kb.js")] = gen + "export const KB = " + json.dumps(k, ensure_ascii=False) + ";\n"
     outputs[os.path.join(FN, "_lib/site.js")] = gen + "export const SITE = " + json.dumps({"brand": B, "domain": D, "phone": PD}, ensure_ascii=False) + ";\n"
     def lines(key): return "".join(f"- [{a['title']}](https://{D}/guides/{a['slug']}.html): {a['desc']}\n" for a in ARTICLES if group_of(a) == key)
-    outputs[os.path.join(ROOT, "llms.txt")] = (f"# {B}: independent news and reference on ELAFLEX autogas nozzles\n\n> Independent publication covering the ELAFLEX GasGuard GG40 (K15 quick-connect) and ZVG 2 propane autogas nozzles. It has no affiliation with ELAFLEX or any other company it mentions and sells nothing. Every figure cites a manufacturer or regulator document; it does not rank nozzles. A new article every three days.\n\n## Start here\n- [About and sources](https://{D}/about.html)\n- [GasGuard GG40 reference](https://{D}/gg40/)\n- [GG20 reference](https://{D}/gg20/)\n- [Full knowledge base, plain text](https://{D}/knowledge/gasguard-kb.md)\n- [RSS feed](https://{D}/feed.xml)\n\n## News\n"
+    outputs[os.path.join(ROOT, "llms.txt")] = (f"# {B}: independent news and reference on ELAFLEX autogas nozzles\n\n> Independent publication covering the ELAFLEX GasGuard GG40 (K15 quick-connect) and ZVG 2 propane autogas nozzles. It has no affiliation with ELAFLEX or any other company it mentions and sells nothing. Every figure cites a manufacturer or regulator document; it does not rank nozzles. A new article every week.\n\n## Start here\n- [About and sources](https://{D}/about.html)\n- [GasGuard GG40 reference](https://{D}/gg40/)\n- [GG20 reference](https://{D}/gg20/)\n- [Full knowledge base, plain text](https://{D}/knowledge/gasguard-kb.md)\n- [RSS feed](https://{D}/feed.xml)\n\n## News\n"
         + "".join(f"- [{p['title']}](https://{D}{post_url(p)}) ({p['date']}): answers \"{p['question']}\" {p['desc']}\n" for p in LIVE)
         + "\n## GG40 and hose-kit guides\n" + lines("gg40") + "\n## ELAFLEX reference: hoses, pull-aways, boots, guards, ZVG 2\n" + lines("ref") + "\n## GG20 reference guides\n" + lines("gg20"))
     outputs[os.path.join(ROOT, "sitemap.xml")] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>https://{D}{p}</loc><lastmod>{d}</lastmod></url>\n" for p, d in paths) + "</urlset>\n"

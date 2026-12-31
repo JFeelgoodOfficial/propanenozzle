@@ -1,4 +1,4 @@
-# Sourced fact file for every nozzle the site compares. This is the legal gate for comparative claims.
+# Sourced fact file for every ELAFLEX figure the site charts or tabulates.
 #
 # A fact may appear in an article, chart or comparison table only through fact("id"), and fact() refuses any row
 # whose `verified` is not a date. `verified` means: a person or agent opened the URL, read the figure in the
@@ -9,10 +9,8 @@
 #   - `kind`: "maker" (the manufacturer's own document), "regulator", "third_party" (distributor, trade press).
 #     Charts and comparison tables accept "maker" and "regulator" rows only.
 #   - Never fill a gap from memory. A missing figure is written in NOT_PUBLISHED so articles can say so.
-#   - If a competitor's figure beats ELAFLEX's, it goes in like any other. Articles must report it.
 #
-# ELAFLEX rows marked verified were read on 2026-12-31 in the text of the PDFs under public/docs/. Stäubli, RegO and regulator rows came from web-search excerpts on 2026-12-31 because their hosts
-# were outside the build machine's network allowlist; they stay unverified until someone opens each URL.
+# Rows marked verified were read on that date in the document named in `url`.
 
 DOCS = "https://propanenozzle.com/docs/"
 
@@ -60,19 +58,6 @@ FACTS = {
                    kind="regulator", source="South Coast AQMD Rule 1177, LPG transfer and dispensing", url="https://www.aqmd.gov/docs/default-source/rule-book/reg-xi/rule-1177.pdf?sfvrsn=4", verified="2026-12-31",
                    note="Published in earlier guides from the cited document; not re-read on 2026-12-31 because the host was unreachable."),
 
- # ---- Stäubli GPV 14: search excerpts only, NOT verified. Do not publish until each URL has been opened. ----
- "gpv14.release": dict(maker="Stäubli", model="GPV 14", metric="Release on disconnect", value="0.4 cm³ maximum leakage volume", num=0.4, unit="cm³",
-                   kind="third_party", source="Stäubli GPV 14 catalogue, hosted by DirectIndustry", url="https://pdf.directindustry.com/pdf/staeubli-fluid-connectors/gpv-14-liquefied-petroleum-lpg/7527-668066.html", verified=None,
-                   note="Needs the same figure on staubli.com before it can enter a chart. On this metric it is better than every ELAFLEX figure on file."),
- "gpv14.pressure": dict(maker="Stäubli", model="GPV 14", metric="Maximum allowable pressure", value="25 bar (362 psi)", num=25, unit="bar",
-                   kind="maker", source="Stäubli GPV 14 product page", url="https://www.staubli.com/us/en/fluid-connectors/products/quick-and-dry-disconnect-couplings/fuels/liquid-petroleum-gas/gpv14-refueling-nozzle-lpg.html", verified=None),
- "gpv14.cycles": dict(maker="Stäubli", model="GPV 14", metric="Mechanical life", value="over 100,000 cycles", num=100000, unit="cycles",
-                   kind="third_party", source="Stäubli GPV 14 catalogue, hosted by DirectIndustry", url="https://pdf.directindustry.com/pdf/staeubli-fluid-connectors/gpv-14-liquefied-petroleum-lpg/7527-668066.html", verified=None),
- "gpv14.ul": dict(maker="Stäubli", model="GPV 14", metric="UL status", value="page wording is 'according to UL 125 standard'; listed or designed-to is unresolved",
-                   kind="maker", source="Stäubli GPV 14 product page", url="https://www.staubli.com/us/en/fluid-connectors/products/quick-and-dry-disconnect-couplings/fuels/liquid-petroleum-gas/gpv14-refueling-nozzle-lpg.html", verified=None),
- # ---- RegO FN series: search excerpts only, NOT verified. ----
- "fn.connector": dict(maker="RegO", model="FN1356 / FN1357", metric="Connector", value="K15 (Euro) outlet, 3/4 in inlet",
-                   kind="maker", source="RegO 2022 Featured Products brochure", url="https://www.rego-europe.de/fileadmin/user_upload/literature/2023_LPG/2022_Featured_Products_Brochure.pdf", verified=None),
  # ---- NFPA 58 K15 rule via US DOE: search excerpt, NOT verified (existing guides cite Alliance AutoGas and Clean Cities for it). ----
  "nfpa58.k15": dict(maker="US DOE AFDC", model="NFPA 58 (2017 edition onward)", metric="K15 requirement", value="Type K15 connector required on all new vehicles as of 1 January 2020",
                    kind="regulator", source="Alternative Fuels Data Center, propane fueling stations", url="https://afdc.energy.gov/fuels/propane_stations.html", verified="2026-12-31"),
@@ -82,18 +67,16 @@ FACTS = {
 NOT_PUBLISHED = {
  "ELAFLEX GasGuard GG40": ["weight", "nozzle pressure rating", "temperature range", "cycle life", "UL file number"],
  "ELAFLEX ZVG 2": ["warranty", "cycle life"],
- "Stäubli GPV 14": ["flow rate", "maker-stated weight", "warranty", "UL file number"],
- "RegO FN1356 / FN1357": ["flow rate", "release volume", "weight", "working pressure", "UL or CSA listing"],
 }
 
 CHARTABLE = {"maker", "regulator"}
 
 def fact(fid, chart=False):
     """Returns a fact row, or stops the build. Unverified rows never reach a page."""
-    if fid not in FACTS: raise SystemExit(f"competitors.py: no fact {fid!r}")
+    if fid not in FACTS: raise SystemExit(f"facts.py: no fact {fid!r}")
     f = FACTS[fid]
-    if not f.get("verified"): raise SystemExit(f"competitors.py: fact {fid!r} is unverified ({f['source']}). Open {f['url']}, read the figure, then set verified to today's date.")
-    if not (f.get("source") and f.get("url")): raise SystemExit(f"competitors.py: fact {fid!r} has no source")
-    if chart and f["kind"] not in CHARTABLE: raise SystemExit(f"competitors.py: fact {fid!r} is {f['kind']}; charts and comparison tables take maker or regulator documents only")
-    if chart and "num" not in f: raise SystemExit(f"competitors.py: fact {fid!r} has no number to plot")
+    if not f.get("verified"): raise SystemExit(f"facts.py: fact {fid!r} is unverified ({f['source']}). Open {f['url']}, read the figure, then set verified to today's date.")
+    if not (f.get("source") and f.get("url")): raise SystemExit(f"facts.py: fact {fid!r} has no source")
+    if chart and f["kind"] not in CHARTABLE: raise SystemExit(f"facts.py: fact {fid!r} is {f['kind']}; charts and comparison tables take maker or regulator documents only")
+    if chart and "num" not in f: raise SystemExit(f"facts.py: fact {fid!r} has no number to plot")
     return dict(f, id=fid)

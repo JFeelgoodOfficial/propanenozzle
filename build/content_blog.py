@@ -2,12 +2,10 @@
 # the rest, so a queue of dated articles releases itself one every three days.
 #
 # Editorial rules, enforced where the build can enforce them:
-#   - Every figure comes from build/competitors.py through a chart or fact table token, or from a guide already
+#   - Every figure comes from build/facts.py through a chart or fact table token, or from a guide already
 #     on the site with its source listed in `sources`. No number from memory.
-#   - A statement of fact about another maker's product needs a verified row in competitors.py. Until then the
-#     article lists that row in `needs` and stays a draft: the build skips it and says which fact blocks it.
+#   - ELAFLEX nozzles and related parts only. Do not name or allude to other nozzle makers.
 #   - No rankings or recommendations. The site reports what makers publish; it does not say which nozzle is best.
-#   - Where another maker's published figure is better than ELAFLEX's, say so.
 #   - One article, one question. `question` is the search or AI query it answers; no two articles share one.
 #
 # Tokens in `body`:  [[chart:NAME]] and [[table:NAME]] are filled from CHARTS / TABLES below.
@@ -48,7 +46,7 @@ POSTS = [
         ("Has ELAFLEX published the GG40's weight?", "No. The brochure calls it light weight but gives no figure, and no ELAFLEX document we hold states one.")],
   sources=["gg40br", "gg40news", "aag", "cat561", "cat567"]),
 
- dict(slug="gas-released-at-disconnect-push-on-vs-acme-vs-bayonet", date="2027-01-03", topic="Emissions",
+ dict(slug="gas-released-at-disconnect-push-on-vs-acme-vs-bayonet", date="2027-01-07", topic="Emissions",
   title="Push-on, screw-on or bayonet: how much propane escapes each time the nozzle comes off",
   nav="Gas released at disconnect",
   question="How much propane does an autogas nozzle release when you disconnect it?",
@@ -58,9 +56,9 @@ POSTS = [
 [[chart:release]]
 <h2>The connector sets the number</h2>
 <p>ELAFLEX builds nozzles for three connector families, and its catalogue shows the release volume moving with the connector. The screw-on ACME nozzles, GasGuard and ZVG 2 alike, sit at 1.7 to 1.9 cm³. The bayonet GG30 is higher at 2.2 cm³. The two push-on nozzles for K15 and EURO valves are both stated as less than 1 cm³.</p>
-<p>Read the top two bars with care. "Less than 1 cm³" is an upper bound. ELAFLEX does not say whether the GG40 releases 0.9 or 0.3, so the chart cannot rank the GG40 against the ZVG 2 EURO UL, and it cannot rank either against another maker's nozzle that publishes an exact figure below 1.</p>
+<p>Read the top two bars with care. "Less than 1 cm³" is an upper bound. ELAFLEX does not say whether the GG40 releases 0.9 or 0.3, so the chart cannot rank the GG40 against the ZVG 2 EURO UL.</p>
 <h2>Against the one published limit</h2>
-<p>South Coast AQMD Rule 1177, which covers LPG transfer in the Los Angeles basin, defines a low emission connector as one designed to release at most 4 cubic centimetres of LPG when disconnected. Every ELAFLEX figure on the chart is under that line: the bayonet GG30 at a little over half of it, the push-on nozzles at under a quarter. The rule sets a ceiling for one air district. It is not a national requirement, and being under it says nothing about how a nozzle compares with another maker's.</p>
+<p>South Coast AQMD Rule 1177, which covers LPG transfer in the Los Angeles basin, defines a low emission connector as one designed to release at most 4 cubic centimetres of LPG when disconnected. Every ELAFLEX figure on the chart is under that line: the bayonet GG30 at a little over half of it, the push-on nozzles at under a quarter. The rule sets a ceiling for one air district. It is not a national requirement.</p>
 <h2>What it adds up to</h2>
 <p>A school bus depot that makes 60 fills a day disconnects about 15,000 times in a 250-day year. At 1.7 cm³ that is roughly 25 litres of liquid propane released at the nozzle; at a bound of 1 cm³ it is under 15. Neither is a large volume. The operator's interest is as much the hand next to the fill valve as the air permit.</p>""",
   faqs=[("How much gas does a K15 push-on nozzle release at disconnect?", "ELAFLEX publishes less than 1 cm³ for both the GasGuard GG40 and the ZVG 2 EURO UL."),
@@ -68,7 +66,7 @@ POSTS = [
         ("Is less than 1 cm³ a measured figure?", "No. It is an upper bound published by the maker, so it cannot be ranked against an exact figure below 1 cm³.")],
   sources=["gg40br", "cat567", "cat561", "info215", "r1177"]),
 
- dict(slug="zvg-2-euro-ul-vs-gasguard-gg40", date="2027-01-06", topic="ZVG 2",
+ dict(slug="zvg-2-euro-ul-vs-gasguard-gg40", date="2027-01-14", topic="ZVG 2",
   title="ZVG 2 EURO UL or GasGuard GG40: ELAFLEX's two push-on nozzles compared",
   nav="ZVG 2 EURO UL vs GG40",
   question="What is the difference between the ELAFLEX ZVG 2 EURO UL and the GasGuard GG40?",
@@ -87,7 +85,7 @@ POSTS = [
         ("How much does the ZVG 2 EURO UL weigh?", "About 1.41 kg according to ELAFLEX's catalogue. ELAFLEX has not published a weight for the GG40.")],
   sources=["gg40br", "cat567", "cat561"]),
 
- dict(slug="gg40-warranty-and-maintenance-what-elaflex-says", date="2027-01-09", topic="GG40",
+ dict(slug="gg40-warranty-and-maintenance-what-elaflex-says", date="2027-01-21", topic="GG40",
   title="18 months and 'simple to repair': reading the GG40's warranty and maintenance claims",
   nav="GG40 warranty and maintenance",
   question="What is the warranty on the ELAFLEX GasGuard GG40 and how much maintenance does it need?",
@@ -106,7 +104,7 @@ POSTS = [
         ("How often are GasGuard ACME nozzles serviced?", "ELAFLEX's GG1 and GG20 manual sets a daily visual check, a full inspection every 6 to 12 months, and a seal kit every 24 months.")],
   sources=["gg40br", "manual", "rm"]),
 
- dict(slug="the-hose-kit-behind-the-nozzle-ark-19-lpg-16", date="2027-01-12", topic="Hose kits",
+ dict(slug="the-hose-kit-behind-the-nozzle-ark-19-lpg-16", date="2027-01-28", topic="Hose kits",
   title="The nozzle is a third of it: the ELAFLEX pull-away and hose behind a GG40",
   nav="Pull-away and hose behind the GG40",
   question="What hose and pull-away go with an ELAFLEX GG40 nozzle?",
@@ -125,15 +123,4 @@ POSTS = [
         ("What pressure is LPG 16 S hose rated for?", "25 bar working pressure, 40 bar test pressure, burst above 100 bar.")],
   sources=["gg40br", "cat563", "cat116", "lpgul", "ark19"]),
 
- # Draft: blocked until the listed competitor facts are verified in build/competitors.py.
- dict(slug="gg40-vs-staubli-gpv-14-vs-rego-fn-published-figures", date="2027-01-15", topic="Comparison",
-  needs=["gpv14.release", "gpv14.pressure", "fn.connector"],
-  title="GG40, Stäubli GPV 14 and RegO FN: what each maker publishes, and what none of them does",
-  nav="GG40 vs GPV 14 vs RegO FN",
-  question="How does the ELAFLEX GG40 compare with the Stäubli GPV 14 and RegO FN K15 nozzles?",
-  desc="The published figures for three K15 propane nozzles side by side, with the gaps marked.",
-  summary="Draft. Not publishable until the Stäubli and RegO figures have been read in the makers' own documents.",
-  body="""<p>Draft outline. Publish only after every figure below has a verified row in competitors.py.</p>
-<p>Planned content: one table of maker-published figures for the three nozzles, with "not published" where a maker gives none. Stäubli's catalogue is reported to state 0.4 cm³ maximum leakage, which is lower than ELAFLEX's "less than 1 cm³" bound; if that is confirmed, the article says so in the first paragraph. RegO is reported to publish almost no numeric data for the FN series; the article says that too and draws no conclusion from the gap.</p>""",
-  faqs=[], sources=["gg40br"]),
 ]
