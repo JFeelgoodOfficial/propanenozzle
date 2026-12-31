@@ -14,10 +14,10 @@
 from charts import bar_chart, fact_table
 
 CHARTS = {
- "flow": lambda: bar_chart("Published flow rate of ELAFLEX vehicle nozzles", ["gg40.flow", "gg30.flow", "zvg2.flow"],
-                           note="ELAFLEX publishes the GG30 and ZVG 2 figures in litres per minute; converted at 3.785 L per US gallon."),
- "release": lambda: bar_chart("Gas released each time the nozzle comes off", ["gg40.release", "zvg2ul.release", "gg20dn.release", "zvg2acme.release", "gg30.release"],
-                           note="Push-on nozzles at the top, screw-on ACME in the middle, bayonet at the bottom.", lower_is_better=True),
+ "flow": lambda: bar_chart("Published flow rate of ELAFLEX vehicle nozzles", ["gg40.flow", "gg20.flow", "gg30.flow", "zvg2.flow"],
+                           note="ELAFLEX publishes the GG20, GG30 and ZVG 2 figures in litres per minute; converted at 3.785 L per US gallon."),
+ "release": lambda: bar_chart("Gas released each time the nozzle comes off", ["gg40.release", "zvg2ul.release", "gg20dn.release", "zvg2acme.release", "gg20.release", "gg30.release"],
+                           note="Push-on nozzles at the top, screw-on ACME in the middle, bayonet at the bottom.", lower_is_better=True, limit="aqmd1177.limit"),
  "zvgweight": lambda: bar_chart("Weight of the two UL-market ZVG 2 push-on nozzles", ["zvg2ul.weight", "zvg2k.weight"],
                            note="ELAFLEX has not published a weight for the GG40, so it is not on this chart."),
 }
@@ -53,20 +53,22 @@ POSTS = [
   title="Push-on, screw-on or bayonet: how much propane escapes each time the nozzle comes off",
   nav="Gas released at disconnect",
   question="How much propane does an autogas nozzle release when you disconnect it?",
-  desc="ELAFLEX's own catalogue figures for gas released at disconnect, by connector type: under 1 cm³ for push-on K15 nozzles, about 1.7 cm³ for ACME, 2.2 cm³ for bayonet.",
-  summary="By ELAFLEX's published figures, its push-on nozzles (GasGuard GG40 and ZVG 2 EURO UL) release less than 1 cm³ of gas per disconnect, its screw-on ACME nozzles about 1.7 cm³, and its bayonet GG30 2.2 cm³. The connector type, more than the nozzle body, sets the number.",
+  desc="ELAFLEX's own catalogue figures for gas released at disconnect, by connector type: under 1 cm³ for push-on K15 nozzles, 1.7 to 1.9 cm³ for ACME, 2.2 cm³ for bayonet.",
+  summary="By ELAFLEX's published figures, its push-on nozzles (GasGuard GG40 and ZVG 2 EURO UL) release less than 1 cm³ of gas per disconnect, its screw-on ACME nozzles 1.7 to 1.9 cm³, and its bayonet GG30 2.2 cm³. All sit under the 4 cm³ ceiling in South Coast AQMD Rule 1177. The connector type, more than the nozzle body, sets the number.",
   body="""<p>Every LPG nozzle traps a little liquid between its seal and the vehicle's fill valve. When the nozzle comes off, that liquid flashes to gas. Makers publish the trapped volume in cubic centimetres, and it is one of the few nozzle figures that can be compared line for line.</p>
 [[chart:release]]
 <h2>The connector sets the number</h2>
-<p>ELAFLEX builds nozzles for three connector families, and its catalogue shows the release volume moving with the connector. The screw-on ACME nozzles, GasGuard and ZVG 2 alike, sit at about 1.7 cm³. The bayonet GG30 is higher at 2.2 cm³. The two push-on nozzles for K15 and EURO valves are both stated as less than 1 cm³.</p>
+<p>ELAFLEX builds nozzles for three connector families, and its catalogue shows the release volume moving with the connector. The screw-on ACME nozzles, GasGuard and ZVG 2 alike, sit at 1.7 to 1.9 cm³. The bayonet GG30 is higher at 2.2 cm³. The two push-on nozzles for K15 and EURO valves are both stated as less than 1 cm³.</p>
 <p>Read the top two bars with care. "Less than 1 cm³" is an upper bound. ELAFLEX does not say whether the GG40 releases 0.9 or 0.3, so the chart cannot rank the GG40 against the ZVG 2 EURO UL, and it cannot rank either against another maker's nozzle that publishes an exact figure below 1.</p>
+<h2>Against the one published limit</h2>
+<p>South Coast AQMD Rule 1177, which covers LPG transfer in the Los Angeles basin, defines a low emission connector as one designed to release at most 4 cubic centimetres of LPG when disconnected. Every ELAFLEX figure on the chart is under that line: the bayonet GG30 at a little over half of it, the push-on nozzles at under a quarter. The rule sets a ceiling for one air district. It is not a national requirement, and being under it says nothing about how a nozzle compares with another maker's.</p>
 <h2>What it adds up to</h2>
 <p>A school bus depot that makes 60 fills a day disconnects about 15,000 times in a 250-day year. At 1.7 cm³ that is roughly 25 litres of liquid propane released at the nozzle; at a bound of 1 cm³ it is under 15. Neither is a large volume. The operator's interest is as much the hand next to the fill valve as the air permit.</p>
 <p class="view">For a fleet moving from ACME to K15 vehicles, the release figure is a real improvement that comes with the connector, and ELAFLEX's push-on nozzles deliver it. We would like ELAFLEX to publish a measured value in place of the bound. Until it does, a buyer comparing K15 nozzles across makers should ask each one for the tested figure and the test standard.</p>""",
   faqs=[("How much gas does a K15 push-on nozzle release at disconnect?", "ELAFLEX publishes less than 1 cm³ for both the GasGuard GG40 and the ZVG 2 EURO UL."),
         ("How much does an ACME propane nozzle release at disconnect?", "ELAFLEX's catalogue gives about 1.7 cm³ for the GasGuard GG20H and GG20DN and for the ZVG 2 ACME."),
         ("Is less than 1 cm³ a measured figure?", "No. It is an upper bound published by the maker, so it cannot be ranked against an exact figure below 1 cm³.")],
-  sources=["gg40br", "cat567", "cat561"]),
+  sources=["gg40br", "cat567", "cat561", "info215", "r1177"]),
 
  dict(slug="zvg-2-euro-ul-vs-gasguard-gg40", date="2027-01-06", topic="ZVG 2",
   title="ZVG 2 EURO UL or GasGuard GG40: ELAFLEX's two push-on nozzles compared",

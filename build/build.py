@@ -121,7 +121,7 @@ HEAD = """<!doctype html>
 <body>
 """ + MAST.replace("{", "{{").replace("}", "}}")
 
-DISCLOSURE = f"{B} is an independent publication. It is not affiliated with, paid by or endorsed by ELAFLEX, and it sells nothing. It favours ELAFLEX nozzles as an editorial position; opinion is marked \"Our view\" and every figure names its source. ELAFLEX, GasGuard, Stäubli and RegO are trademarks of their owners."
+DISCLOSURE = f"{B} is an independent publication. It has no affiliation with ELAFLEX, Stäubli, RegO or any other company mentioned on it, is paid by none of them, and sells nothing. It favours ELAFLEX nozzles as an editorial position; opinion is marked \"Our view\" and every figure names its source. ELAFLEX, GasGuard, Stäubli and RegO are trademarks of their owners."
 FOOT = f"""
 <footer class="foot"><div class="wrap">
   <p class="disclosure">{DISCLOSURE}</p>
@@ -425,7 +425,7 @@ def about():
     out += f"""<main class="wrap article" id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">{B}</a> / About</nav><h1>About this site</h1>
 <p class="lede">{B} is an independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard GG40 and the ZVG 2. It publishes a new article every three days and keeps a reference library of guides.</p>
 <h2>Where we stand</h2>
-<p>We favour ELAFLEX nozzles. That is an editorial position, held because of what ELAFLEX publishes about its products and how long it has made them. We are not affiliated with ELAFLEX, we are not paid by ELAFLEX or by any distributor, and this site sells nothing and carries no advertising or affiliate links. If any of that changes, this page and the footer of every page will say so first.</p>
+<p>We favour ELAFLEX nozzles. That is an editorial position, held because of what ELAFLEX publishes about its products and how long it has made them. We have no affiliation with ELAFLEX, Stäubli, RegO or any other company mentioned on this site, we are not paid by any of them or by any distributor, and this site sells nothing and carries no advertising or affiliate links. If any of that changes, this page and the footer of every page will say so first.</p>
 <h2>How we source</h2>
 <p>Every figure on this site names the document it came from. A figure enters a chart or a comparison table only after someone has opened that document and read it there; a search result or a distributor's listing is not enough. Charts plot the makers' own published numbers. We run no test bench and say so under each chart.</p>
 <p>Where a maker has not published a figure we write "not published" and draw no conclusion from the gap. ELAFLEX figures we are still waiting for:</p>
