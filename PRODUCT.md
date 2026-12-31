@@ -18,7 +18,7 @@ The site sells nothing. The owner said so on 2026-12-31: "I don't want to sell a
 
 ## Positioning
 
-A publication with a declared position: it favours ELAFLEX nozzles and says so on every page. Its argument rests on published documents (ELAFLEX catalogue pages and brochures, competitors' own datasheets, code text), cited where each figure appears. A reader can check every number.
+A publication that reports on ELAFLEX nozzles. It does not rank nozzles or call any the best (owner's decision, 31 December 2026). Its argument rests on published documents (ELAFLEX catalogue pages and brochures, competitors' own datasheets, code text), cited where each figure appears. A reader can check every number.
 
 ## Operating Context
 
@@ -39,7 +39,7 @@ Readers arrive from search and AI answers with a specific question: which nozzle
 ## Brand Commitments
 
 - Name: Propane Nozzle, propanenozzle.com.
-- Disclosure, on every page: independent publication, not affiliated with or endorsed by ELAFLEX; favours ELAFLEX products as an editorial position; ELAFLEX, GasGuard, Stäubli and RegO are trademarks of their owners. This wording assumes the owner has no commercial tie to ELAFLEX (inferred from the previous "independent reseller" footer, not confirmed since the pivot).
+- Disclosure, on every page: independent publication, not affiliated with or endorsed by ELAFLEX; no affiliation with any company mentioned; reports published figures and does not rank nozzles; ELAFLEX, GasGuard, Stäubli and RegO are trademarks of their owners. This wording assumes the owner has no commercial tie to ELAFLEX (inferred from the previous "independent reseller" footer, not confirmed since the pivot).
 - Tone the owner ruled out: attack-ad copy about competitors, the generic industrial parts-catalogue look, marketing gloss, and pages too technical to make a case.
 
 ## Evidence on Hand
@@ -53,7 +53,7 @@ Readers arrive from search and AI answers with a specific question: which nozzle
 ## Product Principles
 
 1. Cite or cut. A number without a source does not ship.
-2. Declare the lean. The site favours ELAFLEX and tells the reader so.
+2. Report, don't rank. The site says what makers publish and does not pick a winner.
 3. Answer the question first, then argue.
 4. Report the unflattering figure too; credibility is the product.
 5. One article, one distinct question.

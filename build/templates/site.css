@@ -67,8 +67,6 @@ h1,h2,h3{font-family:var(--sans);text-wrap:balance}
 .answer{max-width:calc(70ch + 44px);margin:20px 0 26px;padding:18px 20px;background:var(--surface);border:2px solid var(--rule);font:400 1.1rem/1.55 var(--serif)}
 .answer strong:first-child{font-family:var(--sans);font-weight:800}
 .answer p{margin:0 0 .6em}.answer p:last-child{margin:0}
-.view{padding:16px 20px;background:var(--tint);border:1px solid var(--line)}
-.view b:first-child{display:inline-block;margin-right:8px;padding:2px 8px;background:var(--flag);color:var(--on-flag);font:800 .76rem/1.5 var(--sans);letter-spacing:.06em;text-transform:uppercase;vertical-align:.12em}
 .note,.refnote{margin:28px 0;padding:14px 18px;background:var(--tint);border:1px solid var(--line);font:400 .98rem/1.5 var(--sans);color:var(--ink)}
 table{width:100%;border-collapse:collapse;margin:16px 0;background:var(--surface);border:1px solid var(--line);font:400 .95rem/1.45 var(--sans);font-variant-numeric:tabular-nums;display:block;overflow-x:auto}
 caption{text-align:left;padding:10px 12px;font-weight:700;border-bottom:1px solid var(--line)}

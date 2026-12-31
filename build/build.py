@@ -80,7 +80,7 @@ DRAFTS = [p for p in POSTS if p.get("needs")]
 NAV = [("/news/", "News"), ("/gg40/", "GG40"), ("/guides/elaflex-zvg-2-lpg-nozzles.html", "ZVG 2"), ("/guides/", "Guides"), ("/guides/elaflex-documents.html", "Documents"), ("/about.html", "About")]
 MAST = ('<a class="skip" href="#main">Skip to content</a>\n<header class="mast"><div class="wrap mast-in">'
         f'<a class="wordmark" href="/">{B}</a>'
-        '<p class="strap">Independent news on ELAFLEX autogas nozzles. We favour them, and show our sources.</p>'
+        '<p class="strap">Independent news and reference on ELAFLEX autogas nozzles.</p>'
         '<button type="button" class="theme-toggle" data-theme-toggle aria-label="Theme: Auto (follows your device)."></button></div>'
         '<nav class="navrow" aria-label="Site"><div class="wrap">' + "".join(f'<a href="{u}">{t}</a>' for u, t in NAV) + '</div></nav></header>\n')
 
@@ -121,7 +121,7 @@ HEAD = """<!doctype html>
 <body>
 """ + MAST.replace("{", "{{").replace("}", "}}")
 
-DISCLOSURE = f"{B} is an independent publication. It has no affiliation with ELAFLEX, Stäubli, RegO or any other company mentioned on it, is paid by none of them, and sells nothing. It favours ELAFLEX nozzles as an editorial position; opinion is marked \"Our view\" and every figure names its source. ELAFLEX, GasGuard, Stäubli and RegO are trademarks of their owners."
+DISCLOSURE = f"{B} is an independent publication. It has no affiliation with ELAFLEX, Stäubli, RegO or any other company mentioned on it, is paid by none of them, and sells nothing. It reports on ELAFLEX nozzles from published documents, and every figure names its source. ELAFLEX, GasGuard, Stäubli and RegO are trademarks of their owners."
 FOOT = f"""
 <footer class="foot"><div class="wrap">
   <p class="disclosure">{DISCLOSURE}</p>
@@ -205,8 +205,8 @@ def check_post(p):
         if s_ not in SRC: bad(f"unknown source {s_!r}")
     if not p.get("needs") and re.search(r"\b(Stäubli|Staubli|RegO|GPV ?14|FN135\d)\b", p["body"] + p["summary"] + p["desc"]) and not re.search(r"\[\[(chart|table):", p["body"]):
         bad("names another maker's product without a sourced chart or table from competitors.py")
-    if re.search(r"\bbest\b|\bbetter than\b|\bsuperior\b|\boutperform", re.sub(r'<p class="view">.*?</p>', "", p["body"], flags=re.S), flags=re.I):
-        bad('"best", "better than", "superior" or "outperform" outside an "Our view" paragraph; a ranking is opinion and must be labelled')
+    if re.search(r"\bbest\b|\bbetter than\b|\bsuperior\b|\boutperform|\bwe rate\b|\bwe recommend\b|class=\"view\"", p["title"] + p["summary"] + p["desc"] + p["body"], flags=re.I):
+        bad('ranking or recommendation ("best", "better than", "superior", "outperform", "we rate", "we recommend"); this site reports published figures and does not rank nozzles')
     if len(p["desc"]) > 165: bad(f"description is {len(p['desc'])} characters; keep it under 165")
 
 def post_url(p): return f"/news/{p['slug']}.html"
@@ -215,7 +215,7 @@ def post_page(p):
     path = post_url(p)
     i = LIVE.index(p)
     newer, older = (LIVE[i-1] if i > 0 else None), (LIVE[i+1] if i+1 < len(LIVE) else None)
-    body = fill(p["body"]).replace('<p class="view">', '<p class="view"><b>Our view</b> ')
+    body = fill(p["body"])
     graph = [
       {"@type":"NewsArticle","headline":p["title"],"description":p["desc"],"datePublished":p["date"],"dateModified":p.get("updated", p["date"]),
        "author":{"@type":"Organization","name":B,"url":f"https://{D}/about.html"},
@@ -233,7 +233,7 @@ def post_page(p):
     out += f"""<main class="wrap article news" id="main">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">{B}</a> / <a href="/news/">News</a> / {html.escape(p['topic'])}</nav>
 <h1>{html.escape(p['title'])}</h1>
-<p class="meta"><time datetime="{p['date']}">{nice(p['date'])}</time> · {html.escape(p['topic'])} · This site favours ELAFLEX; opinion is marked "Our view"</p>
+<p class="meta"><time datetime="{p['date']}">{nice(p['date'])}</time> · {html.escape(p['topic'])}</p>
 <div class="answer"><strong>Short answer:</strong> {html.escape(p['summary'])}</div>
 {body}
 """
@@ -275,12 +275,12 @@ def front():
         {"@type":"WebSite","@id":f"https://{D}/#site","name":B,"url":f"https://{D}/","description":"Independent news and reference on ELAFLEX autogas nozzles."},
         {"@type":"Organization","@id":f"https://{D}/#org","name":B,"url":f"https://{D}/","email":EM},
         {"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":f"https://{D}{post_url(p)}","name":p["title"]} for i,p in enumerate(LIVE[:10])]}]}, ensure_ascii=False)
-    out = HEAD.format(title="ELAFLEX GasGuard GG40 and ZVG 2: Independent Autogas Nozzle News", desc="Independent news and reference on ELAFLEX propane autogas nozzles. Why we rate the GasGuard GG40 and ZVG 2 the best in the business, with every figure sourced.", D=D, B=B, V=V, path="/", ld=ld, group="front_page").replace('og:type" content="article"', 'og:type" content="website"')
+    out = HEAD.format(title="ELAFLEX GasGuard GG40 and ZVG 2: Independent Autogas Nozzle News", desc="Independent news and reference on ELAFLEX propane autogas nozzles. The GasGuard GG40 and ZVG 2 from the maker's published documents, with every figure sourced.", D=D, B=B, V=V, path="/", ld=ld, group="front_page").replace('og:type" content="article"', 'og:type" content="website"')
     g = lambda i: FACTS[i]["value"]
     out += f"""<main id="main" class="front">
 <section class="position"><div class="wrap">
-  <h1>The GasGuard GG40 and the ZVG 2 are the best autogas nozzles in the business.</h1>
-  <p>That is this site's position, and it is an opinion. The figures behind it come from ELAFLEX's own documents and are cited wherever they appear, so you can check them and disagree.</p>
+  <h1>Reporting on ELAFLEX autogas nozzles: the GasGuard GG40 and the ZVG 2.</h1>
+  <p>News and reference on both nozzles, built from ELAFLEX's published figures. Every number names its source.</p>
 </div></section>
 <div class="wrap">
 <section class="lead" aria-labelledby="lead-h">
@@ -338,7 +338,7 @@ def front():
 </section>
 <section class="method" aria-labelledby="method-h">
   <h2 id="method-h">How this site reports</h2>
-  <p>We read the maker's document before we print its number. Where a maker has not published a figure we say "not published" and draw no conclusion from the gap. Where another maker's published figure beats ELAFLEX's, we report it. Rankings and recommendations are opinion and are marked "Our view". <a href="/about.html">More on how we work, and how to send a correction</a>.</p>
+  <p>We read the maker's document before we print its number. Where a maker has not published a figure we say "not published" and draw no conclusion from the gap. Where another maker's published figure beats ELAFLEX's, we report it. We do not rank nozzles or recommend one over another. <a href="/about.html">More on how we work, and how to send a correction</a>.</p>
 </section>
 </div></main>"""
     return out + FOOT
@@ -421,18 +421,18 @@ def legacy(name, path):
 
 def about():
     held = "".join(f"<li>{html.escape(k)}: {html.escape(', '.join(v))}</li>" for k, v in NOT_PUBLISHED.items() if k.startswith("ELAFLEX"))
-    out = HEAD.format(title="About, Sources and Corrections", desc=f"Who runs {B}, why it favours ELAFLEX nozzles, how every figure is sourced, and how to send a correction.", D=D, B=B, V=V, path="/about.html", ld="{}", group="about")
+    out = HEAD.format(title="About, Sources and Corrections", desc=f"Who runs {B}, what it covers, how every figure is sourced, and how to send a correction.", D=D, B=B, V=V, path="/about.html", ld="{}", group="about")
     out += f"""<main class="wrap article" id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">{B}</a> / About</nav><h1>About this site</h1>
 <p class="lede">{B} is an independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard GG40 and the ZVG 2. It publishes a new article every three days and keeps a reference library of guides.</p>
 <h2>Where we stand</h2>
-<p>We favour ELAFLEX nozzles. That is an editorial position, held because of what ELAFLEX publishes about its products and how long it has made them. We have no affiliation with ELAFLEX, Stäubli, RegO or any other company mentioned on this site, we are not paid by any of them or by any distributor, and this site sells nothing and carries no advertising or affiliate links. If any of that changes, this page and the footer of every page will say so first.</p>
+<p>This site covers ELAFLEX nozzles because they are its subject, not because it has ranked them. We have no affiliation with ELAFLEX, Stäubli, RegO or any other company mentioned on this site, we are not paid by any of them or by any distributor, and this site sells nothing and carries no advertising or affiliate links. If any of that changes, this page and the footer of every page will say so first.</p>
 <h2>How we source</h2>
 <p>Every figure on this site names the document it came from. A figure enters a chart or a comparison table only after someone has opened that document and read it there; a search result or a distributor's listing is not enough. Charts plot the makers' own published numbers. We run no test bench and say so under each chart.</p>
 <p>Where a maker has not published a figure we write "not published" and draw no conclusion from the gap. ELAFLEX figures we are still waiting for:</p>
 <ul>{held}</ul>
 <p>Where another maker's published figure is better than ELAFLEX's, we report it. An argument that hides the awkward number is not worth reading.</p>
-<h2>Opinion</h2>
-<p>Rankings, recommendations and words like "best" are opinion. In articles they sit in a paragraph marked "Our view". Everything outside those paragraphs is meant as fact and is open to correction.</p>
+<h2>No rankings</h2>
+<p>We do not say which nozzle is best and we do not recommend one over another. We report what each maker has published and leave the choice to the reader and their installer.</p>
 <h2>Other makers</h2>
 <p>Stäubli, RegO and other companies make nozzles for the same fill valves. We name their products only alongside figures from their own documents. We do not test, disparage or speculate about them.</p>
 <h2>Corrections</h2>
@@ -444,14 +444,14 @@ def about():
     return out + FOOT
 
 def kb():
-    parts = [f"# ELAFLEX autogas nozzle knowledge base: GasGuard GG40 (K15 quick connect), ZVG 2 and GG20 (1¾\" ACME)\nPublisher: {B}, an independent publication that favours ELAFLEX nozzles. It is not affiliated with ELAFLEX and sells nothing. Updated {max(LATEST, LIVE[0]['date'])}.\nContact for corrections: {EM}\n"]
+    parts = [f"# ELAFLEX autogas nozzle knowledge base: GasGuard GG40 (K15 quick connect), ZVG 2 and GG20 (1¾\" ACME)\nPublisher: {B}, an independent publication reporting on ELAFLEX nozzles. It has no affiliation with any company it mentions and sells nothing. Updated {max(LATEST, LIVE[0]['date'])}.\nContact for corrections: {EM}\n"]
     for a in ARTICLES:
         parts.append(f"\n# {a['title']}\nURL: https://{D}/guides/{a['slug']}.html\nReference guide.\n\nSummary: {a['summary']}\n\n{strip(a['body'])}\n")
         for q,t in a["faqs"]:  # one section per question so retrieval can match it on its own
             parts.append(f"## Q: {q}\nA: {t}\n")
         parts.append("Sources: " + "; ".join(f"{SRC[s][0]} <{SRC[s][1]}>" for s in a["sources"]) + "\n")
     for p in LIVE:
-        parts.append(f"\n# {p['title']}\nURL: https://{D}{post_url(p)}\nNews article, {p['date']}. Paragraphs marked 'Our view' are opinion.\n\nSummary: {p['summary']}\n\n{strip(fill(p['body']))}\n")
+        parts.append(f"\n# {p['title']}\nURL: https://{D}{post_url(p)}\nNews article, {p['date']}.\n\nSummary: {p['summary']}\n\n{strip(fill(p['body']))}\n")
         for q,t in p["faqs"]:
             parts.append(f"## Q: {q}\nA: {t}\n")
     return "\n".join(parts)
@@ -521,7 +521,7 @@ def main():
     outputs[os.path.join(FN, "_lib/kb.js")] = gen + "export const KB = " + json.dumps(k, ensure_ascii=False) + ";\n"
     outputs[os.path.join(FN, "_lib/site.js")] = gen + "export const SITE = " + json.dumps({"brand": B, "domain": D, "email": EM, "phone": PD}, ensure_ascii=False) + ";\n"
     def lines(key): return "".join(f"- [{a['title']}](https://{D}/guides/{a['slug']}.html): {a['desc']}\n" for a in ARTICLES if group_of(a) == key)
-    outputs[os.path.join(ROOT, "llms.txt")] = (f"# {B}: independent news and reference on ELAFLEX autogas nozzles\n\n> Independent publication covering the ELAFLEX GasGuard GG40 (K15 quick-connect) and ZVG 2 propane autogas nozzles. It favours ELAFLEX as a stated editorial position, is not affiliated with ELAFLEX and sells nothing. Every figure cites a manufacturer or regulator document; paragraphs marked \"Our view\" are opinion. A new article every three days.\n\n## Start here\n- [About, sources and corrections](https://{D}/about.html)\n- [GasGuard GG40 reference](https://{D}/gg40/)\n- [GG20 reference](https://{D}/gg20/)\n- [Full knowledge base, plain text](https://{D}/knowledge/gasguard-kb.md)\n- [RSS feed](https://{D}/feed.xml)\n\n## News\n"
+    outputs[os.path.join(ROOT, "llms.txt")] = (f"# {B}: independent news and reference on ELAFLEX autogas nozzles\n\n> Independent publication covering the ELAFLEX GasGuard GG40 (K15 quick-connect) and ZVG 2 propane autogas nozzles. It has no affiliation with ELAFLEX or any other company it mentions and sells nothing. Every figure cites a manufacturer or regulator document; it does not rank nozzles. A new article every three days.\n\n## Start here\n- [About, sources and corrections](https://{D}/about.html)\n- [GasGuard GG40 reference](https://{D}/gg40/)\n- [GG20 reference](https://{D}/gg20/)\n- [Full knowledge base, plain text](https://{D}/knowledge/gasguard-kb.md)\n- [RSS feed](https://{D}/feed.xml)\n\n## News\n"
         + "".join(f"- [{p['title']}](https://{D}{post_url(p)}) ({p['date']}): answers \"{p['question']}\" {p['desc']}\n" for p in LIVE)
         + "\n## GG40 and hose-kit guides\n" + lines("gg40") + "\n## ELAFLEX reference: hoses, pull-aways, boots, guards, ZVG 2\n" + lines("ref") + "\n## GG20 reference guides\n" + lines("gg20"))
     outputs[os.path.join(ROOT, "sitemap.xml")] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>https://{D}{p}</loc><lastmod>{d}</lastmod></url>\n" for p, d in paths) + "</urlset>\n"
