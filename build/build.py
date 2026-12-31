@@ -125,7 +125,7 @@ DISCLOSURE = f"{B} is an independent publication. It has no affiliation with ELA
 FOOT = f"""
 <footer class="foot"><div class="wrap">
   <p class="disclosure">{DISCLOSURE}</p>
-  <p class="footlinks">© 2026 {B} · <a href="/about.html">About and corrections</a> · <a href="/feed.xml">RSS</a> · <a href="/privacy.html">Privacy</a> · <a href="mailto:{EM}">{EM}</a></p>
+  <p class="footlinks">© 2026 {B} · <a href="/about.html">About</a> · <a href="/feed.xml">RSS</a> · <a href="/privacy.html">Privacy</a></p>
   <p class="footlinks">Product photos and catalogue pages are ELAFLEX's. Specifications are taken from ELAFLEX documentation and can change; check the current data sheet before you specify.</p>
 </div></footer>
 <script src="/assets/chat.js?v={V}" defer></script>
@@ -240,7 +240,6 @@ def post_page(p):
     if p["faqs"]:
         out += "<h2>Quick answers</h2>\n" + "".join(f"<details><summary>{html.escape(q)}</summary><div>{html.escape(t)}</div></details>\n" for q,t in p["faqs"])
     out += "<h2>Sources</h2><ol class=\"sources\">" + "".join(f'<li><a href="{src_href(s_)}" rel="noopener" target="_blank">{html.escape(SRC[s_][0])}</a></li>' for s_ in p["sources"]) + "</ol>"
-    out += f'<p class="meta">Found an error? Email <a href="mailto:{EM}">{EM}</a> and we will correct it and say so here.</p>'
     if older or newer: out += '<nav class="pager" aria-label="More news">' + (f'<a rel="prev" href="{post_url(older)}"><span>Earlier</span>{html.escape(older["title"])}</a>' if older else '<span></span>') + (f'<a rel="next" href="{post_url(newer)}"><span>Later</span>{html.escape(newer["title"])}</a>' if newer else '<span></span>') + '</nav>'
     out += "</main>" + FOOT
     return path, out
@@ -273,7 +272,7 @@ def front():
     lead = LIVE[0]
     ld = json.dumps({"@context":"https://schema.org","@graph":[
         {"@type":"WebSite","@id":f"https://{D}/#site","name":B,"url":f"https://{D}/","description":"Independent news and reference on ELAFLEX autogas nozzles."},
-        {"@type":"Organization","@id":f"https://{D}/#org","name":B,"url":f"https://{D}/","email":EM},
+        {"@type":"Organization","@id":f"https://{D}/#org","name":B,"url":f"https://{D}/"},
         {"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":f"https://{D}{post_url(p)}","name":p["title"]} for i,p in enumerate(LIVE[:10])]}]}, ensure_ascii=False)
     out = HEAD.format(title="ELAFLEX GasGuard GG40 and ZVG 2: Independent Autogas Nozzle News", desc="Independent news and reference on ELAFLEX propane autogas nozzles. The GasGuard GG40 and ZVG 2 from the maker's published documents, with every figure sourced.", D=D, B=B, V=V, path="/", ld=ld, group="front_page").replace('og:type" content="article"', 'og:type" content="website"')
     g = lambda i: FACTS[i]["value"]
@@ -338,7 +337,7 @@ def front():
 </section>
 <section class="method" aria-labelledby="method-h">
   <h2 id="method-h">How this site reports</h2>
-  <p>We read the maker's document before we print its number. Where a maker has not published a figure we say "not published" and draw no conclusion from the gap. Where another maker's published figure beats ELAFLEX's, we report it. We do not rank nozzles or recommend one over another. <a href="/about.html">More on how we work, and how to send a correction</a>.</p>
+  <p>We read the maker's document before we print its number. Where a maker has not published a figure we say "not published" and draw no conclusion from the gap. Where another maker's published figure beats ELAFLEX's, we report it. We do not rank nozzles or recommend one over another. <a href="/about.html">More on how we work</a>.</p>
 </section>
 </div></main>"""
     return out + FOOT
@@ -421,7 +420,7 @@ def legacy(name, path):
 
 def about():
     held = "".join(f"<li>{html.escape(k)}: {html.escape(', '.join(v))}</li>" for k, v in NOT_PUBLISHED.items() if k.startswith("ELAFLEX"))
-    out = HEAD.format(title="About, Sources and Corrections", desc=f"Who runs {B}, what it covers, how every figure is sourced, and how to send a correction.", D=D, B=B, V=V, path="/about.html", ld="{}", group="about")
+    out = HEAD.format(title="About and Sources", desc=f"Who runs {B}, what it covers, and how every figure is sourced.", D=D, B=B, V=V, path="/about.html", ld="{}", group="about")
     out += f"""<main class="wrap article" id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">{B}</a> / About</nav><h1>About this site</h1>
 <p class="lede">{B} is an independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard GG40 and the ZVG 2. It publishes a new article every three days and keeps a reference library of guides.</p>
 <h2>Where we stand</h2>
@@ -436,7 +435,7 @@ def about():
 <h2>Other makers</h2>
 <p>Stäubli, RegO and other companies make nozzles for the same fill valves. We name their products only alongside figures from their own documents. We do not test, disparage or speculate about them.</p>
 <h2>Corrections</h2>
-<p>If a figure here is wrong or out of date, email <a href="mailto:{EM}">{EM}</a> with the document that shows it. We correct the page and note the change on it. Makers and distributors are welcome to send current data sheets.</p>
+<p>When we find a figure here is wrong or out of date, we correct the page and note the change on it. This site does not publish a contact address. Makers and distributors are welcome to send current data sheets.</p>
 <h2>The chat</h2>
 <p>The chat on each page answers from the same guides and articles. It is automated and can be wrong; check the ELAFLEX manual before any safety-critical decision.</p>
 <h2>Not advice</h2>
@@ -444,7 +443,7 @@ def about():
     return out + FOOT
 
 def kb():
-    parts = [f"# ELAFLEX autogas nozzle knowledge base: GasGuard GG40 (K15 quick connect), ZVG 2 and GG20 (1¾\" ACME)\nPublisher: {B}, an independent publication reporting on ELAFLEX nozzles. It has no affiliation with any company it mentions and sells nothing. Updated {max(LATEST, LIVE[0]['date'])}.\nContact for corrections: {EM}\n"]
+    parts = [f"# ELAFLEX autogas nozzle knowledge base: GasGuard GG40 (K15 quick connect), ZVG 2 and GG20 (1¾\" ACME)\nPublisher: {B}, an independent publication reporting on ELAFLEX nozzles. It has no affiliation with any company it mentions and sells nothing. Updated {max(LATEST, LIVE[0]['date'])}.\n"]
     for a in ARTICLES:
         parts.append(f"\n# {a['title']}\nURL: https://{D}/guides/{a['slug']}.html\nReference guide.\n\nSummary: {a['summary']}\n\n{strip(a['body'])}\n")
         for q,t in a["faqs"]:  # one section per question so retrieval can match it on its own
@@ -479,7 +478,7 @@ def privacy():
 {ga}<h2>This browser</h2>
 <p>The site keeps two small items in your browser's local storage: your light or dark theme choice, and the first page and campaign tags of your first visit. Clear site data in your browser to remove them.</p>
 <h2>Earlier enquiries</h2>
-<p>Until December 2026 this site had a quote form. Enquiries sent through it are held in Google Cloud Firestore and are not sold or shared. To ask what we hold about you or to have it deleted, email <a href="mailto:{EM}">{EM}</a>.</p></main>"""
+<p>Until December 2026 this site had a quote form. Enquiries sent through it are held in Google Cloud Firestore and are not sold or shared. This site does not currently publish a contact address.</p></main>"""
     return out + FOOT
 
 def main():
@@ -519,9 +518,9 @@ def main():
     outputs[os.path.join(ROOT, "knowledge/gg20-kb.md")] = k  # old filename, kept for existing links
     gen = "// Generated by build/build.py. Do not edit by hand.\n"
     outputs[os.path.join(FN, "_lib/kb.js")] = gen + "export const KB = " + json.dumps(k, ensure_ascii=False) + ";\n"
-    outputs[os.path.join(FN, "_lib/site.js")] = gen + "export const SITE = " + json.dumps({"brand": B, "domain": D, "email": EM, "phone": PD}, ensure_ascii=False) + ";\n"
+    outputs[os.path.join(FN, "_lib/site.js")] = gen + "export const SITE = " + json.dumps({"brand": B, "domain": D, "phone": PD}, ensure_ascii=False) + ";\n"
     def lines(key): return "".join(f"- [{a['title']}](https://{D}/guides/{a['slug']}.html): {a['desc']}\n" for a in ARTICLES if group_of(a) == key)
-    outputs[os.path.join(ROOT, "llms.txt")] = (f"# {B}: independent news and reference on ELAFLEX autogas nozzles\n\n> Independent publication covering the ELAFLEX GasGuard GG40 (K15 quick-connect) and ZVG 2 propane autogas nozzles. It has no affiliation with ELAFLEX or any other company it mentions and sells nothing. Every figure cites a manufacturer or regulator document; it does not rank nozzles. A new article every three days.\n\n## Start here\n- [About, sources and corrections](https://{D}/about.html)\n- [GasGuard GG40 reference](https://{D}/gg40/)\n- [GG20 reference](https://{D}/gg20/)\n- [Full knowledge base, plain text](https://{D}/knowledge/gasguard-kb.md)\n- [RSS feed](https://{D}/feed.xml)\n\n## News\n"
+    outputs[os.path.join(ROOT, "llms.txt")] = (f"# {B}: independent news and reference on ELAFLEX autogas nozzles\n\n> Independent publication covering the ELAFLEX GasGuard GG40 (K15 quick-connect) and ZVG 2 propane autogas nozzles. It has no affiliation with ELAFLEX or any other company it mentions and sells nothing. Every figure cites a manufacturer or regulator document; it does not rank nozzles. A new article every three days.\n\n## Start here\n- [About and sources](https://{D}/about.html)\n- [GasGuard GG40 reference](https://{D}/gg40/)\n- [GG20 reference](https://{D}/gg20/)\n- [Full knowledge base, plain text](https://{D}/knowledge/gasguard-kb.md)\n- [RSS feed](https://{D}/feed.xml)\n\n## News\n"
         + "".join(f"- [{p['title']}](https://{D}{post_url(p)}) ({p['date']}): answers \"{p['question']}\" {p['desc']}\n" for p in LIVE)
         + "\n## GG40 and hose-kit guides\n" + lines("gg40") + "\n## ELAFLEX reference: hoses, pull-aways, boots, guards, ZVG 2\n" + lines("ref") + "\n## GG20 reference guides\n" + lines("gg20"))
     outputs[os.path.join(ROOT, "sitemap.xml")] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>https://{D}{p}</loc><lastmod>{d}</lastmod></url>\n" for p, d in paths) + "</urlset>\n"

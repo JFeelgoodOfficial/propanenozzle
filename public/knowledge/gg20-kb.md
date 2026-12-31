@@ -1,6 +1,5 @@
 # ELAFLEX autogas nozzle knowledge base: GasGuard GG40 (K15 quick connect), ZVG 2 and GG20 (1¾" ACME)
 Publisher: Propane Nozzle, an independent publication reporting on ELAFLEX nozzles. It has no affiliation with any company it mentions and sells nothing. Updated 2026-12-31.
-Contact for corrections: sales@propanenozzle.com
 
 
 # ELAFLEX GasGuard GG40: the K15 Quick-Connect Propane Nozzle
