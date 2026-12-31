@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://propanenozzle.com/</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://propanenozzle.com/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://propanenozzle.com/news/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://propanenozzle.com/gg40/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://propanenozzle.com/gg20/</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://propanenozzle.com/guides/</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://propanenozzle.com/about.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://propanenozzle.com/guides/gg40-k15-quick-connect-nozzle.html</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://propanenozzle.com/guides/gg40-vs-gg20-acme-vs-k15.html</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://propanenozzle.com/guides/gg40-part-numbers-and-options.html</loc><lastmod>2026-10-16</lastmod></url>
@@ -33,5 +36,6 @@
   <url><loc>https://propanenozzle.com/guides/lpg-dispenser-kit-boots-sleeves-and-nozzle-guards.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://propanenozzle.com/guides/elaflex-zvg-2-lpg-nozzles.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://propanenozzle.com/guides/elaflex-documents.html</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://propanenozzle.com/privacy.html</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://propanenozzle.com/news/why-the-gg40-is-the-k15-nozzle-to-beat.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://propanenozzle.com/privacy.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
