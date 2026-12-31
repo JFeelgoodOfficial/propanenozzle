@@ -2,14 +2,16 @@
 (function () {
   if (window.__ggchat) return; window.__ggchat = true;
   var css = `
-  .gc-btn{position:fixed;right:16px;bottom:16px;z-index:40;background:var(--action,#0c4a36);color:#fff;border:0;border-radius:4px;padding:12px 18px;font:600 15px/1 "Libre Franklin",system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.18);cursor:pointer}
-    .gc-panel{position:fixed;right:16px;bottom:76px;z-index:41;width:min(380px,calc(100vw - 32px));height:min(540px,calc(100vh - 110px));background:var(--surface,#fff);color:var(--ink,#15191f);border:1px solid var(--line,#dcd9d2);border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.22);display:none;flex-direction:column;overflow:hidden;font:15px/1.5 "Libre Franklin",system-ui,sans-serif}
+  .gc-btn{position:fixed;left:0;right:0;bottom:0;z-index:40;height:46px;background:var(--green-2,#083a2a);color:#fff;border:0;border-top:1px solid rgba(255,255,255,.2);border-radius:0;padding:0 18px;font:700 15px/1 "Libre Franklin",system-ui,sans-serif;cursor:pointer}
+  .gc-btn:hover{background:var(--green,#0c4a36)}
+  @media (min-width:1600px){.gc-btn{left:auto;right:16px;bottom:16px;border:0}}
+    .gc-panel{position:fixed;right:16px;bottom:58px;z-index:41;width:min(380px,calc(100vw - 32px));height:min(540px,calc(100vh - 110px));background:var(--surface,#fff);color:var(--ink,#15191f);border:1px solid var(--line,#dcd9d2);border-radius:0;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;flex-direction:column;overflow:hidden;font:15px/1.5 "Libre Franklin",system-ui,sans-serif}
     .gc-panel.open{display:flex}
   .gc-head{background:var(--gc-head-bg,#14213a);color:var(--gc-head-ink,#f3f1ec);padding:12px 14px;display:flex;justify-content:space-between;align-items:center}
   .gc-head small{display:block;color:var(--gc-head-muted,#b7bfcc);font-size:12px}
   .gc-x{background:none;border:0;color:var(--gc-head-ink,#f3f1ec);font-size:22px;cursor:pointer;line-height:1}
   .gc-log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
-  .gc-m{max-width:88%;padding:9px 12px;border-radius:12px;white-space:pre-wrap;word-wrap:break-word}
+  .gc-m{max-width:88%;padding:9px 12px;border-radius:2px;white-space:pre-wrap;word-wrap:break-word}
   .gc-u{align-self:flex-end;background:var(--action,#0c4a36);color:#fff;border-bottom-right-radius:4px}
   .gc-a{align-self:flex-start;background:var(--chip,#eeece6);border-bottom-left-radius:4px}
   .gc-a a{color:var(--link,#0a5a40)}

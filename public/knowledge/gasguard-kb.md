@@ -1820,17 +1820,19 @@ Every propane autogas vehicle built or converted in the US since 1 January 2020 
 
 The brochure is one page, and four of its lines carry numbers or standards a buyer can hold the maker to.
 
-What ELAFLEX publishes about the GG40 | | Nozzle | What | Published | Source
- | ELAFLEX GasGuard GG40 | Flow rate | up to 17 GPM | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
- | ELAFLEX GasGuard GG40 | Release on disconnect | less than 1 cm³ | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
- | ELAFLEX GasGuard GG40 | Design standards | EN 13760, UN R 67, ISO 19825 | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
- | ELAFLEX GasGuard GG40 | Warranty | 18 months | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
+What ELAFLEX publishes about the GG40 | | What | Published
+ | Flow rate | up to 17 GPM
+ | Release on disconnect | less than 1 cm³
+ | Design standards | EN 13760, UN R 67, ISO 19825
+ | Warranty | 18 months
+
+Source: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
 
 Two more lines are comparative but unquantified: a lever effort "lower than the GasGuard ACME nozzles", and a design described as light and built for a longer lifetime. ELAFLEX gives no kilograms and no cycle count for either. Both latched and unlatched versions are described as UL approved.
 
 ## How 17 GPM sits against ELAFLEX's other nozzles
 
-Published flow rate of ELAFLEX vehicle nozzles (GPM). ELAFLEX publishes the GG30 and ZVG 2 figures in litres per minute; converted at 3.785 L per US gallon. Figures are the makers' own published numbers, not our measurements.GasGuard GG4017 GPMGasGuard GG30 (bayonet)15.9 GPMZVG 213.2 GPM | | Nozzle or rule | Published figure | Source
+Published flow rate of ELAFLEX vehicle nozzles, GPM ELAFLEX publishes the GG30 and ZVG 2 figures in litres per minute; converted at 3.785 L per US gallon. Figures are the makers' own published numbers, not our measurements.GasGuard GG4017 GPMGasGuard GG30 (bayonet)15.9 GPMZVG 213.2 GPM | | Nozzle or rule | Published figure | Source
  | ELAFLEX GasGuard GG40 | up to 17 GPM | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
  | ELAFLEX GasGuard GG30 (bayonet) | 60 L/min (about 15.9 GPM) | ELAFLEX catalogue pages 567-574, rev. 11.2022
  | ELAFLEX ZVG 2 | up to 50 L/min (about 13.2 GPM) | ELAFLEX catalogue pages 561-562, rev. 7.2025
