@@ -2,7 +2,7 @@
 
 Sections 1 to 3 below cover setup and hosting. Later sections on leads, the quote form and the phone agent describe the earlier sales site and no longer apply.
 
-An independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard **GG40** and the **ZVG 2**. It publishes a news article every three days, keeps a reference library of guides, and answers questions in a chat. It favours ELAFLEX as a declared editorial position and **sells nothing**: there is no quote form, no lead capture and no price anywhere. `PRODUCT.md` is the record of what the site is for; `DESIGN.md` records how it looks.
+An independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard **GG40** and the **ZVG 2**. It publishes a news article every three days, keeps a reference library of guides, and answers questions in a chat. It reports on these nozzles from published documents, does not rank them, and **sells nothing**: there is no quote form, no lead capture and no price anywhere. `PRODUCT.md` is the record of what the site is for; `DESIGN.md` records how it looks.
 
 - **`site.json`**: brand, domain, email and phone.
 - **`build/`**: the source of the site.
@@ -22,7 +22,7 @@ An independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard *
 
 1. **A figure in a chart or comparison must be verified.** A row in `competitors.py` with `verified=None` cannot be used. Set `verified` to the date you opened the maker's own document and read the number there, and only then. Search results and distributor listings do not count. Charts accept maker and regulator documents only.
 2. **Another maker's product may be named only next to a sourced chart or table.**
-3. **"Best", "better than", "superior" and "outperform" may appear only inside `<p class="view">`**, which the page labels "Our view".
+3. **No rankings or recommendations.** "Best", "better than", "superior", "outperform", "we rate" and "we recommend" are refused in articles. The site reports published figures and does not pick a winner.
 4. **No selling language** (quote forms, "we sell", reseller) anywhere on the site.
 5. **Every page carries the disclosure.**
 6. An article with `needs=[...]` is a draft held until those facts are verified.

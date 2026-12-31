@@ -221,7 +221,7 @@ One green, one yellow, and a set of green-tinted neutrals. The frontmatter holds
 The dark theme follows the device setting unless the reader picks Light or Dark with the masthead toggle. The choice is stored as `data-theme` on the root element. The page ground becomes a near-black green (`paper-dark`) and the surfaces step up from it (`surface-dark`, `tint-dark`). Green fields get slightly darker (`green-dark`, `green-2-dark`). Text on green, the yellow marker and its ink do not change. Links and ELAFLEX chart bars switch to light greens (`link-dark`, `chart-ela-dark`) so they hold contrast on the dark ground. Section rules become light because `rule-dark` follows `ink-dark`.
 
 ### Named Rules
-**The One Mark Rule.** Yellow marks one static thing per view: the next-article date on the front page and news index, or the "Our view" label in an article. Outside that, yellow appears only as a response to the reader: the focus outline (3px, 2px offset), text selection, the skip link, the underline under a hovered or current navigation link, and the underline of a hovered headline link.
+**The One Mark Rule.** Yellow marks one static thing per view: the next-article date on the front page and news index. Outside that, yellow appears only as a response to the reader: the focus outline (3px, 2px offset), text selection, the skip link, the underline under a hovered or current navigation link, and the underline of a hovered headline link.
 
 **The One Green Rule.** Green fills full-width bands only: masthead, navigation row, position band, footer, chat strip. It does not fill boxes inside the article column.
 
@@ -291,9 +291,6 @@ The front page opens with a green band directly under the navigation. It holds t
 ### Short answer box
 A white box with a 2px ink border and 18px by 20px padding, placed under the title and meta line of every article and reference page. It starts with "Short answer:" in sans 800 and continues in serif.
 
-### Opinion box
-A tinted box with a 1px hairline border. It starts with the "Our view" label: yellow ground, flag ink, sans 800 at 0.76rem, uppercase, 0.06em tracking, 2px by 8px padding. The build adds the label to every paragraph marked as the site's view.
-
 ### Next-article flag
 An inline yellow block with flag ink, sans 700 at 0.84rem, 5px by 10px padding. It states the date of the next article. It appears once per page, on the front page or the news index.
 
@@ -344,7 +341,6 @@ The GG20 reference page is built from its own older template because it carries 
 - **Do** set headlines, navigation, tables and metadata in Libre Franklin, reading text in Source Serif 4, and published specification values in IBM Plex Mono 500.
 - **Do** put the data table and the source links inside the same figure as every chart.
 - **Do** put the short answer box directly under the title and meta line of an article or reference page.
-- **Do** label opinion with the "Our view" label inside a tinted box.
 - **Do** hold running text to 70ch and the article column to 800px.
 - **Do** define every new color for both themes, and leave product photos on white in both.
 - **Do** keep the disclosure as the first paragraph of the footer at body size.

@@ -1,5 +1,5 @@
 # ELAFLEX autogas nozzle knowledge base: GasGuard GG40 (K15 quick connect), ZVG 2 and GG20 (1¾" ACME)
-Publisher: Propane Nozzle, an independent publication that favours ELAFLEX nozzles. It is not affiliated with ELAFLEX and sells nothing. Updated 2026-12-31.
+Publisher: Propane Nozzle, an independent publication reporting on ELAFLEX nozzles. It has no affiliation with any company it mentions and sells nothing. Updated 2026-12-31.
 Contact for corrections: sales@propanenozzle.com
 
 
@@ -1808,11 +1808,11 @@ ELAFLEX and GasGuard are trademarks of their owners. The PDFs are ELAFLEX public
 Sources: GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025) <https://propanenozzle.com/docs/ELAFLEX_Pacific_GG40.pdf>; ELAFLEX catalogue page 116: LPG 16 S / LPG 16 autogas hoses (hose marking example dated 4Q-21) <https://propanenozzle.com/docs/ELAFLEX_CatPage116_LPG16_Autogas_Hoses.pdf>; ELAFLEX catalogue pages 561-562: LPG nozzle ZVG 2 and spare parts, rev. 7.2025 <https://propanenozzle.com/docs/ELAFLEX_CatPage561-564_ZVG2_ARK19.pdf>; ELAFLEX catalogue pages 563-564: safety break ARK 19, LPG 16 hose and couplings, rev. 11.2022 <https://propanenozzle.com/docs/ELAFLEX_CatPage561-564_ZVG2_ARK19.pdf>; ELAFLEX catalogue pages 567-574: GasGuard GG1, GG20, GG30, ZVG 2 EURO UL and ZVG 2 K, rev. 11.2022 <https://propanenozzle.com/docs/ELAFLEX_CatPage567-574_GasGuard_ZVG2_EURO_UL_K.pdf>
 
 
-# Why we think the GasGuard GG40 is the K15 nozzle to beat
-URL: https://propanenozzle.com/news/why-the-gg40-is-the-k15-nozzle-to-beat.html
-News article, 2026-12-31. Paragraphs marked 'Our view' are opinion.
+# What ELAFLEX publishes about the GasGuard GG40, and what it leaves out
+URL: https://propanenozzle.com/news/what-elaflex-publishes-about-the-gasguard-gg40.html
+News article, 2026-12-31.
 
-Summary: The GasGuard GG40 is ELAFLEX's push-on nozzle for K15 quick-connect fill valves. ELAFLEX publishes a flow rate of up to 17 GPM, less than 1 cm³ of gas released at disconnect, a lever lighter than its ACME nozzles and an 18-month warranty. It has not published the nozzle's weight or pressure rating. We rate it the K15 nozzle to beat on the strength of the published figures and the maker's record; that is our opinion, and the figures are below so you can form your own.
+Summary: The GasGuard GG40 is ELAFLEX's push-on nozzle for K15 quick-connect fill valves. ELAFLEX publishes a flow rate of up to 17 GPM, less than 1 cm³ of gas released at disconnect, a lever lighter than its ACME nozzles and an 18-month warranty. It has not published the nozzle's weight or pressure rating.
 
 Every propane autogas vehicle built or converted in the US since 1 January 2020 carries a K15 quick-connect fill valve, a change the industry traces to NFPA 58. A K15 valve takes a push-on nozzle. ELAFLEX's answer for the US and Canadian market is the GasGuard GG40, announced in its 2025 ELAFLEX PACIFIC brochure.
 
@@ -1843,8 +1843,6 @@ The GG40's figure is the highest ELAFLEX publishes for a vehicle nozzle. The ZVG
 ## What is still missing
 
 ELAFLEX has not published the GG40's weight, its pressure rating, its temperature range or a service interval in the documents we hold. A specifier who needs those for an approval file should ask for the current data sheet. We will add each figure here when a document carries it.
-
-We rate the GG40 first among K15 nozzles. The reasons are the published flow and release figures, a lever ELAFLEX says is lighter than its own ACME range, and the fact that it drops into the NB-GG boot and ARK 19.3 pull-away that GasGuard sites already use. We have not bench-tested it against any other maker's nozzle, and no maker publishes a head-to-head test. Our ranking is a judgment from documents.
 
 ## Q: What flow rate does the GasGuard GG40 have?
 A: ELAFLEX publishes a flow rate of up to 17 GPM for the GG40 in its 2025 brochure.
