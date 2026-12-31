@@ -11,15 +11,15 @@
   .gc-head small{display:block;color:var(--gc-head-muted,#b7bfcc);font-size:12px}
   .gc-x{background:none;border:0;color:var(--gc-head-ink,#f3f1ec);font-size:22px;cursor:pointer;line-height:1}
   .gc-log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
-  .gc-m{max-width:88%;padding:9px 12px;border-radius:2px;white-space:pre-wrap;word-wrap:break-word}
+  .gc-m{max-width:88%;padding:9px 12px;border-radius:0;white-space:pre-wrap;word-wrap:break-word}
   .gc-u{align-self:flex-end;background:var(--action,#0c4a36);color:#fff;border-bottom-right-radius:4px}
   .gc-a{align-self:flex-start;background:var(--chip,#eeece6);border-bottom-left-radius:4px}
   .gc-a a{color:var(--link,#0a5a40)}
   .gc-sug{display:flex;flex-wrap:wrap;gap:6px}
-  .gc-sug button{border:1px solid var(--line,#dcd9d2);background:transparent;color:inherit;border-radius:999px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+  .gc-sug button{border:1px solid var(--line,#dcd9d2);background:transparent;color:inherit;border-radius:0;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
   .gc-form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line,#dcd9d2)}
-  .gc-form input{flex:1;padding:10px 12px;border:1.5px solid var(--line,#dcd9d2);border-radius:8px;background:var(--bg,#f6f5f2);color:inherit;font:inherit}
-  .gc-form button{background:var(--action,#0c4a36);color:#fff;border:0;border-radius:8px;padding:0 14px;font-weight:600;cursor:pointer}
+  .gc-form input{flex:1;padding:10px 12px;border:1.5px solid var(--line,#dcd9d2);border-radius:0;background:var(--bg,#f6f5f2);color:inherit;font:inherit}
+  .gc-form button{background:var(--action,#0c4a36);color:#fff;border:0;border-radius:0;padding:0 14px;font-weight:600;cursor:pointer}
   .gc-foot{font-size:11px;color:var(--muted,#5b6370);padding:0 12px 8px}`;
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 

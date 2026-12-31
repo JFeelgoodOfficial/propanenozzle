@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-31T00:00:00Z",
+  "title": "Design System: Propane Nozzle",
+  "extensions": {
+    "colorMeta": {
+      "green": {
+        "role": "primary",
+        "displayName": "Bottle Green",
+        "canonical": "#0c4a36",
+        "tonalRamp": [
+          "#000f08",
+          "#082e21",
+          "#224f3e",
+          "#3d725d",
+          "#639680",
+          "#8eb9a6",
+          "#b5dbca",
+          "#d7f7e8"
+        ],
+        "cssVariable": "--green"
+      },
+      "green-2": {
+        "role": "primary",
+        "displayName": "Deep Bottle Green",
+        "canonical": "#083a2a",
+        "tonalRamp": [
+          "#000f08",
+          "#102d22",
+          "#2a4d3f",
+          "#45715f",
+          "#6a9482",
+          "#93b8a7",
+          "#badacb",
+          "#dbf6ea"
+        ],
+        "cssVariable": "--green-2"
+      },
+      "on-green": {
+        "role": "primary",
+        "displayName": "Masthead Paper",
+        "canonical": "#eff6f1",
+        "tonalRamp": [
+          "#090c0a",
+          "#242725",
+          "#424643",
+          "#626864",
+          "#858b87",
+          "#aaafac",
+          "#ced2cf",
+          "#ecf0ed"
+        ],
+        "cssVariable": "--on-green"
+      },
+      "on-green-muted": {
+        "role": "primary",
+        "displayName": "Masthead Grey-Green",
+        "canonical": "#b9d2c5",
+        "tonalRamp": [
+          "#050e09",
+          "#1c2a23",
+          "#384a41",
+          "#566c61",
+          "#7a8f84",
+          "#a0b3a9",
+          "#c5d6cd",
+          "#e4f3eb"
+        ],
+        "cssVariable": "--on-green-muted"
+      },
+      "flag": {
+        "role": "secondary",
+        "displayName": "Signal Yellow",
+        "canonical": "#f3b61f",
+        "tonalRamp": [
+          "#130900",
+          "#332301",
+          "#5a4001",
+          "#81600f",
+          "#ae810c",
+          "#d4a645",
+          "#f3cb7d",
+          "#feeccb"
+        ],
+        "cssVariable": "--flag"
+      },
+      "on-flag": {
+        "role": "secondary",
+        "displayName": "Flag Ink",
+        "canonical": "#1c1602",
+        "tonalRamp": [
+          "#0e0b03",
+          "#2a2618",
+          "#4a4532",
+          "#6d664f",
+          "#908972",
+          "#b4ae9a",
+          "#d6d1bf",
+          "#f3efdf"
+        ],
+        "cssVariable": "--on-flag"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Newsprint",
+        "canonical": "#f2f4ef",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262724",
+          "#444642",
+          "#656763",
+          "#888a86",
+          "#adaeab",
+          "#d0d1ce",
+          "#eeefec"
+        ],
+        "cssVariable": "--paper"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ],
+        "cssVariable": "--surface"
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Green Tint",
+        "canonical": "#e2eae3",
+        "tonalRamp": [
+          "#090c0a",
+          "#242824",
+          "#414742",
+          "#616862",
+          "#858b85",
+          "#aab0ab",
+          "#cdd3ce",
+          "#ebf0ec"
+        ],
+        "cssVariable": "--tint"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Press Ink",
+        "canonical": "#14201b",
+        "tonalRamp": [
+          "#070d0a",
+          "#202925",
+          "#3d4843",
+          "#5c6a64",
+          "#7f8d87",
+          "#a5b1ac",
+          "#c9d4cf",
+          "#e8f1ed"
+        ],
+        "cssVariable": "--ink"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#47574f",
+        "tonalRamp": [
+          "#060d0a",
+          "#1f2924",
+          "#3c4842",
+          "#5b6a62",
+          "#7e8e85",
+          "#a4b2ab",
+          "#c8d4ce",
+          "#e7f1ec"
+        ],
+        "cssVariable": "--muted"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#c4cdc6",
+        "tonalRamp": [
+          "#090c0a",
+          "#232824",
+          "#414742",
+          "#616862",
+          "#848b85",
+          "#a9b0ab",
+          "#cdd3ce",
+          "#ebf0ec"
+        ],
+        "cssVariable": "--line"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Section Rule",
+        "canonical": "#14201b",
+        "tonalRamp": [
+          "#070d0a",
+          "#202925",
+          "#3d4843",
+          "#5c6a64",
+          "#7f8d87",
+          "#a5b1ac",
+          "#c9d4cf",
+          "#e8f1ed"
+        ],
+        "cssVariable": "--rule"
+      },
+      "link": {
+        "role": "neutral",
+        "displayName": "Link Green",
+        "canonical": "#0a5a40",
+        "tonalRamp": [
+          "#001007",
+          "#002f1f",
+          "#18513b",
+          "#32755a",
+          "#5a987d",
+          "#87bca3",
+          "#b0ddc8",
+          "#d2f9e6"
+        ],
+        "cssVariable": "--link"
+      },
+      "action": {
+        "role": "primary",
+        "displayName": "Action Green",
+        "canonical": "#0c4a36",
+        "tonalRamp": [
+          "#000f08",
+          "#082e21",
+          "#224f3e",
+          "#3d725d",
+          "#639680",
+          "#8eb9a6",
+          "#b5dbca",
+          "#d7f7e8"
+        ],
+        "cssVariable": "--action"
+      },
+      "chart-ela": {
+        "role": "tertiary",
+        "displayName": "ELAFLEX Bar",
+        "canonical": "#0c4a36",
+        "tonalRamp": [
+          "#000f08",
+          "#082e21",
+          "#224f3e",
+          "#3d725d",
+          "#639680",
+          "#8eb9a6",
+          "#b5dbca",
+          "#d7f7e8"
+        ],
+        "cssVariable": "--chart-ela"
+      },
+      "chart-other": {
+        "role": "tertiary",
+        "displayName": "Maker Grey",
+        "canonical": "#7d8b84",
+        "tonalRamp": [
+          "#070d0a",
+          "#212925",
+          "#3d4843",
+          "#5d6a63",
+          "#808d86",
+          "#a6b1ab",
+          "#cad4cf",
+          "#e8f1ec"
+        ],
+        "cssVariable": "--chart-other"
+      },
+      "chart-ref": {
+        "role": "tertiary",
+        "displayName": "Rule Ochre",
+        "canonical": "#b8860b",
+        "tonalRamp": [
+          "#130900",
+          "#342300",
+          "#594008",
+          "#835f0a",
+          "#ae811e",
+          "#cfa75e",
+          "#eecc8e",
+          "#feeccd"
+        ],
+        "cssVariable": "--chart-ref"
+      },
+      "photo-ground": {
+        "role": "neutral",
+        "displayName": "Photo Ground",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      },
+      "green-dark": {
+        "role": "primary",
+        "displayName": "Bottle Green (dark theme)",
+        "canonical": "#0b3a2b",
+        "tonalRamp": [
+          "#000f08",
+          "#112d22",
+          "#2b4d40",
+          "#467060",
+          "#6b9483",
+          "#94b7a8",
+          "#bbd9cc",
+          "#dbf6ea"
+        ],
+        "theme": "dark",
+        "cssVariable": "--green"
+      },
+      "green-2-dark": {
+        "role": "primary",
+        "displayName": "Deep Bottle Green (dark theme)",
+        "canonical": "#072a1f",
+        "tonalRamp": [
+          "#020f09",
+          "#162b24",
+          "#314c41",
+          "#4e6e61",
+          "#719284",
+          "#99b6aa",
+          "#bfd8cd",
+          "#dff4eb"
+        ],
+        "theme": "dark",
+        "cssVariable": "--green-2"
+      },
+      "paper-dark": {
+        "role": "neutral",
+        "displayName": "Cool Newsprint (dark theme)",
+        "canonical": "#0d1411",
+        "tonalRamp": [
+          "#090c0a",
+          "#232825",
+          "#404744",
+          "#606865",
+          "#838b88",
+          "#a8b0ad",
+          "#ccd3d0",
+          "#eaf0ed"
+        ],
+        "theme": "dark",
+        "cssVariable": "--paper"
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Sheet White (dark theme)",
+        "canonical": "#141d19",
+        "tonalRamp": [
+          "#080c0a",
+          "#222825",
+          "#3f4743",
+          "#5f6964",
+          "#828c87",
+          "#a7b0ac",
+          "#cbd3cf",
+          "#e9f0ed"
+        ],
+        "theme": "dark",
+        "cssVariable": "--surface"
+      },
+      "tint-dark": {
+        "role": "neutral",
+        "displayName": "Green Tint (dark theme)",
+        "canonical": "#1a2620",
+        "tonalRamp": [
+          "#070d0a",
+          "#202924",
+          "#3d4842",
+          "#5d6a63",
+          "#808d86",
+          "#a6b1ab",
+          "#cad4ce",
+          "#e8f1ec"
+        ],
+        "theme": "dark",
+        "cssVariable": "--tint"
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Press Ink (dark theme)",
+        "canonical": "#e7ede8",
+        "tonalRamp": [
+          "#0a0c0a",
+          "#242725",
+          "#424643",
+          "#636863",
+          "#868b86",
+          "#abafac",
+          "#ced2cf",
+          "#ecefed"
+        ],
+        "theme": "dark",
+        "cssVariable": "--ink"
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Muted Ink (dark theme)",
+        "canonical": "#a3b4ab",
+        "tonalRamp": [
+          "#070d0a",
+          "#202924",
+          "#3c4842",
+          "#5b6a62",
+          "#7e8d85",
+          "#a4b2ab",
+          "#c9d4ce",
+          "#e7f1ec"
+        ],
+        "theme": "dark",
+        "cssVariable": "--muted"
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark theme)",
+        "canonical": "#2b3b33",
+        "tonalRamp": [
+          "#060d09",
+          "#1f2924",
+          "#3b4942",
+          "#5a6b62",
+          "#7d8e85",
+          "#a3b2aa",
+          "#c8d5ce",
+          "#e6f2ec"
+        ],
+        "theme": "dark",
+        "cssVariable": "--line"
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Section Rule (dark theme)",
+        "canonical": "#e7ede8",
+        "tonalRamp": [
+          "#0a0c0a",
+          "#242725",
+          "#424643",
+          "#636863",
+          "#868b86",
+          "#abafac",
+          "#ced2cf",
+          "#ecefed"
+        ],
+        "theme": "dark",
+        "cssVariable": "--rule"
+      },
+      "link-dark": {
+        "role": "neutral",
+        "displayName": "Link Green (dark theme)",
+        "canonical": "#7fd1ae",
+        "tonalRamp": [
+          "#001008",
+          "#002f1f",
+          "#07523a",
+          "#257659",
+          "#519a7c",
+          "#80bda2",
+          "#abdfc7",
+          "#cefbe6"
+        ],
+        "theme": "dark",
+        "cssVariable": "--link"
+      },
+      "action-dark": {
+        "role": "primary",
+        "displayName": "Action Green (dark theme)",
+        "canonical": "#1c7655",
+        "tonalRamp": [
+          "#001007",
+          "#002f1e",
+          "#065239",
+          "#247757",
+          "#509a7a",
+          "#80bea1",
+          "#aadfc5",
+          "#cefbe4"
+        ],
+        "theme": "dark",
+        "cssVariable": "--action"
+      },
+      "chart-ela-dark": {
+        "role": "tertiary",
+        "displayName": "ELAFLEX Bar (dark theme)",
+        "canonical": "#4fbf95",
+        "tonalRamp": [
+          "#001008",
+          "#032f20",
+          "#04523b",
+          "#007957",
+          "#389e79",
+          "#71c1a0",
+          "#9fe2c5",
+          "#c4fee4"
+        ],
+        "theme": "dark",
+        "cssVariable": "--chart-ela"
+      },
+      "chart-other-dark": {
+        "role": "tertiary",
+        "displayName": "Maker Grey (dark theme)",
+        "canonical": "#8a9a92",
+        "tonalRamp": [
+          "#070d0a",
+          "#202924",
+          "#3d4842",
+          "#5c6a63",
+          "#7f8d86",
+          "#a5b1ab",
+          "#c9d4ce",
+          "#e7f1ec"
+        ],
+        "theme": "dark",
+        "cssVariable": "--chart-other"
+      },
+      "chart-ref-dark": {
+        "role": "tertiary",
+        "displayName": "Rule Ochre (dark theme)",
+        "canonical": "#f3b61f",
+        "tonalRamp": [
+          "#130900",
+          "#332301",
+          "#5a4001",
+          "#81600f",
+          "#ae810c",
+          "#d4a645",
+          "#f3cb7d",
+          "#feeccb"
+        ],
+        "theme": "dark",
+        "cssVariable": "--chart-ref"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Front page position statement and the wordmark."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Article and reference page titles, the lead headline, nozzle names."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section headings inside an article and news list headlines."
+      },
+      "section-head": {
+        "displayName": "Section head",
+        "purpose": "Uppercase front page section headings under a 4px rule."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Article paragraphs, lists and definitions. Maximum 70ch."
+      },
+      "standfirst": {
+        "displayName": "Standfirst",
+        "purpose": "Lead summary, short answer box, position qualifier."
+      },
+      "interface": {
+        "displayName": "Interface",
+        "purpose": "Base for tables, notes, shelf links and the chat."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Dates, topics, breadcrumbs and source lines in muted ink."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase navigation links, table column heads and action links."
+      },
+      "spec": {
+        "displayName": "Spec",
+        "purpose": "Published specification values and part codes only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "chat-panel",
+        "value": "0 10px 30px rgba(0,0,0,.25)",
+        "purpose": "The open chat panel only. Page content takes no shadow."
+      }
+    ],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "chart-stack",
+        "value": "560px"
+      },
+      {
+        "name": "masthead-stack",
+        "value": "640px"
+      },
+      {
+        "name": "single-column",
+        "value": "860px"
+      },
+      {
+        "name": "chat-corner",
+        "value": "1600px"
+      }
+    ],
+    "borders": [
+      {
+        "name": "hairline",
+        "value": "1px solid var(--line)",
+        "purpose": "Row separators and box outlines."
+      },
+      {
+        "name": "answer",
+        "value": "2px solid var(--rule)",
+        "purpose": "Short answer box."
+      },
+      {
+        "name": "nav-current",
+        "value": "3px solid var(--flag)",
+        "purpose": "Underline of the hovered or current navigation link."
+      },
+      {
+        "name": "section",
+        "value": "4px solid var(--rule)",
+        "purpose": "Top of a front page section and the article pager."
+      }
+    ],
+    "focus": {
+      "value": "outline: 3px solid var(--flag); outline-offset: 2px",
+      "purpose": "Every focusable element."
+    },
+    "themes": {
+      "default": "light",
+      "switch": "prefers-color-scheme, overridden by data-theme=\"light\" or data-theme=\"dark\" on the root element; the masthead toggle cycles Auto, Light, Dark and stores the choice in localStorage under \"theme\".",
+      "darkTokenSuffix": "-dark",
+      "unchangedInDark": [
+        "on-green",
+        "on-green-muted",
+        "flag",
+        "on-flag",
+        "photo-ground"
+      ]
+    },
+    "layout": {
+      "pageMaxWidth": "1180px",
+      "articleMaxWidth": "800px",
+      "measure": "70ch",
+      "listMeasure": "78ch"
+    },
+    "knownExceptions": [
+      {
+        "path": "/gg20/",
+        "source": "build/templates/gg20.html",
+        "note": "Legacy template with its own internal styles, kept for the part-number builder. It receives the shared masthead, footer and color tokens through alias names. Its patterns are not part of this system."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Masthead and navigation row",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Green masthead with the wordmark and strapline, and the darker navigation row under it. On every page.",
+      "html": "<header class=\"ds-mast\"><div class=\"ds-mast-in\"><a class=\"ds-wordmark\" href=\"#\">Propane Nozzle</a><p class=\"ds-strap\">Independent news on ELAFLEX autogas nozzles. We favour them, and show our sources.</p></div><nav class=\"ds-navrow\"><a href=\"#\">News</a><a href=\"#\">GG40</a><a href=\"#\">ZVG 2</a><a href=\"#\">Guides</a><a href=\"#\">Documents</a><a href=\"#\">About</a></nav></header>",
+      "css": ".ds-mast{background:var(--green);color:var(--on-green)} .ds-mast-in{display:flex;flex-wrap:wrap;align-items:end;gap:8px 28px;padding:22px 20px 16px} .ds-wordmark{font:900 clamp(2rem,6.2vw,4.1rem)/.92 var(--sans);letter-spacing:-.035em;text-transform:uppercase;color:var(--on-green);text-decoration:none} .ds-wordmark:hover{color:var(--flag)} .ds-strap{margin:0 0 4px;max-width:34ch;font:500 .92rem/1.35 var(--sans);color:var(--on-green-muted)} .ds-navrow{display:flex;flex-wrap:wrap;gap:4px 26px;padding:0 20px;background:var(--green-2);border-top:1px solid rgba(255,255,255,.14)} .ds-navrow a{display:block;padding:11px 0;font:700 .86rem/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--on-green);text-decoration:none;border-bottom:3px solid transparent} .ds-navrow a:hover,.ds-navrow a:focus-visible{border-bottom-color:var(--flag)} .ds-mast a:focus-visible{outline:3px solid var(--flag);outline-offset:2px}"
+    },
+    {
+      "name": "Position band",
+      "kind": "custom",
+      "refersTo": "position-band",
+      "description": "Front page only. The site's opinion in display type on green, with a serif line that says it is an opinion.",
+      "html": "<section class=\"ds-position\"><h1>The GasGuard GG40 and the ZVG 2 are the best autogas nozzles in the business.</h1><p>That is this site's position, and it is an opinion. The figures behind it come from ELAFLEX's own documents and are cited wherever they appear.</p></section>",
+      "css": ".ds-position{background:var(--green);color:var(--on-green);border-top:1px solid rgba(255,255,255,.14);padding:34px 20px 40px} .ds-position h1{margin:0;max-width:21ch;font:900 clamp(2.1rem,5.6vw,4.4rem)/.98 var(--sans);letter-spacing:-.035em} .ds-position p{margin:18px 0 0;max-width:62ch;font:400 1.14rem/1.5 var(--serif)}"
+    },
+    {
+      "name": "Section head",
+      "kind": "custom",
+      "refersTo": "section-head",
+      "description": "Front page section heading under a 4px ink rule.",
+      "html": "<h2 class=\"ds-section-head\">Reference shelf</h2>",
+      "css": ".ds-section-head{margin:0 0 14px;padding-top:14px;border-top:4px solid var(--rule);font:900 1.05rem/1.3 var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}"
+    },
+    {
+      "name": "Short answer box",
+      "kind": "custom",
+      "refersTo": "answer-box",
+      "description": "Under the title of every article and reference page. White, 2px ink border.",
+      "html": "<div class=\"ds-answer\"><strong>Short answer:</strong> The GasGuard GG40 is ELAFLEX's push-on nozzle for K15 quick-connect fill valves. ELAFLEX publishes a flow rate of up to 17 GPM.</div>",
+      "css": ".ds-answer{max-width:calc(70ch + 44px);padding:18px 20px;background:var(--surface);color:var(--ink);border:2px solid var(--rule);font:400 1.1rem/1.55 var(--serif)} .ds-answer strong:first-child{font-family:var(--sans);font-weight:800}"
+    },
+    {
+      "name": "Opinion box",
+      "kind": "custom",
+      "refersTo": "view-box",
+      "description": "A paragraph of the site's opinion, opened by the yellow \"Our view\" label.",
+      "html": "<p class=\"ds-view\"><b>Our view</b> We rate the GG40 first among K15 nozzles. Our ranking is a judgment from documents.</p>",
+      "css": ".ds-view{margin:0;max-width:70ch;padding:16px 20px;background:var(--tint);color:var(--ink);border:1px solid var(--line);font:400 1.12rem/1.62 var(--serif)} .ds-view b:first-child{display:inline-block;margin-right:8px;padding:2px 8px;background:var(--flag);color:var(--on-flag);font:800 .76rem/1.5 var(--sans);letter-spacing:.06em;text-transform:uppercase;vertical-align:.12em}"
+    },
+    {
+      "name": "Next-article flag",
+      "kind": "chip",
+      "refersTo": "next-article-flag",
+      "description": "The one yellow mark on the front page and news index. States the next publication date.",
+      "html": "<p class=\"ds-nextup\">Next article: 3 January 2027. A new one every three days.</p>",
+      "css": ".ds-nextup{display:inline-block;margin:0;padding:5px 10px;background:var(--flag);color:var(--on-flag);font:700 .84rem/1.3 var(--sans)}"
+    },
+    {
+      "name": "Fact list",
+      "kind": "custom",
+      "refersTo": "spec",
+      "description": "Label and value rows with hairlines. Values in IBM Plex Mono, followed by a source line.",
+      "html": "<dl class=\"ds-facts\"><div><dt>Flow</dt><dd>up to 17 GPM</dd></div><div><dt>Released at disconnect</dt><dd>less than 1 cm³</dd></div><div><dt>Warranty</dt><dd>18 months</dd></div></dl><p class=\"ds-meta\">Source: <a href=\"#\">ELAFLEX PACIFIC GG40 brochure, 2025</a>.</p>",
+      "css": ".ds-facts{margin:0 0 12px;border-top:1px solid var(--line)} .ds-facts div{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:14px;padding:9px 0;border-bottom:1px solid var(--line)} .ds-facts dt{margin:0;font:500 .86rem/1.4 var(--sans);color:var(--muted)} .ds-facts dd{margin:0;font:500 .98rem/1.4 \"IBM Plex Mono\",ui-monospace,monospace;color:var(--ink);font-variant-numeric:tabular-nums} .ds-meta{margin:0;font:500 .84rem/1.45 var(--sans);color:var(--muted)} .ds-meta a{color:var(--muted);text-underline-offset:3px;text-decoration-thickness:1px} .ds-meta a:hover{text-decoration-thickness:2px} .ds-meta a:focus-visible{outline:3px solid var(--flag);outline-offset:2px}"
+    },
+    {
+      "name": "Chart figure",
+      "kind": "custom",
+      "refersTo": "chart-figure",
+      "description": "Horizontal bars drawn at build time, with the data table and source links in the same figure.",
+      "html": "<figure class=\"ds-chart\"><figcaption><strong>Published flow rate of ELAFLEX vehicle nozzles, GPM</strong> Figures are the makers' own published numbers, not our measurements.</figcaption><div class=\"ds-bars\"><div class=\"ds-row\"><span class=\"ds-lab\">GasGuard GG40</span><span class=\"ds-track\"><span class=\"ds-bar\" style=\"width:98%\"></span></span><span class=\"ds-val\">17 GPM</span></div><div class=\"ds-row\"><span class=\"ds-lab\">ZVG 2</span><span class=\"ds-track\"><span class=\"ds-bar\" style=\"width:76%\"></span></span><span class=\"ds-val\">13.2 GPM</span></div></div><table class=\"ds-chartdata\"><thead><tr><th>Nozzle or rule</th><th>Published figure</th><th>Source</th></tr></thead><tbody><tr><th>ELAFLEX GasGuard GG40</th><td>up to 17 GPM</td><td><a href=\"#\">GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)</a></td></tr><tr><th>ELAFLEX ZVG 2</th><td>up to 50 L/min (about 13.2 GPM)</td><td><a href=\"#\">ELAFLEX catalogue pages 561-562, rev. 7.2025</a></td></tr></tbody></table></figure>",
+      "css": ".ds-chart{margin:0;padding:16px 18px 6px;background:var(--surface);color:var(--ink);border:1px solid var(--line)} .ds-chart figcaption{margin:0 0 10px;font:400 .92rem/1.45 var(--sans);color:var(--muted)} .ds-chart figcaption strong{display:block;margin-bottom:2px;font:800 1.08rem/1.25 var(--sans);color:var(--ink)} .ds-bars{margin:4px 0 12px} .ds-row{display:grid;grid-template-columns:minmax(0,11.5rem) minmax(0,1fr) 5.2rem;align-items:center;gap:12px;padding:5px 0} .ds-lab{font:600 .9rem/1.25 var(--sans);text-align:right} .ds-track{position:relative;height:28px;background:var(--tint)} .ds-bar{display:block;height:100%;background:var(--chart-ela)} .ds-val{font:800 .92rem/1 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap} .ds-chartdata{width:100%;border-collapse:collapse;margin:10px 0 12px;border-top:1px solid var(--line);font:400 .86rem/1.45 var(--sans);font-variant-numeric:tabular-nums} .ds-chartdata th,.ds-chartdata td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top} .ds-chartdata thead th{background:var(--tint);font-weight:700;font-size:.82rem;letter-spacing:.03em;text-transform:uppercase} .ds-chartdata tbody th{font-weight:700} .ds-chartdata tbody tr:last-child>*{border-bottom:0} .ds-chartdata td:last-child{color:var(--muted)} .ds-chartdata a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px} .ds-chartdata a:hover{text-decoration-thickness:2px} .ds-chartdata a:focus-visible{outline:3px solid var(--flag);outline-offset:2px}"
+    },
+    {
+      "name": "Disclosure row",
+      "kind": "custom",
+      "refersTo": "disclosure-row",
+      "description": "Native details element for quick answers at the end of an article.",
+      "html": "<details class=\"ds-details\"><summary>What flow rate does the GasGuard GG40 have?</summary><div>ELAFLEX publishes up to 17 GPM in its 2025 brochure.</div></details>",
+      "css": ".ds-details{background:var(--surface);color:var(--ink);border:1px solid var(--line)} .ds-details summary{cursor:pointer;padding:14px 16px;font:700 1rem/1.35 var(--sans)} .ds-details summary:hover{background:var(--tint)} .ds-details summary:focus-visible{outline:3px solid var(--flag);outline-offset:2px} .ds-details>div{padding:0 16px 14px;font:400 1.05rem/1.55 var(--serif)}"
+    },
+    {
+      "name": "Chat strip",
+      "kind": "button",
+      "refersTo": "chat-strip",
+      "description": "Fixed bar across the bottom of every page that opens the chat panel. Shown here in flow.",
+      "html": "<button type=\"button\" class=\"ds-chat-strip\">Ask about these nozzles</button>",
+      "css": ".ds-chat-strip{display:block;width:100%;height:46px;padding:0 18px;background:var(--green-2);color:#fff;border:0;border-top:1px solid rgba(255,255,255,.2);border-radius:0;font:700 15px/1 \"Libre Franklin\",system-ui,sans-serif;cursor:pointer} .ds-chat-strip:hover{background:var(--green)} .ds-chat-strip:focus-visible{outline:3px solid var(--flag);outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Trade Paper",
+    "overview": "The site is set like the front page of a trade newspaper that covers one subject. A bottle-green masthead carries the name in heavy capitals. Under it the page states its opinion in headline type, then shows the documents behind the opinion. The ground is a cool newsprint, the headlines are a heavy grotesque, and the reading text is a serif. Readers use it on a phone at a dispenser island in daylight or at a desk, so the default theme is light and the type is large.\n\nStructure comes from rules and columns. A 4px black rule opens each section of the front page. 1px grey rules separate rows of facts, list items and table rows. Corners are square. There are no gradients and no motion beyond the native open and close of a disclosure row. Bordered boxes exist, but each one holds a single thing with a job: the short answer, a chart with its data, a labelled opinion, a reference note.\n\nColor is spent in two places. Green is the committed color and owns the masthead, the navigation row, the position band, the footer and the chat strip. Yellow is a marker and appears on one thing per view. Everything a reader could check carries its source next to it, and the layout gives the source line the same standing as the figure.",
+    "keyCharacteristics": [
+      "Green masthead, position band and footer; cool newsprint ground between them.",
+      "Libre Franklin at weights 700 to 900 for headlines and interface, Source Serif 4 for reading, IBM Plex Mono for specification values.",
+      "Square corners, 1px rules between rows, 4px rules above sections.",
+      "Yellow on one mark per view.",
+      "Every chart prints its data table and source links inside the same figure.",
+      "Light and dark themes, with a three-state toggle (Auto, Light, Dark) in the masthead."
+    ],
+    "rules": [
+      {
+        "name": "The One Mark Rule",
+        "body": "Yellow marks one static thing per view: the next-article date on the front page and news index, or the \"Our view\" label in an article. Outside that, yellow appears only as a response to the reader: the focus outline (3px, 2px offset), text selection, the skip link, the underline under a hovered or current navigation link, and the underline of a hovered headline link.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Green Rule",
+        "body": "Green fills full-width bands only: masthead, navigation row, position band, footer, chat strip. It does not fill boxes inside the article column.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Voices Rule",
+        "body": "Sans is for headlines, navigation, tables, captions and metadata. Serif is for sentences meant to be read in sequence. Mono is for a value taken from a source document. A value does not go in mono unless a document says it.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Label Above Rule",
+        "body": "A headline stands without a small label over it. Topic and date go under the headline in the meta line. Uppercase is used for navigation, front page section heads, table column heads and the pager, all of which are headings or controls in their own right.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Page Rule",
+        "body": "Page content never takes a shadow. Only an overlay that covers content may have one.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep corners square (0px) on boxes, tables, charts, photos and flags.",
+      "Do separate rows with 1px hairlines and open front page sections with a 4px ink rule.",
+      "Do use yellow for one static mark per view, and for focus, selection and hover underlines.",
+      "Do set headlines, navigation, tables and metadata in Libre Franklin, reading text in Source Serif 4, and published specification values in IBM Plex Mono 500.",
+      "Do put the data table and the source links inside the same figure as every chart.",
+      "Do put the short answer box directly under the title and meta line of an article or reference page.",
+      "Do label opinion with the \"Our view\" label inside a tinted box.",
+      "Do hold running text to 70ch and the article column to 800px.",
+      "Do define every new color for both themes, and leave product photos on white in both.",
+      "Do keep the disclosure as the first paragraph of the footer at body size."
+    ],
+    "donts": [
+      "Don't put a small label above a headline. Topic and date go in the meta line under it.",
+      "Don't lay content out as a grid of cards. Use ruled rows, a two-column text list, or unequal columns divided by a rule.",
+      "Don't publish a chart without its data table and source, or with bars in mixed units.",
+      "Don't use yellow for a second static mark in the same view, or as a fill for a box or a band.",
+      "Don't fill a box inside the article column with green.",
+      "Don't add gradients, shadows on page content, or animation.",
+      "Don't set a value in mono unless it comes from a source document.",
+      "Don't take layout or component patterns from the /gg20/ page."
+    ]
+  }
+}

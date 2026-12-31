@@ -154,7 +154,7 @@ body{font-family:var(--sans)}
 .wordmark{font:900 clamp(2rem,6.2vw,4.1rem)/.92 var(--sans);letter-spacing:-.035em;text-transform:uppercase;color:var(--on-green);text-decoration:none}
 .wordmark:hover{color:var(--flag)}
 .strap{margin:0 0 4px;max-width:34ch;font:500 .92rem/1.35 var(--sans);color:var(--on-green-muted)}
-.mast .theme-toggle{display:inline-flex;align-items:center;gap:6px;margin:0 0 4px;padding:7px 10px;border:1px solid var(--on-green-muted);border-radius:4px;background:transparent;color:var(--on-green);font:500 .82rem/1 var(--sans);cursor:pointer}
+.mast .theme-toggle{display:inline-flex;align-items:center;gap:6px;margin:0 0 4px;padding:7px 10px;border:1px solid var(--on-green-muted);border-radius:0;background:transparent;color:var(--on-green);font:500 .82rem/1 var(--sans);cursor:pointer}
 .mast .theme-toggle:hover{background:var(--green-2)}
 .mast .theme-toggle svg{width:16px;height:16px}
 .navrow{background:var(--green-2);border-top:1px solid rgba(255,255,255,.14)}
