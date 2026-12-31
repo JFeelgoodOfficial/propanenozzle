@@ -241,7 +241,7 @@ def post_page(p):
         out += "<h2>Quick answers</h2>\n" + "".join(f"<details><summary>{html.escape(q)}</summary><div>{html.escape(t)}</div></details>\n" for q,t in p["faqs"])
     out += "<h2>Sources</h2><ol class=\"sources\">" + "".join(f'<li><a href="{src_href(s_)}" rel="noopener" target="_blank">{html.escape(SRC[s_][0])}</a></li>' for s_ in p["sources"]) + "</ol>"
     out += f'<p class="meta">Found an error? Email <a href="mailto:{EM}">{EM}</a> and we will correct it and say so here.</p>'
-    out += '<nav class="pager" aria-label="More news">' + (f'<a rel="prev" href="{post_url(older)}"><span>Earlier</span>{html.escape(older["title"])}</a>' if older else '<span></span>') + (f'<a rel="next" href="{post_url(newer)}"><span>Later</span>{html.escape(newer["title"])}</a>' if newer else '<span></span>') + '</nav>'
+    if older or newer: out += '<nav class="pager" aria-label="More news">' + (f'<a rel="prev" href="{post_url(older)}"><span>Earlier</span>{html.escape(older["title"])}</a>' if older else '<span></span>') + (f'<a rel="next" href="{post_url(newer)}"><span>Later</span>{html.escape(newer["title"])}</a>' if newer else '<span></span>') + '</nav>'
     out += "</main>" + FOOT
     return path, out
 
@@ -255,7 +255,7 @@ def next_line():
 
 def upnext():
     if not QUEUED: return ""
-    return '<ul class="upnext" aria-label="Coming up">' + "".join(f'<li><time datetime="{p["date"]}">{nice(p["date"], year=False)}</time> {html.escape(p["title"])}</li>' for p in QUEUED[:4]) + '</ul>'
+    return '<ul class="upnext" aria-label="Coming up">' + "".join(f'<li><time datetime="{p["date"]}">{nice(p["date"])}</time><span>{html.escape(p["title"])}</span></li>' for p in QUEUED[:4]) + '</ul>'
 
 def news_index():
     ld = json.dumps({"@context":"https://schema.org","@type":"Blog","name":f"{B} news","url":f"https://{D}/news/",
@@ -321,8 +321,8 @@ def front():
   </div>
 </section>
 <section class="latest" aria-labelledby="latest-h">
-  <h2 id="latest-h">Latest</h2>
-  {next_line()}
+  <h2 id="latest-h">{"Latest" if len(LIVE) > 1 else "Coming next"}</h2>
+  {next_line() if len(LIVE) > 1 or not QUEUED else '<p class="meta">A new article every three days. These are written and waiting for their date.</p>'}
   {newslist(LIVE[:7], lead=lead) if len(LIVE) > 1 else ''}
   {upnext()}
   <p><a class="more" href="/news/">All news</a> · <a class="more" href="/feed.xml">RSS feed</a></p>
