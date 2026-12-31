@@ -1832,8 +1832,9 @@ Two more lines are comparative but unquantified: a lever effort "lower than the 
 
 ## How 17 GPM sits against ELAFLEX's other nozzles
 
-Published flow rate of ELAFLEX vehicle nozzles, GPM ELAFLEX publishes the GG30 and ZVG 2 figures in litres per minute; converted at 3.785 L per US gallon. Figures are the makers' own published numbers, not our measurements.GasGuard GG4017 GPMGasGuard GG30 (bayonet)15.9 GPMZVG 213.2 GPM | | Nozzle or rule | Published figure | Source
+Published flow rate of ELAFLEX vehicle nozzles, GPM ELAFLEX publishes the GG20, GG30 and ZVG 2 figures in litres per minute; converted at 3.785 L per US gallon. Figures are the makers' own published numbers, not our measurements.GasGuard GG4017 GPMGasGuard GG2016.6 GPMGasGuard GG30 (bayonet)15.9 GPMZVG 213.2 GPM | | Nozzle or rule | Published figure | Source
  | ELAFLEX GasGuard GG40 | up to 17 GPM | GasGuard GG40 brochure (ELAFLEX PACIFIC, 2025)
+ | ELAFLEX GasGuard GG20 | 63 L/min at 12 bar (about 16.6 GPM) | GasGuard Information 2.15: GG20 nozzle range (ELAFLEX, Oct 2015)
  | ELAFLEX GasGuard GG30 (bayonet) | 60 L/min (about 15.9 GPM) | ELAFLEX catalogue pages 567-574, rev. 11.2022
  | ELAFLEX ZVG 2 | up to 50 L/min (about 13.2 GPM) | ELAFLEX catalogue pages 561-562, rev. 7.2025
 
