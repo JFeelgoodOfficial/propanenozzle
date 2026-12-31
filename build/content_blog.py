@@ -140,7 +140,7 @@ POSTS = [
 <p class="meta">From ELAFLEX catalogue pages 561 to 562 and 567 to 574, the GG40 brochure and GasGuard Information 2.15.</p>
 <h2>In the United States</h2>
 <p>Two of the five matter for US autogas. New vehicles since 1 January 2020 carry the K15 quick-connect valve, which takes a push-on nozzle. ELAFLEX says it designed the GasGuard GG40 for that valve in the US and Canadian markets. Its ZVG 2 EURO UL is a second push-on nozzle built to the same ISO 19825; confirm its fit for a given vehicle with ELAFLEX. Older vehicles carry the 1¾" ACME thread and take a GasGuard GG1 or GG20, which ELAFLEX's catalogue also lists for mobile and small stationary tanks.</p>
-<p>DISH and bayonet valves are European. DISH is often called the Italian coupling, and the bayonet type is the one ELAFLEX steers to the GG30: its ZVG 2 catalogue page says so in a note.</p>
+<p>The Department of Energy's page on US propane fueling names only those two. Of the others, the catalogue calls DISH the Italian claw coupling, and for bayonet valves its ZVG 2 page points to the GG30 in a note.</p>
 <h2>One body, several couplings</h2>
 <p>The ZVG 2 is modular. ELAFLEX states that the nozzle body, meaning the valve body and operating mechanism, is identical for all coupling types, and the ACME, DISH and EURO couplings are separate front ends. The published weights differ with the coupling: about 1.5 kg for ACME, 1.2 kg for DISH and 1.4 kg for EURO.</p>
 <p>ELAFLEX's documents describe no such swap for the GasGuard nozzles. A GG20 is sold as an ACME nozzle and a GG40 as a push-on nozzle.</p>
@@ -232,4 +232,148 @@ POSTS = [
         ("""Where does Rule 1177 apply?""", """Only within the South Coast Air Quality Management District, which covers the Los Angeles basin."""),
         ("""Do ELAFLEX nozzles meet the 4 cm³ limit?""", """ELAFLEX's published release figures run from less than 1 cm³ for its push-on nozzles to 2.2 cm³ for the bayonet GG30, all below 4 cm³. Confirm compliance for a specific site with the air district.""")],
   sources=["r1177", "gg40br", "cat567", "cat561", "info215"]),
+
+ dict(slug="gasguard-family-gg1-gg20-gg30-gg40", date="2027-03-04", topic="GasGuard",
+  title="""The GasGuard family: what the GG1, GG20, GG30 and GG40 are each for""",
+  nav="""The GasGuard family""",
+  question="""What is the difference between the ELAFLEX GasGuard GG1, GG20, GG30 and GG40?""",
+  desc="""ELAFLEX's four GasGuard LPG nozzles differ mainly by coupling: GG1 and GG20 are ACME, GG30 is bayonet, GG40 is K15. Published figures for each in one table.""",
+  summary="""The four GasGuard nozzles differ first by the fill valve they connect to. The GG1 and GG20 screw onto 1¾ inch ACME valves, and the GG20 has a longer connector nut for fill points that are hard to reach. The GG30 fits bayonet valves. The GG40 is the push-on nozzle for K15 quick-connect valves. Within the GG1 and GG20 ranges, the letters after the number name the nose piece.""",
+  body="""<p>GasGuard is the nozzle line of ELAFLEX PACIFIC. Three of its four members share a catalogue layout and most of their construction. The fourth, the GG40, arrived in 2025 with a brochure and fewer published figures.</p>
+<table><thead><tr><th>Nozzle</th><th>Coupling</th><th>Flow</th><th>Release at disconnect</th><th>Weight</th></tr></thead><tbody>
+<tr><th>GG1</th><td>1¾" ACME</td><td>up to 63 L/min</td><td>1.7 to 1.9 cm³</td><td>about 1.8 kg</td></tr>
+<tr><th>GG20</th><td>1¾" ACME, long connector nut</td><td>up to 63 L/min</td><td>1.7 to 1.9 cm³</td><td>about 2.0 kg</td></tr>
+<tr><th>GG30</th><td>Bayonet</td><td>60 L/min</td><td>2.2 cm³</td><td>about 1.9 kg</td></tr>
+<tr><th>GG40</th><td>K15 quick connect</td><td>up to 17 GPM (about 64 L/min)</td><td>less than 1 cm³</td><td>not published</td></tr>
+</tbody></table>
+<p class="meta">From ELAFLEX catalogue pages 567 to 572, rev. 11.2022, and the GG40 brochure, 2025.</p>
+<h2>What the three older nozzles share</h2>
+<p>The catalogue gives the GG1, GG20 and GG30 the same ratings: 25 bar (362 psi) maximum working pressure, burst pressure above 100 bar, and a temperature range of -40 °C to +110 °C. Each has an aluminium body, a stainless steel swivel and a 300 micron strainer fitted as standard. Each is described as unable to discharge LPG to the atmosphere when the lever is pulled while the nozzle is not coupled.</p>
+<p>For the GG40, ELAFLEX has published none of those three ratings in the brochure this site holds.</p>
+<h2>GG1 and GG20: the letters name the nose piece</h2>
+<p>Both ACME ranges come in three versions, and the catalogue ties each to a kind of site:</p>
+<ul>
+<li><strong>GG1E and GG20:</strong> the base type, for industrial and attended refuelling. Release on valve closure 1.9 cm³.</li>
+<li><strong>GG1EH and GG20H:</strong> a hybrid nose piece with low lever force, also for industrial and attended refuelling. Release 1.7 cm³.</li>
+<li><strong>GG1DN and GG20DN:</strong> a patented dual nose piece, described as suited for use by the general public and untrained personnel, meaning self-service. Release 1.7 cm³.</li>
+</ul>
+<p>The difference between the two ranges is reach. The GG20 has a long connector nut for what the catalogue calls hard to reach fill points, and it weighs about 0.2 kg more for it.</p>
+<h2>GG30: the bayonet nozzle</h2>
+<p>The GG30 connects to bayonet fill valves to EN 12806. The catalogue describes a four-slot design that makes connecting easier, a nose piece redesigned to reduce the gas released on valve closure, and a dual sealing system meant to reduce leakage at a badly worn fill point.</p>
+<h2>GG40: the K15 nozzle</h2>
+<p>ELAFLEX states that it designed the GG40 for the US and Canadian markets and the K15 quick-connect system, to EN 13760, UN R 67 and ISO 19825. It pushes on where the others screw or twist, and its published release figure is the lowest of the four. The page on the <a href="/gg40/">GG40</a> lists what is and is not published about it.</p>
+<h2>Options across the range</h2>
+<p>The catalogue lists the same suffix letters for the GG1 and GG20: J for a magnet in the guard, used with dispensers that switch by reed contact; L for a hold-open latch; G for an orange splashguard; B for a hard anodised connector with a brass ACME insert. The GG30 lists J, L and the splashguard.</p>""",
+  faqs=[("""What is the difference between a GG1 and a GG20?""", """Both are 1¾ inch ACME nozzles with the same published flow and pressure ratings. The GG20 has a long connector nut for fill points that are hard to reach and weighs about 2.0 kg against about 1.8 kg."""),
+        ("""Which GasGuard nozzle is for self-service?""", """ELAFLEX's catalogue describes the dual nose piece versions, GG1DN and GG20DN, as suited for use by the general public and untrained personnel."""),
+        ("""Which GasGuard nozzle fits a K15 valve?""", """The GG40. The GG1 and GG20 are ACME nozzles and the GG30 is a bayonet nozzle.""")],
+  sources=["cat567", "gg40br"]),
+
+ dict(slug="zvg-2-versions-acme-dish-euro-euro-ul-k", date="2027-03-11", topic="ZVG 2",
+  title="""The ZVG 2 versions: ACME, DISH, EURO, EURO UL and K""",
+  nav="""ZVG 2 versions""",
+  question="""What versions of the ELAFLEX ZVG 2 LPG nozzle are there?""",
+  desc="""The ELAFLEX ZVG 2 comes with ACME, DISH or EURO couplings, plus the EURO UL and K types. Published release, weight, temperature range and inlet threads.""",
+  summary="""ELAFLEX's catalogue lists five ZVG 2 types. The ZVG 2 ACME, DISH and EURO share one nozzle body and differ by coupling. The ZVG 2 EURO UL and ZVG 2 K are push-in types rated to -40 °C with a hold-open latch as standard, and the EURO UL carries a UL listing. All five are rated for up to 50 L/min at 25 bar working pressure.""",
+  body="""<p>The ZVG 2 is ELAFLEX's modular LPG nozzle. The catalogue states that the nozzle body, meaning the valve body and operating mechanism, is identical for all coupling types. What changes is the front end and, on two types, the cold rating and the listing.</p>
+<table><thead><tr><th>Type</th><th>Coupling</th><th>Release at disconnect</th><th>Weight</th><th>Temperature range</th></tr></thead><tbody>
+<tr><th>ZVG 2 ACME</th><td>1¾" threaded, for vehicle connections to EN 12806</td><td>about 1.7 cm³</td><td>about 1.5 kg</td><td>-25 to +70 °C</td></tr>
+<tr><th>ZVG 2 DISH</th><td>Claw, for vehicle connections to EN 12806</td><td>less than 1 cm³</td><td>about 1.2 kg</td><td>-25 to +70 °C</td></tr>
+<tr><th>ZVG 2 EURO</th><td>Push-in, to EN 13760</td><td>less than 1 cm³</td><td>about 1.4 kg</td><td>-25 to +70 °C</td></tr>
+<tr><th>ZVG 2 EURO UL</th><td>Push-in, nozzle to ISO 19825</td><td>less than 1 cm³</td><td>about 1.41 kg</td><td>-40 to +70 °C</td></tr>
+<tr><th>ZVG 2 K</th><td>Push-in, with a brass and PA coupling slider</td><td>less than 1 cm³</td><td>about 1.55 kg</td><td>-40 to +70 °C</td></tr>
+</tbody></table>
+<p class="meta">From ELAFLEX catalogue pages 561 to 562, rev. 7.2025, and pages 573 to 574, rev. 11.2022.</p>
+<p>Every type is rated for propane, butane and their mixtures at up to 50 L/min, with 25 bar working pressure, 40 bar test pressure and burst above 100 bar.</p>
+<h2>The cold rating</h2>
+<p>The standard ACME, DISH and EURO types go down to -25 °C. For colder sites the catalogue lists a low temperature type, suffix LT, rated to -40 °C and built with low temperature versions of four parts. The EURO UL and K types are rated to -40 °C as listed, with low temperature seals as standard.</p>
+<h2>Approvals</h2>
+<p>For the EURO type the catalogue cites a TÜV certificate, number 1321 Z 0040/8/01, to EN 13760 and ISO 19825, and an ATEX certificate. For the EURO UL it states that the nozzle is Underwriters Laboratory listed under file reference MH17142, that it meets EN 13760, UN R 67 and ISO 19825, and that latched EURO UL nozzles are covered by UL 125 and UL 567.</p>
+<p>The catalogue does not say which fill valve the K type is for beyond calling it a push-in coupling. Anyone considering it should ask ELAFLEX.</p>
+<h2>Inlet threads</h2>
+<p>The last part of the type number names the hose inlet. The ACME, DISH and EURO types are listed with three: M 30 x 1.5 left-hand male (.M30), 1 inch BSP female (.1) and ¾ inch NPT female (.3). The EURO UL and K are listed with ¾ inch NPT female only.</p>
+<h2>Options</h2>
+<ul>
+<li><strong>M:</strong> a magnet in the guard, for dispensers that switch by reed contact.</li>
+<li><strong>D:</strong> no hold-open latch, the deadman type, which the catalogue says is required at some dispensers.</li>
+<li><strong>LT:</strong> the low temperature type to -40 °C.</li>
+<li><strong>EA 866:</strong> a scuffguard in black or orange carrying the LPG fuel identification to EN 16942.</li>
+</ul>
+<h2>One limit on repair</h2>
+<p>The spare parts page lists seals, the swivel, couplings and small parts by number. It also carries a note: the nozzle body is not available as a spare part. A ZVG 2 with a damaged body is replaced, not rebuilt. ELAFLEX points to its Information 3.09 and an online configurator for the full order number breakdown.</p>""",
+  faqs=[("""How many versions of the ZVG 2 are there?""", """ELAFLEX's catalogue lists five types: ZVG 2 ACME, DISH and EURO, which share one body, and the ZVG 2 EURO UL and ZVG 2 K."""),
+        ("""Which ZVG 2 is UL listed?""", """The ZVG 2 EURO UL. The catalogue gives UL file reference MH17142 and states that latched EURO UL nozzles are covered by UL 125 and UL 567."""),
+        ("""How cold can a ZVG 2 work?""", """The standard ACME, DISH and EURO types are rated to -25 °C and the LT version to -40 °C. The EURO UL and K types are rated to -40 °C.""")],
+  sources=["cat561", "cat567"]),
+
+ dict(slug="lpg-16-or-lpg-16-s-elaflex-autogas-hoses", date="2027-03-18", topic="Hoses",
+  title="""LPG 16 or LPG 16 S: ELAFLEX's two autogas hoses, and the marking on them""",
+  nav="""LPG 16 or LPG 16 S""",
+  question="""What is the difference between ELAFLEX LPG 16 and LPG 16 S hose?""",
+  desc="""ELAFLEX LPG 16 S is the standard autogas hose, rated to -30 °C. LPG 16 is the cold-region type, rated to -40 °C. Shared ratings, construction and hose marking.""",
+  summary="""The two hoses share a 16 mm bore, a 25 bar working pressure and a burst pressure above 100 bar. They differ in cold rating and cover. LPG 16 S is rated from -30 °C to +70 °C and ELAFLEX calls it the new standard dispensing hose for autogas. LPG 16 is rated to -40 °C, has a pricked cover, and is described as suitable for cold regions.""",
+  body="""<p>ELAFLEX's catalogue page 116 lists two dispensing hoses for LPG. On most figures they are the same hose.</p>
+<table><thead><tr><th></th><th>LPG 16 S</th><th>LPG 16</th></tr></thead><tbody>
+<tr><th>Bore</th><td>16 mm (⅝ inch)</td><td>16 mm (⅝ inch)</td></tr>
+<tr><th>Outside diameter</th><td>26 mm</td><td>26 mm</td></tr>
+<tr><th>Working pressure</th><td>25 bar</td><td>25 bar</td></tr>
+<tr><th>Test pressure</th><td>40 bar</td><td>40 bar</td></tr>
+<tr><th>Burst pressure</th><td>above 100 bar</td><td>above 100 bar</td></tr>
+<tr><th>Bend radius</th><td>80 mm</td><td>80 mm</td></tr>
+<tr><th>Weight</th><td>about 0.5 kg per metre</td><td>about 0.5 kg per metre</td></tr>
+<tr><th>Temperature range</th><td>-30 to +70 °C</td><td>-40 to +70 °C</td></tr>
+<tr><th>Cover</th><td>smooth, black or orange</td><td>pricked, black or orange</td></tr>
+</tbody></table>
+<p class="meta">From ELAFLEX catalogue page 116.</p>
+<h2>Which one ELAFLEX points to</h2>
+<p>The catalogue calls LPG 16 S the new standard dispensing hose for autogas, suitable for most applications, with very low permeation. It describes LPG 16, especially in black, as highly cold flexible and therefore also suitable for use in cold regions. The choice it sets out is by climate: a site that sees temperatures below -30 °C is outside the LPG 16 S rating.</p>
+<p>The GG40 brochure names LPG 16 S as the hose in its hanging hardware set and describes it as UL listed.</p>
+<h2>How the hose is built</h2>
+<p>Both types have three layers. The lining is black NBR, seamlessly extruded, plasticiser-free and described as low permeation and electrically dissipative. The reinforcement is textile braid with crossed tinned copper strands that can be connected electrically at the couplings. The cover is CR, abrasion resistant and ageing resistant.</p>
+<h2>Reading the marking</h2>
+<p>The hoses carry a continuous embossed marking. The catalogue's example for LPG 16 S reads, leaving out two symbols that do not reproduce in text:</p>
+<p><code>ELAFLEX · LPG 16 S · EN 1762 D · AS 1869 · Ω · PN 25 · M · MADE IN GERMANY · 4Q-21</code></p>
+<p>Some of that can be matched to the page. LPG 16 S is the type. EN 1762 is the hose standard the catalogue says both types meet, and AS 1869 is the Australian standard it says they are approved to. PN 25 matches the 25 bar working pressure. The LPG 16 marking adds -40 °C. The catalogue does not explain the Ω and M symbols or the closing code on this page; the closing code has the form of a quarter and a year.</p>
+<h2>What the page does not give</h2>
+<p>The page carries a pressure drop chart for 5 metre hose assemblies, measured with a test fluid, not with LPG. This site has not transcribed it, because the values cannot be read reliably from the printed curve. ELAFLEX publishes no service life for either hose on this page.</p>""",
+  faqs=[("""Which ELAFLEX LPG hose is for cold climates?""", """LPG 16, rated from -40 °C to +70 °C. LPG 16 S is rated from -30 °C."""),
+        ("""What pressure are LPG 16 and LPG 16 S rated for?""", """Both are rated 25 bar working pressure and 40 bar test pressure, with burst pressure above 100 bar."""),
+        ("""What does PN 25 on an ELAFLEX LPG hose mean?""", """It matches the 25 bar working pressure the catalogue lists for both hose types.""")],
+  sources=["cat116", "gg40br"]),
+
+ dict(slug="ark-19-pull-away-where-it-goes-and-which-version", date="2027-03-25", topic="Hose kits",
+  title="""The ARK 19 pull-away: where it sits in the hose, and which version is which""",
+  nav="""ARK 19 position and versions""",
+  question="""Where is the ELAFLEX ARK 19 pull-away installed, and what versions are there?""",
+  desc="""ELAFLEX fits the ARK 19 pull-away between a short connection hose and the long LPG hose. Its versions by thread and body material, and its -25 °C limit.""",
+  summary="""ELAFLEX's catalogue shows the ARK 19 fitted between a short connection hose of 0.3 to 1.0 m and the long LPG hose of 3 to 5 m, with a stainless steel lanyard fixing it to the stanchion or pump. It comes with ¾ inch NPT, ¾ inch BSP or M 30 threads, in bronze or stainless steel. Its published temperature range starts at -25 °C, which is warmer than the cold limit of the hose it joins.""",
+  body="""<p>A pull-away, which ELAFLEX calls a safety break, is the part that lets go when a vehicle drives off with the nozzle still connected. The ARK 19 is ELAFLEX's DN 19 version for LPG hoses. An earlier article covered <a href="/news/the-hose-kit-behind-the-nozzle-ark-19-lpg-16.html">its ratings alongside the hose</a>. This one covers where it goes and how to tell the versions apart.</p>
+<h2>Where it sits</h2>
+<p>The catalogue states that the ARK is generally assembled between a short connection hose and the long LPG hose, and its drawing gives the lengths: 0.3 to 1.0 m for the short hose and 3 to 5 m for the long one. A polyurethane break sleeve, the BS 19, covers the joint.</p>
+<p>A stainless steel lanyard, about 300 mm long as standard, fastens the ARK to the stanchion or the pump. The lanyard is what the pull works against. Other lengths are available on request.</p>
+<h2>What happens at separation</h2>
+<p>The ARK separates at an axial pull of 200 to 500 N, in line with EN 14678-1. It has a self-closing check valve at each end, so both halves close, and the catalogue describes the escape of gas as minimal. It can be reassembled under pressure without tools.</p>
+<p>The catalogue says nothing on this page about inspecting the hose, the nozzle or the dispenser after a drive-off. Reconnecting by hand puts the hose back together. It does not show that nothing else was damaged.</p>
+<h2>The versions</h2>
+<table><thead><tr><th>Type number</th><th>Thread</th><th>Body</th></tr></thead><tbody>
+<tr><th>ARK 19.3</th><td>¾" NPT female</td><td>Bronze</td></tr>
+<tr><th>ARK 19.4</th><td>¾" BSP female</td><td>Bronze</td></tr>
+<tr><th>ARK 19.M30</th><td>M 30 x 1.5 left-hand male</td><td>Bronze</td></tr>
+<tr><th>ARK 19.3 SS</th><td>¾" NPT female</td><td>Stainless steel</td></tr>
+<tr><th>ARK 19.M30 SS</th><td>M 30 x 1.5 left-hand male</td><td>Stainless steel</td></tr>
+</tbody></table>
+<p class="meta">From ELAFLEX catalogue pages 563 to 564, rev. 11.2022.</p>
+<p>The ARK 19.3 is the one ELAFLEX names in its GG40 brochure. In every version the pressurised parts are brass, the balls stainless steel, the poppet acetal resin and the seals NBR. The published weight is about 1.05 kg.</p>
+<h2>Two limits to check against the rest of the set</h2>
+<table><thead><tr><th></th><th>ARK 19</th><th>What it joins</th></tr></thead><tbody>
+<tr><th>Lowest temperature</th><td>-25 °C</td><td>LPG 16 S hose -30 °C; LPG 16 hose and ZVG 2 EURO UL -40 °C</td></tr>
+<tr><th>Flow</th><td>up to 50 L/min</td><td>GG40 up to 17 GPM, about 64 L/min</td></tr>
+</tbody></table>
+<p>On both lines the pull-away carries the lower published figure. The catalogue lists no low temperature version of the ARK 19 on this page. A site in a cold region, or one designing around the GG40's full flow, should ask ELAFLEX which figure governs the assembled set.</p>
+<h2>Approval</h2>
+<p>The catalogue cites TÜV certificate number TÜV.ST. BCD.007-06 and describes the ARK as built to EN 14678-1 and German safety rules, with 25 bar working pressure, 40 bar test pressure and burst above 100 bar.</p>""",
+  faqs=[("""Where is the ARK 19 pull-away installed?""", """ELAFLEX's catalogue shows it between a short connection hose of 0.3 to 1.0 m and the long LPG hose of 3 to 5 m, with a lanyard fixing it to the stanchion or pump."""),
+        ("""What is the difference between an ARK 19.3 and an ARK 19.4?""", """The thread. The ARK 19.3 has ¾ inch NPT female threads and the ARK 19.4 has ¾ inch BSP female threads."""),
+        ("""How cold can an ARK 19 work?""", """Its published temperature range is -25 °C to +70 °C.""")],
+  sources=["cat563", "cat116", "cat567", "gg40br"]),
 ]
