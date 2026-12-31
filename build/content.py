@@ -17,6 +17,7 @@ SRC = {
  "cat": ("ELAFLEX catalogue pages 567-574, rev. 11.2022", "https://elaflex.it/dokumente/download/Catalogue/CatPage567_574.pdf"),
  "range": ("GasGuard product range (ELAFLEX PACIFIC)", "https://elaflex.com.au/products-catalogue/gasguard"),
  "dist": ("GasGuard distributors (ELAFLEX PACIFIC)", "https://elaflex.com.au/contact/distributors-gasguard-products"),
+ "afdc": ("Propane fueling station basics (US DOE Alternative Fuels Data Center)", "https://afdc.energy.gov/fuels/propane-stations"),
  "r1177": ("South Coast AQMD Rule 1177, LPG transfer and dispensing", "https://www.aqmd.gov/docs/default-source/rule-book/reg-xi/rule-1177.pdf?sfvrsn=4"),
  "bpn": ("The ins and outs of autogas dispensers (Butane-Propane News)", "https://bpnews.com/equipment/ins-outs-autogas-dispensers"),
  "info315": ("GasGuard Information 3.15: GG30 (ELAFLEX)", "https://elaflex.com.au/products-catalogue/gasguard"),
