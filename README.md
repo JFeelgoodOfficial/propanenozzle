@@ -1,15 +1,37 @@
-# Propane Nozzle site: setup and deployment
+# Propane Nozzle site
 
-Products: the ELAFLEX GasGuard **GG40** K15 quick-connect nozzle and matching autogas hose kits are sold; the **GG20** ACME nozzle is kept as reference only (`/gg20/` and its guides). ELAFLEX hoses, pull-aways, boots, guards and ZVG 2 nozzles are covered as reference from ELAFLEX catalogue pages. GG40 figures ELAFLEX hasn't published are worded "not yet published"; `build/build.py` refuses to build while any `TBD` remains unless you set `ALLOW_TBD=1`.
+Sections 1 to 3 below cover setup and hosting. Later sections on leads, the quote form and the phone agent describe the earlier sales site and no longer apply.
 
-This folder is the whole business front end:
+An independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard **GG40** and the **ZVG 2**. It publishes a news article every three days, keeps a reference library of guides, and answers questions in a chat. It favours ELAFLEX as a declared editorial position and **sells nothing**: there is no quote form, no lead capture and no price anywhere. `PRODUCT.md` is the record of what the site is for; `DESIGN.md` records how it looks.
 
-- **`site.json`**: brand, domain, email and phone. The only place contact details live.
-- **`build/`**: the source of the site. `content.py` (GG40, hose-kit and GG20 guides) and `content_elaflex.py` (ELAFLEX reference: LPG 16 hoses, ARK 19 pull-away, boots, sleeves and guards, ZVG 2 nozzles, document library) hold every guide, the chat's knowledge and the phone agent's knowledge. `templates/` holds the two product pages, the chat widget and the stylesheets. `build.py` turns all of it into `public/`.
-- **`public/`**: the generated website. Don't edit `index.html`, `gg20/index.html`, `guides/`, `assets/site.css` or `assets/chat.js` by hand; edit the source under `build/` and run `python3 build/build.py`. Images, fonts, `docs/` PDFs, `_headers` and `assets/theme.js` are plain files.
-- **`functions/`**: the server side. `/api/lead` (quote form), `/api/chat` (product Q&A) and `/api/call-webhook` (phone agent). All three save to Firestore. Lead and chat requests must come from the site itself (same-origin check), and the form drops submissions sent within 3 seconds of page load.
-- **`receptionist/`**: setup steps and the prompt for the Retell AI phone agent.
-- **`scripts/`**: `configure.py` updates `site.json` and rebuilds; `export-leads.mjs` dumps leads to CSV; `test-retrieval.mjs` checks the chat finds the right section for 58 common questions.
+- **`site.json`**: brand, domain, email and phone.
+- **`build/`**: the source of the site.
+  - `content_blog.py`: the news articles, each with a publication date.
+  - `competitors.py`: the fact table. Every number used in a chart or comparison lives here with its source and the date someone read it in that source.
+  - `charts.py`: draws charts and tables from the fact table.
+  - `content.py`, `content_elaflex.py`: the reference guides.
+  - `templates/`: the GG20 page, the chat widget and the stylesheets. `build.py` turns all of it into `public/`.
+- **`public/`**: the generated website. Edit the source under `build/` and run `python3 build/build.py`; don't edit generated pages by hand.
+- **`functions/`**: `/api/chat` (answers from the guides and articles; stores nothing) and `/api/call-webhook` (left from the earlier phone agent, unused unless you set one up).
+- **`.github/workflows/publish.yml`**: rebuilds once a day so a queued article goes live on its date.
+- **`scripts/`**: `configure.py` updates `site.json` and rebuilds; `test-retrieval.mjs` checks the chat finds the right section for 58 common questions.
+
+## Publishing rules the build enforces
+
+`python3 build/build.py` stops with a message when any of these is broken:
+
+1. **A figure in a chart or comparison must be verified.** A row in `competitors.py` with `verified=None` cannot be used. Set `verified` to the date you opened the maker's own document and read the number there, and only then. Search results and distributor listings do not count. Charts accept maker and regulator documents only.
+2. **Another maker's product may be named only next to a sourced chart or table.**
+3. **"Best", "better than", "superior" and "outperform" may appear only inside `<p class="view">`**, which the page labels "Our view".
+4. **No selling language** (quote forms, "we sell", reseller) anywhere on the site.
+5. **Every page carries the disclosure.**
+6. An article with `needs=[...]` is a draft held until those facts are verified.
+
+Articles dated today or earlier (UTC) are live; later ones are queued and listed on the front page as coming up. `BUILD_DATE=2027-01-10 python3 build/build.py` previews a future date; rebuild without it before committing.
+
+### Adding an article
+
+Add a `dict(...)` to `POSTS` in `build/content_blog.py` dated three days after the last one. One article answers one question. Put the answer in `summary`, cite sources by their key, and place charts with `[[chart:name]]`. Run the build and `node scripts/test-retrieval.mjs`, then open a pull request and read the article before merging: the build checks the rules above, not whether the article is fair or true.
 
 ## 1. Fill in your details
 
