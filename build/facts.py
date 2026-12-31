@@ -60,7 +60,7 @@ FACTS = {
 
  # ---- NFPA 58 K15 rule via US DOE: search excerpt, NOT verified (existing guides cite Alliance AutoGas and Clean Cities for it). ----
  "nfpa58.k15": dict(maker="US DOE AFDC", model="NFPA 58 (2017 edition onward)", metric="K15 requirement", value="Type K15 connector required on all new vehicles as of 1 January 2020",
-                   kind="regulator", source="Alternative Fuels Data Center, propane fueling stations", url="https://afdc.energy.gov/fuels/propane_stations.html", verified="2026-12-31"),
+                   kind="regulator", source="Alternative Fuels Data Center, propane fueling stations", url="https://afdc.energy.gov/fuels/propane-stations", verified="2026-12-31"),
 }
 
 # Figures no maker document on file gives. Articles say "not published" for these and draw no conclusion from the gap.

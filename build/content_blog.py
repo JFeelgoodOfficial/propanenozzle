@@ -123,4 +123,113 @@ POSTS = [
         ("What pressure is LPG 16 S hose rated for?", "25 bar working pressure, 40 bar test pressure, burst above 100 bar.")],
   sources=["gg40br", "cat563", "cat116", "lpgul", "ark19"]),
 
+ dict(slug="which-elaflex-nozzle-fits-which-fill-valve", date="2027-02-04", topic="Choosing",
+  title="""Which ELAFLEX nozzle fits which fill valve: K15, EURO, ACME, DISH and bayonet""",
+  nav="""Nozzle by fill valve""",
+  question="""Which ELAFLEX LPG nozzle fits my vehicle's fill valve?""",
+  desc="""ELAFLEX makes LPG nozzles for five fill-valve types. A table of which nozzle fits which valve, with the standard and published release figure for each.""",
+  summary="""The fill valve on the vehicle decides the nozzle. For push-on K15 and EURO valves ELAFLEX makes the GasGuard GG40 and the ZVG 2 EURO, EURO UL and K. For 1¾ inch ACME threaded valves it makes the GasGuard GG1 and GG20 ranges and the ZVG 2 ACME. For DISH claw valves it makes the ZVG 2 DISH, and for bayonet valves the GasGuard GG30.""",
+  body="""<p>An LPG nozzle is built around its coupling, the front end that locks to the vehicle. ELAFLEX's catalogue lists nozzles for five coupling types. The first thing to settle is which one is on the vehicle; the rest of the choice follows from it.</p>
+<table><thead><tr><th>Fill valve</th><th>How it connects</th><th>ELAFLEX nozzle</th><th>Standard ELAFLEX cites</th><th>Published release at disconnect</th></tr></thead><tbody>
+<tr><th>K15 quick connect</th><td>Push on</td><td>GasGuard GG40</td><td>EN 13760, UN R 67, ISO 19825</td><td>less than 1 cm³</td></tr>
+<tr><th>EURO and K</th><td>Push in</td><td>ZVG 2 EURO, ZVG 2 EURO UL, ZVG 2 K</td><td>EN 13760, ISO 19825</td><td>less than 1 cm³</td></tr>
+<tr><th>1¾" ACME</th><td>Screw on</td><td>GasGuard GG1 and GG20 ranges, ZVG 2 ACME</td><td>EN 12806 (GasGuard also AS/NZS 1596 and 1425)</td><td>1.7 to 1.9 cm³</td></tr>
+<tr><th>DISH</th><td>Claw</td><td>ZVG 2 DISH</td><td>EN 12806</td><td>less than 1 cm³</td></tr>
+<tr><th>Bayonet</th><td>Twist lock</td><td>GasGuard GG30</td><td>EN 12806</td><td>2.2 cm³</td></tr>
+</tbody></table>
+<p class="meta">From ELAFLEX catalogue pages 561 to 562 and 567 to 574, the GG40 brochure and GasGuard Information 2.15.</p>
+<h2>In the United States</h2>
+<p>Two of the five matter for US autogas. New vehicles since 1 January 2020 carry the K15 quick-connect valve, which takes a push-on nozzle. ELAFLEX says it designed the GasGuard GG40 for that valve in the US and Canadian markets. Its ZVG 2 EURO UL is a second push-on nozzle built to the same ISO 19825; confirm its fit for a given vehicle with ELAFLEX. Older vehicles carry the 1¾" ACME thread and take a GasGuard GG1 or GG20, which ELAFLEX's catalogue also lists for mobile and small stationary tanks.</p>
+<p>DISH and bayonet valves are European. DISH is often called the Italian coupling, and the bayonet type is the one ELAFLEX steers to the GG30: its ZVG 2 catalogue page says so in a note.</p>
+<h2>One body, several couplings</h2>
+<p>The ZVG 2 is modular. ELAFLEX states that the nozzle body, meaning the valve body and operating mechanism, is identical for all coupling types, and the ACME, DISH and EURO couplings are separate front ends. The published weights differ with the coupling: about 1.5 kg for ACME, 1.2 kg for DISH and 1.4 kg for EURO.</p>
+<p>ELAFLEX's documents describe no such swap for the GasGuard nozzles. A GG20 is sold as an ACME nozzle and a GG40 as a push-on nozzle.</p>
+<h2>What the table does not settle</h2>
+<p>The coupling is the first match, not the only one. The nozzle inlet has to match the hose thread, the boot on the dispenser has to hold the nozzle, and the local code decides whether a hold-open latch is allowed. The guides on <a href="/guides/gg40-dispenser-compatibility.html">dispenser compatibility</a> and <a href="/guides/autogas-hose-kits.html">hose kits</a> cover those.</p>""",
+  faqs=[("""Which ELAFLEX nozzle fits a K15 fill valve?""", """The GasGuard GG40, which ELAFLEX designed for the US and Canadian K15 market. The ZVG 2 EURO UL is ELAFLEX's other push-on nozzle built to ISO 19825."""),
+        ("""Which ELAFLEX nozzle fits an ACME fill valve?""", """The GasGuard GG1 and GG20 ranges and the ZVG 2 ACME all have the 1¾ inch ACME threaded coupling."""),
+        ("""Can a ZVG 2 be changed from ACME to EURO?""", """ELAFLEX describes the ZVG 2 body as identical for all coupling types, with ACME, DISH and EURO as separate couplings. Ask ELAFLEX or a distributor before converting a nozzle in service.""")],
+  sources=["cat561", "cat567", "gg40br", "info215", "afdc"]),
+
+ dict(slug="latched-or-unlatched-elaflex-nozzles-and-ul", date="2027-02-11", topic="Choosing",
+  title="""Latched or unlatched: what the hold-open latch changes on an ELAFLEX nozzle""",
+  nav="""Latched or unlatched""",
+  question="""Should I order an ELAFLEX LPG nozzle with or without a hold-open latch?""",
+  desc="""What the hold-open latch does on ELAFLEX LPG nozzles, and what ELAFLEX publishes about UL coverage for the latched GG40, ZVG 2 EURO UL and GG20.""",
+  summary="""The hold-open latch keeps the lever pulled so the operator does not have to squeeze it for the whole fill. ELAFLEX states that both latched and unlatched GG40 nozzles are UL approved, and that latched ZVG 2 EURO UL nozzles are covered by UL 125 and UL 567. On the GG20 range it states the latch option is not UL listed. Whether a latch is allowed at a given site is a question for the local code authority.""",
+  body="""<p>A hold-open latch is a catch on the lever. ELAFLEX's catalogue gives its purpose in one line: to assist the customer in holding the lever during the refuelling process. A nozzle without one is sometimes called a deadman type, because flow stops when the hand lets go.</p>
+<h2>What ELAFLEX publishes, nozzle by nozzle</h2>
+<table><thead><tr><th>Nozzle</th><th>Latch</th><th>What ELAFLEX states about UL</th><th>Source</th></tr></thead><tbody>
+<tr><th>GasGuard GG40</th><td>Latched and unlatched versions</td><td>Both versions are UL approved</td><td>GG40 brochure, 2025</td></tr>
+<tr><th>ZVG 2 EURO UL, ZVG 2 K</th><td>Latch as standard</td><td>Latched ZVG 2 EURO UL nozzles are covered by UL 125 and UL 567</td><td>Catalogue pages 573 to 574</td></tr>
+<tr><th>GasGuard GG20 range</th><td>Option, part number suffix L</td><td>The nozzle is UL listed to UL 125; the latch option is not UL listed</td><td>GasGuard Information 2.15</td></tr>
+<tr><th>ZVG 2 ACME, DISH, EURO</th><td>Latch fitted; suffix D orders it without</td><td>No UL statement on these pages; the EURO type is TÜV-approved to EN 13760 and ISO 19825</td><td>Catalogue pages 561 to 562</td></tr>
+</tbody></table>
+<p>The GG20 line is the one to read twice. A GG20 ordered with the L suffix is a UL-listed nozzle carrying an option the listing does not cover. A site that needs every part of the nozzle inside a UL listing should raise that with its supplier before ordering.</p>
+<h2>The deadman version</h2>
+<p>ELAFLEX's ZVG 2 catalogue page lists a version without hold-open latch, suffix D, and describes it as required at some dispensers. That is the catalogue acknowledging what installers already know: some sites and some jurisdictions want the operator's hand on the lever for the whole fill.</p>
+<h2>Who decides</h2>
+<p>ELAFLEX publishes what its nozzles are approved to. It does not decide what a site may install. In the US that falls to NFPA 58 as adopted by the state and to the authority having jurisdiction, usually the fire marshal or the state LP-gas regulator. The GG40 brochure makes the same kind of deferral on protective equipment: not necessary, unless required by local codes or regulations.</p>
+<p>The practical order is to ask the authority first and order the nozzle second.</p>""",
+  faqs=[("""Is the latched GG40 UL approved?""", """ELAFLEX's 2025 brochure states that both latched and unlatched versions of the GG40 are UL approved."""),
+        ("""Is the hold-open latch on a GG20 covered by its UL listing?""", """No. ELAFLEX's GasGuard Information 2.15 describes the latch option for the GG20 range as not UL listed."""),
+        ("""Who decides whether I can use a latched nozzle?""", """The authority having jurisdiction, under NFPA 58 as adopted in your state. ELAFLEX publishes what its nozzles are approved to, not what a site may install.""")],
+  sources=["gg40br", "cat567", "cat561", "info215"]),
+
+ dict(slug="k15-or-acme-which-fill-valve-is-on-my-vehicle", date="2027-02-18", topic="K15",
+  title="""K15 or ACME: working out which fill valve a propane vehicle has""",
+  nav="""K15 or ACME""",
+  question="""How do I know if my propane vehicle has a K15 or an ACME fill valve?""",
+  desc="""New propane vehicles since 1 January 2020 carry a K15 quick-connect fill valve; older ones carry a 1¾ inch ACME thread. How to tell them apart.""",
+  summary="""The vehicle's age is the first clue. The US Department of Energy states that NFPA 58, from its 2017 edition, requires the K15 connector on all new vehicles as of 1 January 2020. Earlier vehicles carry the 1¾ inch ACME threaded valve. A K15 valve takes a nozzle that pushes on; an ACME valve has a thread the nozzle screws onto.""",
+  body="""<p>A fleet that has bought propane vehicles on both sides of 2020 has two kinds of fill valve in the yard, and a nozzle made for one does not connect to the other. There are two ways to tell which a vehicle has.</p>
+<h2>By date</h2>
+<p>The US Department of Energy's Alternative Fuels Data Center states that NFPA 58, beginning with the 2017 edition, requires all new vehicles to be equipped with the quick-release Type K15 connector as of 1 January 2020. A vehicle that was new after that date should have K15. The same page says the ACME screw-on connector has been in use since 1994 for vehicles and bottle filling, so an older vehicle will have ACME unless someone has changed the valve since.</p>
+<p>The requirement as the Department of Energy states it is for new vehicles. It says nothing about converting older ones, so ACME vehicles will be at dispensers for as long as those vehicles stay in service.</p>
+<h2>By looking at the valve</h2>
+<p>The two connect differently, and that shows. ELAFLEX's catalogue calls the 1¾" ACME a threaded coupling: the fill valve carries an external thread and the nozzle's connector nut screws onto it. K15 is a quick-connect: ELAFLEX describes the GG40 as a push-on nozzle whose locking segments grip the valve, with no thread to turn.</p>
+<p>If the fill valve has a coarse thread around its outside, it is ACME. If it is a smooth profile with no thread, it is a quick-connect type. When in doubt, ask the dealer or the company that fitted the propane system.</p>
+<h2>What changes at the dispenser</h2>
+<table><thead><tr><th></th><th>ACME vehicle</th><th>K15 vehicle</th></tr></thead><tbody>
+<tr><th>Connection</th><td>Screw the nozzle on</td><td>Push the nozzle on</td></tr>
+<tr><th>ELAFLEX nozzle</th><td>GasGuard GG1 or GG20 range</td><td>GasGuard GG40</td></tr>
+<tr><th>Published release at disconnect</th><td>1.7 to 1.9 cm³</td><td>less than 1 cm³</td></tr>
+<tr><th>Protective equipment</th><td>Gloves and face shield, per the Department of Energy</td><td>Not required, per the Department of Energy; ELAFLEX adds unless local codes require it</td></tr>
+</tbody></table>
+<p>The Department of Energy page also notes that the K15 nozzle allows one-handed fueling and limits emissions at disconnection.</p>
+<h2>A fleet with both</h2>
+<p>The Department of Energy states that for vehicles with the ACME connector there is an adapter for the Type K15 nozzle, and adds that anyone buying a vehicle should order the connector that matches their planned dispenser. ELAFLEX's documents that this site holds do not mention such an adapter; its catalogue offers a separate nozzle for each valve. A site serving both kinds of vehicle should settle the question with its dispenser supplier and its code authority before relying on one. The guide on <a href="/guides/gg40-vs-gg20-acme-vs-k15.html">GG40 and GG20</a> sets the two nozzles side by side.</p>""",
+  faqs=[("""Which propane vehicles have a K15 fill valve?""", """New vehicles since 1 January 2020. The US Department of Energy states that NFPA 58, from its 2017 edition, requires the K15 connector on all new vehicles from that date."""),
+        ("""Do I have to convert an older vehicle from ACME to K15?""", """The requirement, as the US Department of Energy states it, applies to new vehicles. It does not mention converting older ones."""),
+        ("""How can I tell K15 from ACME by looking?""", """An ACME fill valve has an external thread that the nozzle screws onto. A K15 valve has no thread; the nozzle pushes on and locks.""")],
+  sources=["afdc", "gg40br", "cat567", "info215", "aag"]),
+
+ dict(slug="south-coast-aqmd-rule-1177-lpg-low-emission-connectors", date="2027-02-25", topic="Codes",
+  title="""South Coast AQMD Rule 1177: what the 4 cm³ connector limit covers""",
+  nav="""AQMD Rule 1177""",
+  question="""What does South Coast AQMD Rule 1177 require of LPG nozzles and connectors?""",
+  desc="""Rule 1177 limits LPG released at disconnect to 4 cm³ in the South Coast air district and sets daily leak checks. What the rule says and who it applies to.""",
+  summary="""South Coast AQMD Rule 1177, adopted on 1 June 2012, covers LPG transfer and dispensing in the Los Angeles basin. It defines a low emission connector as one designed to release at most 4 cubic centimetres of LPG when disconnected, and requires such connectors after 31 December 2013. Facilities that sell LPG to end users must also check connectors for leaks every day. ELAFLEX's published release figures, from under 1 to 2.2 cm³, are all below the limit.""",
+  body="""<p>Rule 1177 is an air-quality rule, not a fire code. Its stated purpose is to reduce emissions of volatile organic compounds from the transfer and dispensing of LPG. It applies inside the South Coast Air Quality Management District, which covers the Los Angeles basin, and nowhere else.</p>
+<h2>What it applies to</h2>
+<p>The rule covers the transfer of LPG from any cargo tank, stationary storage tank or cylinder into any other cargo tank, stationary storage tank, cylinder or portable storage tank. That takes in bulk plants, delivery trucks and dispensing sites.</p>
+<p>Three exemptions are written into it. The rule does not apply to filling a container with a water capacity under four gallons, or to facilities already regulated under Rule 1173 for petroleum facilities and chemical plants. One of its provisions also does not apply to cylinders dedicated to and installed on recreational vehicles.</p>
+<h2>The connector limit</h2>
+<p>The rule defines an LPG low emission connector as any component, including an adapter, hose, fitting, valve or coupling, used to transfer LPG from one container to another and designed to result in a maximum emission release of four cubic centimetres of LPG when disconnected. After 31 December 2013, the tank or cylinder used to transfer or dispense LPG must be fitted exclusively with such connectors, kept vapor tight and liquid tight except while connecting or disconnecting.</p>
+[[chart:release]]
+<h2>The daily check</h2>
+<p>From 1 January 2013, a facility that offers LPG for sale to an end user must:</p>
+<ul>
+<li>physically check all connectors involved in LPG transfer every day for evidence of leakage, such as odorant, hissing or staining;</li>
+<li>run a periodic training program for the employees who do the checks, with written procedures and dated records;</li>
+<li>take any leaking connector out of service until it is repaired or replaced and inspected, and record the leak and the repair;</li>
+<li>keep the records for at least two years.</li>
+</ul>
+<p>Storage and cargo tanks that supply other tanks carry a further inspection every 90 days.</p>
+<h2>Outside the district</h2>
+<p>No other US air district is cited in the ELAFLEX documents this site holds, and the rule has no force outside South Coast. It is still the only published numeric ceiling for release at disconnect that we have found, which makes it a useful yardstick for reading a maker's figure anywhere.</p>""",
+  faqs=[("""What is the release limit in AQMD Rule 1177?""", """A low emission connector is one designed to release at most 4 cubic centimetres of LPG when disconnected."""),
+        ("""Where does Rule 1177 apply?""", """Only within the South Coast Air Quality Management District, which covers the Los Angeles basin."""),
+        ("""Do ELAFLEX nozzles meet the 4 cm³ limit?""", """ELAFLEX's published release figures run from less than 1 cm³ for its push-on nozzles to 2.2 cm³ for the bayonet GG30, all below 4 cm³. Confirm compliance for a specific site with the air district.""")],
+  sources=["r1177", "gg40br", "cat567", "cat561", "info215"]),
 ]
