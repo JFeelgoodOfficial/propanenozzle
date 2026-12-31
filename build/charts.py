@@ -1,8 +1,8 @@
 # Charts for articles: inline SVG drawn at build time, with the same data as a table underneath and a source line.
 # No JavaScript and no chart library, so the figure is in the HTML that search engines and AI crawlers read.
-# Every bar comes from competitors.fact(id, chart=True): an unverified or unsourced figure stops the build.
+# Every bar comes from facts.fact(id, chart=True): an unverified or unsourced figure stops the build.
 import html
-from competitors import fact
+from facts import fact
 
 def _e(s): return html.escape(str(s))
 

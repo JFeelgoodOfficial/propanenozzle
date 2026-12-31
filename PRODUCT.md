@@ -12,7 +12,7 @@ People in North American propane autogas who choose, specify or look after dispe
 
 ## Product Purpose
 
-An independent news and reference publication about ELAFLEX autogas nozzles, chiefly the GasGuard GG40 (K15 quick-connect) and the ZVG 2. It publishes a new article every three days, keeps the existing guides and document library, and answers questions through the on-site chat. Success is being the page a search engine or an AI assistant cites when someone asks about these nozzles, and readers leaving better informed and inclined toward ELAFLEX.
+An independent news and reference publication about ELAFLEX autogas nozzles, chiefly the GasGuard GG40 (K15 quick-connect) and the ZVG 2. It publishes a new article every week, keeps the existing guides and document library, and answers questions through the on-site chat. Success is being the page a search engine or an AI assistant cites when someone asks about these nozzles, and readers leaving better informed and inclined toward ELAFLEX.
 
 The site sells nothing. The owner said so on 2026-12-31: "I don't want to sell anything anymore, I just want it to basically be a news platform that supports elaflex nozzles." Earlier versions quoted the GG40 and hose kits; that offer is retired.
 
@@ -22,7 +22,7 @@ A publication that reports on ELAFLEX nozzles. It does not rank nozzles or call 
 
 ## Operating Context
 
-Readers arrive from search and AI answers with a specific question: which nozzle fits a K15 vehicle, what NFPA 58 requires, how a GG40 compares with a Stäubli GPV 14 or a RegO FN nozzle. They read on a phone at a dispenser or at a desk while specifying equipment.
+Readers arrive from search and AI answers with a specific question: which nozzle fits a K15 vehicle, what NFPA 58 requires, what a hose kit contains. They read on a phone at a dispenser or at a desk while specifying equipment.
 
 ## Capabilities and Constraints
 
@@ -31,15 +31,14 @@ Readers arrive from search and AI answers with a specific question: which nozzle
 - No quote form, no prices, no "we sell" language, no phone sales line.
 - Every figure, chart and comparison table names its source. The build fails on a chart or comparison without one.
 - Figures are published only after being read in the source document. Where a maker has not published a number, the site says "not published" and draws no conclusion from the gap.
-- Where a competitor's published figure is better than ELAFLEX's, the site reports it.
-- Opinion is labelled as the site's view. Comparative statements of fact about Stäubli, RegO or any other maker need a cited source.
+- Scope is ELAFLEX nozzles and related parts only. Other nozzle makers are not named or compared (owner's decision, 31 December 2026).
 - Articles are reviewed by the owner before they go live (pull request, not auto-merge).
 - Undecided: whether the site carries advertising or affiliate links later. If it ever does, the disclosure below changes first.
 
 ## Brand Commitments
 
 - Name: Propane Nozzle, propanenozzle.com.
-- Disclosure, on every page: independent publication, not affiliated with or endorsed by ELAFLEX; no affiliation with any company mentioned; reports published figures and does not rank nozzles; ELAFLEX, GasGuard, Stäubli and RegO are trademarks of their owners. This wording assumes the owner has no commercial tie to ELAFLEX (inferred from the previous "independent reseller" footer, not confirmed since the pivot).
+- Disclosure, on every page: independent publication, not affiliated with or endorsed by ELAFLEX; no affiliation with any company mentioned; reports published figures and does not rank nozzles; ELAFLEX and GasGuard are trademarks of their owners. This wording assumes the owner has no commercial tie to ELAFLEX (inferred from the previous "independent reseller" footer, not confirmed since the pivot).
 - Tone the owner ruled out: attack-ad copy about competitors, the generic industrial parts-catalogue look, marketing gloss, and pages too technical to make a case.
 
 ## Evidence on Hand
@@ -47,7 +46,7 @@ Readers arrive from search and AI answers with a specific question: which nozzle
 - `public/docs/`: ELAFLEX PACIFIC GG40 brochure, catalogue pages 116, 561 to 564, 567 to 574.
 - `build/content.py`, `build/content_elaflex.py`: guides with figures typed from those documents.
 - `public/gg40.webp`, `public/gg20.webp`, `public/img/*.webp`: photos cropped from ELAFLEX documentation (ELAFLEX copyright).
-- `build/competitors.py`: sourced competitor fact file, each row marked verified or unverified.
+- `build/facts.py`: sourced fact file for ELAFLEX figures, each row marked verified or unverified.
 - Absent, and not to be invented: test data, field failure rates, customer quotes, prices, sales figures, any head-to-head measurement not published by a maker or a standards body.
 
 ## Product Principles

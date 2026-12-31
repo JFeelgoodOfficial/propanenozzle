@@ -2,12 +2,12 @@
 
 Sections 1 to 3 below cover setup and hosting. Later sections on leads, the quote form and the phone agent describe the earlier sales site and no longer apply.
 
-An independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard **GG40** and the **ZVG 2**. It publishes a news article every three days, keeps a reference library of guides, and answers questions in a chat. It reports on these nozzles from published documents, does not rank them, and **sells nothing**: there is no quote form, no lead capture and no price anywhere. `PRODUCT.md` is the record of what the site is for; `DESIGN.md` records how it looks.
+An independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard **GG40** and the **ZVG 2**. It publishes a news article every week, keeps a reference library of guides, and answers questions in a chat. It reports on these nozzles from published documents, does not rank them, and **sells nothing**: there is no quote form, no lead capture and no price anywhere. `PRODUCT.md` is the record of what the site is for; `DESIGN.md` records how it looks.
 
 - **`site.json`**: brand, domain, email and phone.
 - **`build/`**: the source of the site.
   - `content_blog.py`: the news articles, each with a publication date.
-  - `competitors.py`: the fact table. Every number used in a chart or comparison lives here with its source and the date someone read it in that source.
+  - `facts.py`: the fact table. Every number used in a chart or comparison lives here with its source and the date someone read it in that source.
   - `charts.py`: draws charts and tables from the fact table.
   - `content.py`, `content_elaflex.py`: the reference guides.
   - `templates/`: the GG20 page, the chat widget and the stylesheets. `build.py` turns all of it into `public/`.
@@ -20,18 +20,17 @@ An independent publication about ELAFLEX autogas nozzles, chiefly the GasGuard *
 
 `python3 build/build.py` stops with a message when any of these is broken:
 
-1. **A figure in a chart or comparison must be verified.** A row in `competitors.py` with `verified=None` cannot be used. Set `verified` to the date you opened the maker's own document and read the number there, and only then. Search results and distributor listings do not count. Charts accept maker and regulator documents only.
-2. **Another maker's product may be named only next to a sourced chart or table.**
+1. **A figure in a chart or comparison must be verified.** A row in `facts.py` with `verified=None` cannot be used. Set `verified` to the date you opened the maker's own document and read the number there, and only then. Search results and distributor listings do not count. Charts accept maker and regulator documents only.
+2. **Other nozzle makers are not named.** The site covers ELAFLEX nozzles and related parts only.
 3. **No rankings or recommendations.** "Best", "better than", "superior", "outperform", "we rate" and "we recommend" are refused in articles. The site reports published figures and does not pick a winner.
 4. **No selling language** (quote forms, "we sell", reseller) anywhere on the site.
 5. **Every page carries the disclosure.**
-6. An article with `needs=[...]` is a draft held until those facts are verified.
 
 Articles dated today or earlier (UTC) are live; later ones are queued and listed on the front page as coming up. `BUILD_DATE=2027-01-10 python3 build/build.py` previews a future date; rebuild without it before committing.
 
 ### Adding an article
 
-Add a `dict(...)` to `POSTS` in `build/content_blog.py` dated three days after the last one. One article answers one question. Put the answer in `summary`, cite sources by their key, and place charts with `[[chart:name]]`. Run the build and `node scripts/test-retrieval.mjs`, then open a pull request and read the article before merging: the build checks the rules above, not whether the article is fair or true.
+Add a `dict(...)` to `POSTS` in `build/content_blog.py` dated one week after the last one. One article answers one question. Put the answer in `summary`, cite sources by their key, and place charts with `[[chart:name]]`. Run the build and `node scripts/test-retrieval.mjs`, then open a pull request and read the article before merging: the build checks the rules above, not whether the article is fair or true.
 
 ## 1. Fill in your details
 
